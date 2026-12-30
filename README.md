@@ -16,11 +16,11 @@ The data is modified by planting, so results are not TPC-DS benchmark results.
 
 ## Setup
 
-Clone the two repositories side by side. This package installs `../query-data-predictor` as an editable path dependency.
+Clone the two repositories side by side. The `VLDB_2027` branch of each is the version the paper refers to. This package installs `../query-data-predictor` as an editable path dependency.
 
 ```sh
-git clone https://github.com/Dadams2/query-data-predictor.git
-git clone https://github.com/Dadams2/tpcds-destinations.git
+git clone -b VLDB_2027 https://github.com/Dadams2/query-data-predictor.git
+git clone -b VLDB_2027 https://github.com/Dadams2/tpcds-destinations.git
 cd tpcds-destinations
 uv sync --python 3.12 --no-install-package psycopg2
 uv pip install --python .venv/bin/python psycopg2-binary==2.9.10
