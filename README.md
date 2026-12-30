@@ -22,12 +22,12 @@ Clone the two repositories side by side. This package installs `../query-data-pr
 git clone https://github.com/Dadams2/query-data-predictor.git
 git clone https://github.com/Dadams2/tpcds-destinations.git
 cd tpcds-destinations
-uv sync --no-install-package psycopg2
+uv sync --python 3.12 --no-install-package psycopg2
 uv pip install --python .venv/bin/python psycopg2-binary==2.9.10
 PYTHONHASHSEED=0 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m pytest tests -q
 ```
 
-The runs used Linux and Python 3.12. Dependency versions are pinned because `dsdgen` output and tie-breaking depend on them. The tests take about eight minutes; they include digests of generated sessions, so they fail if a change alters what the generator produces.
+The runs used Linux and Python 3.12, and the lockfile is resolved for that platform only. Dependency versions are pinned because `dsdgen` output and tie-breaking depend on them. The tests take about eight minutes; they include digests of generated sessions, so they fail if a change alters what the generator produces.
 
 ## Running
 
