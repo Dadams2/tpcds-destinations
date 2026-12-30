@@ -1,0 +1,21 @@
+300 specs, 300 to run, 24 workers, methods: ['goal_recog', 'insight_generic', 'insight_global', 'current', 'predicate_relax', 'attention_belief', 'random']
+50/300 sessions, 28 s
+100/300 sessions, 52 s
+150/300 sessions, 71 s
+200/300 sessions, 87 s
+250/300 sessions, 105 s
+300/300 sessions, 120 s
+# TPC-DS destination benchmark
+
+Rule check (best trajectory vs best reference, unique sharing, 2+ steps before arrival):
+
+
+Arrival rate and realised directedness by generator (per session, null sessions excluded):
+
+family  beta  sessions  arrived  improving
+    GP   NaN       161      0.0      0.037
+
+Null sessions (no target): share of prefixes where a top-5 candidate matches some plant:
+
+Series([], )
+

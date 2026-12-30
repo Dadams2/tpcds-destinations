@@ -1,0 +1,9 @@
+{
+ "description": "Endpoint: random moves (beta 0); only arrival knows the target.",
+ "model": "presets/literature.json",
+ "profile": "literature",
+ "rationality": 0.0,
+ "share": 0.5,
+ "max_steps": 60,
+ "infeasible": "feasible"
+}

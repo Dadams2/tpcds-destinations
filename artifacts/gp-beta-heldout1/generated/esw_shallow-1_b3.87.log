@@ -1,0 +1,63 @@
+{
+ "profile": "esw",
+ "model": "profiles/process-model-v2-length-lognormal/model-esw.json",
+ "seeds": [
+  190,
+  191,
+  192,
+  193,
+  194,
+  195,
+  196,
+  197,
+  198,
+  199
+ ],
+ "per_seed": 100,
+ "arm": "shallow-1",
+ "depths_file": "profiles/directed-v1/directed.json",
+ "directed_share": 0.5,
+ "length_model": "semimarkov",
+ "infeasible": "skip",
+ "max_steps": 157,
+ "rationality": 3.87,
+ "directed_share_by_strategy": [
+  0.5,
+  0.5
+ ],
+ "depth_distribution": [
+  0.7082,
+  0.1674,
+  0.0858,
+  0.03,
+  0.0086,
+  0.0
+ ],
+ "strategy_mix": [
+  0.228,
+  0.772
+ ],
+ "real_directed": null,
+ "generated_directed": 0.484,
+ "arrival_rate": 0.609504132231405,
+ "steps_median": 28.0,
+ "arrival_by_start": {
+  "1": 0.61
+ },
+ "arrival_by_depth": {
+  "2.0": 0.61
+ },
+ "endpoint_valid": {
+  "false": 0.012,
+  "true": 0.612
+ },
+ "directed_progress": {
+  "start_distance": 1.0,
+  "best_distance": 0.39,
+  "end_distance": 0.669,
+  "endpoint_jaccard": 0.658
+ }
+}
+action    add  backtrack  browse  collect   drop  group   jump  lookup  pivot  restart  start   stop  switch   view
+dataset                                                                                                            
+gp       0.07      0.195   0.332      0.0  0.009  0.029  0.008   0.044  0.008    0.037  0.029  0.029     0.0  0.211

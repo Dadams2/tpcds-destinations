@@ -1,0 +1,60 @@
+{
+ "profile": "esw",
+ "model": "profiles/process-model-v2-length-lognormal/model-esw.json",
+ "seeds": [
+  220,
+  221,
+  222,
+  223,
+  224,
+  225,
+  226,
+  227,
+  228,
+  229
+ ],
+ "per_seed": 100,
+ "arm": "shallow-2",
+ "depths_file": "profiles/directed-v1/directed.json",
+ "directed_share": 0.5,
+ "length_model": "semimarkov",
+ "infeasible": "skip",
+ "max_steps": 157,
+ "rationality": 3.87,
+ "directed_share_by_strategy": [
+  0.5,
+  0.5
+ ],
+ "depth_distribution": [
+  0.7082,
+  0.1674,
+  0.0858,
+  0.03,
+  0.0086,
+  0.0
+ ],
+ "strategy_mix": [
+  0.228,
+  0.772
+ ],
+ "real_directed": null,
+ "generated_directed": 0.5,
+ "arrival_rate": 0.43,
+ "steps_median": 30.0,
+ "arrival_by_start": {
+  "0": 0.43
+ },
+ "arrival_by_depth": {
+  "2.0": 0.43
+ },
+ "endpoint_valid": {
+  "false": 0.014,
+  "true": 0.436
+ },
+ "directed_progress": {
+  "start_distance": 2.0,
+  "best_distance": 0.644,
+  "end_distance": 1.02,
+  "endpoint_jaccard": 0.489
+ }
+}

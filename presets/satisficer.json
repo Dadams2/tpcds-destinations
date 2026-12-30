@@ -1,0 +1,11 @@
+{
+ "description": "Aspiration stopping: A(t) = 0.8 - 0.018 t (Sang et al. 2020; Simon 1955).",
+ "stop": "aspiration",
+ "stop_params": "a0=0.8,delta=0.018",
+ "model": "presets/literature.json",
+ "profile": "literature",
+ "rationality": 3.87,
+ "share": 0.5,
+ "max_steps": 60,
+ "infeasible": "feasible"
+}

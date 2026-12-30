@@ -1,0 +1,98 @@
+{
+ "output": "artifacts/tpcds-dest-dev3-effect-high",
+ "sf": 1.0,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "betas": [
+  "3.87"
+ ],
+ "families": [
+  "G1",
+  "G2"
+ ],
+ "sharing": [
+  "unique"
+ ],
+ "per_kind": 6,
+ "n_null": 4,
+ "max_steps": 40,
+ "p_back": 0.35,
+ "p_typo": 0.04,
+ "tau": 10.0,
+ "structural_gain": 0.55,
+ "tail_fraction": 0.5,
+ "compositional_swap": 1.0,
+ "methods": [
+  "random",
+  "current",
+  "crowd",
+  "insight_global",
+  "insight_context",
+  "predicate_relax",
+  "attention_belief",
+  "implicit_labels",
+  "insight_generic",
+  "subgroup_beam",
+  "aide_tree",
+  "dsm_box",
+  "markov",
+  "gru",
+  "transformer",
+  "markov_same",
+  "gru_same",
+  "transformer_same",
+  "goal_recog",
+  "goal_recog_matched"
+ ],
+ "models_dir": "artifacts/seqmodels-v1",
+ "llm_cmd": null,
+ "llm_settings": [
+  "G1:3.87",
+  "G2"
+ ],
+ "llm_per_setting": 100,
+ "rankers": [],
+ "ranker_families": [
+  "G2"
+ ],
+ "max_sessions": null,
+ "workers": 30,
+ "shard": "0/1",
+ "data_root": "data/tpcds_dest",
+ "llm_only": false,
+ "resummarize": false,
+ "include": [],
+ "db_dirs": {
+  "0": "data/tpcds_dest/sf1_seed0_cbaa277353",
+  "1": "data/tpcds_dest/sf1_seed1_1c64776cc2",
+  "2": "data/tpcds_dest/sf1_seed2_fbd04d5c58",
+  "3": "data/tpcds_dest/sf1_seed3_abbadd7807",
+  "4": "data/tpcds_dest/sf1_seed4_71e7cc1c9e"
+ },
+ "plant_config": {
+  "per_kind": 6,
+  "context_support": [
+   0.002,
+   0.02
+  ],
+  "min_context_rows": 40,
+  "max_overlap": 0.0,
+  "structural_gain": 0.55,
+  "compositional_swap": 1.0,
+  "tail_fraction": 0.5,
+  "max_attempts": 400,
+  "context_attempts": 5000
+ },
+ "gen": {
+  "p_back": 0.35,
+  "p_typo": 0.04,
+  "tau": 10.0,
+  "max_steps": 40
+ },
+ "llm_sessions": []
+}

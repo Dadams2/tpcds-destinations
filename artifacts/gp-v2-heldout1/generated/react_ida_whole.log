@@ -1,0 +1,75 @@
+2026-11-17 01:14:48,793 Built data/tpcds_dest/sf1_seed180_736daaf986: 2880404 rows, 24 plants
+2026-11-17 01:15:39,998 Built data/tpcds_dest/sf1_seed181_9300e785c3: 2880404 rows, 24 plants
+2026-11-17 01:16:32,350 Built data/tpcds_dest/sf1_seed182_7f2b068935: 2880404 rows, 24 plants
+2026-11-17 01:17:23,920 Built data/tpcds_dest/sf1_seed183_a777fbad5c: 2880404 rows, 24 plants
+2026-11-17 01:18:16,924 Built data/tpcds_dest/sf1_seed184_b764fb38ef: 2880404 rows, 24 plants
+2026-11-17 01:19:07,869 Built data/tpcds_dest/sf1_seed185_0f59d4b8ee: 2880404 rows, 24 plants
+2026-11-17 01:20:01,530 Built data/tpcds_dest/sf1_seed186_ca2aa3dbe3: 2880404 rows, 24 plants
+2026-11-17 01:20:53,103 Built data/tpcds_dest/sf1_seed187_e8e8f0b3c2: 2880404 rows, 24 plants
+2026-11-17 01:21:44,822 Built data/tpcds_dest/sf1_seed188_693f98bbd2: 2880404 rows, 24 plants
+2026-11-17 01:22:37,847 Built data/tpcds_dest/sf1_seed189_04499c910d: 2880404 rows, 24 plants
+{
+ "profile": "react_ida",
+ "model": "profiles/process-model-v1/model-react_ida.json",
+ "seeds": [
+  180,
+  181,
+  182,
+  183,
+  184,
+  185,
+  186,
+  187,
+  188,
+  189
+ ],
+ "per_seed": 100,
+ "arm": "whole",
+ "depths_file": "profiles/directed-v1/directed.json",
+ "directed_share": 0.5,
+ "length_model": "geometric",
+ "infeasible": "skip",
+ "max_steps": 60,
+ "directed_share_by_strategy": [
+  0.5,
+  0.5,
+  0.5
+ ],
+ "depth_distribution": [
+  0.7813218678132187,
+  0.19068093190680932,
+  0.0185981401859814,
+  0.0046995300469953,
+  0.0046995300469953,
+  0.0
+ ],
+ "strategy_mix": [
+  0.318,
+  0.046,
+  0.636
+ ],
+ "real_directed": null,
+ "generated_directed": 0.486,
+ "arrival_rate": 0.00411522633744856,
+ "steps_median": 4.0,
+ "arrival_by_start": {
+  "0": 0.004
+ },
+ "arrival_by_depth": {
+  "3.0": 0.005,
+  "4.0": 0.0
+ },
+ "endpoint_valid": {
+  "false": 0.008,
+  "true": 0.012
+ },
+ "directed_progress": {
+  "start_distance": 3.247,
+  "best_distance": 2.928,
+  "end_distance": 3.146,
+  "endpoint_jaccard": 0.026
+ }
+}
+action     add  backtrack  browse  collect  group   jump  pivot  restart  start  stop  switch   view
+dataset                                                                                             
+gp       0.095      0.204     0.0      0.0  0.277  0.001  0.003    0.001   0.13  0.13   0.001  0.159

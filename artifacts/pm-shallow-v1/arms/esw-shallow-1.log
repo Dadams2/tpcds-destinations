@@ -1,0 +1,55 @@
+{
+ "profile": "esw",
+ "model": "profiles/process-model-v1/model.json",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "per_seed": 200,
+ "arm": "shallow-1",
+ "depths_file": null,
+ "directed_share_by_strategy": [
+  0.0,
+  0.02,
+  0.016,
+  0.447
+ ],
+ "depth_distribution": [
+  1.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "strategy_mix": [
+  0.057,
+  0.497,
+  0.435,
+  0.011
+ ],
+ "real_directed": 0.017316017316017316,
+ "generated_directed": 0.023333333333333334,
+ "arrival_rate": 0.07142857142857142,
+ "steps_median": 15.0,
+ "arrival_by_start": {
+  "1": 0.071
+ },
+ "arrival_by_depth": {
+  "2.0": 0.071
+ },
+ "endpoint_valid": {
+  "false": 0.032,
+  "true": 0.071
+ },
+ "directed_progress": {
+  "start_distance": 1.0,
+  "best_distance": 0.929,
+  "end_distance": 1.857,
+  "endpoint_jaccard": 0.18
+ }
+}
+action     add  backtrack  browse  collect  drop  group  jump  lookup  pivot  restart  start   stop  switch   tune   view
+dataset                                                                                                                  
+gp       0.092      0.162   0.223    0.005  0.01  0.039  0.01   0.053  0.015    0.042  0.044  0.044   0.033  0.001  0.227

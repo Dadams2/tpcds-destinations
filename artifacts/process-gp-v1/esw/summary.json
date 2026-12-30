@@ -1,0 +1,47 @@
+{
+ "profile": "esw",
+ "model": "profiles/process-model-v1/model.json",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "per_seed": 200,
+ "directed_share_by_strategy": [
+  0.0,
+  0.02,
+  0.016,
+  0.447
+ ],
+ "depth_distribution": [
+  1.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "strategy_mix": [
+  0.057,
+  0.497,
+  0.435,
+  0.011
+ ],
+ "real_directed": 0.017316017316017316,
+ "generated_directed": 0.025,
+ "arrival_rate": 0.26666666666666666,
+ "steps_median": 13.0,
+ "arrival_by_depth": {
+  "1.0": 0.267
+ },
+ "endpoint_valid": {
+  "false": 0.024,
+  "true": 0.0
+ },
+ "directed_progress": {
+  "start_distance": 1.0,
+  "best_distance": 0.733,
+  "end_distance": 1.0,
+  "endpoint_jaccard": 0.274
+ }
+}

@@ -1,0 +1,127 @@
+600 specs, 600 to run, 24 workers, methods: ['goal_recog', 'goal_recog_nopeers', 'crowd', 'insight_global', 'attention_belief']
+50/600 sessions, 19 s
+100/600 sessions, 35 s
+150/600 sessions, 51 s
+200/600 sessions, 67 s
+250/600 sessions, 83 s
+300/600 sessions, 88 s
+350/600 sessions, 102 s
+400/600 sessions, 114 s
+450/600 sessions, 125 s
+500/600 sessions, 136 s
+550/600 sessions, 147 s
+600/600 sessions, 152 s
+.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3860: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+.venv/lib/python3.12/site-packages/numpy/_core/_methods.py:145: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3860: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+.venv/lib/python3.12/site-packages/numpy/_core/_methods.py:145: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3860: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+.venv/lib/python3.12/site-packages/numpy/_core/_methods.py:145: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3860: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+.venv/lib/python3.12/site-packages/numpy/_core/_methods.py:145: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3860: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+.venv/lib/python3.12/site-packages/numpy/_core/_methods.py:145: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3860: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+.venv/lib/python3.12/site-packages/numpy/_core/_methods.py:145: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3860: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+.venv/lib/python3.12/site-packages/numpy/_core/_methods.py:145: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3860: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+.venv/lib/python3.12/site-packages/numpy/_core/_methods.py:145: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3860: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+.venv/lib/python3.12/site-packages/numpy/_core/_methods.py:145: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3860: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+.venv/lib/python3.12/site-packages/numpy/_core/_methods.py:145: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3860: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+.venv/lib/python3.12/site-packages/numpy/_core/_methods.py:145: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3860: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+.venv/lib/python3.12/site-packages/numpy/_core/_methods.py:145: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3860: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+.venv/lib/python3.12/site-packages/numpy/_core/_methods.py:145: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3860: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+.venv/lib/python3.12/site-packages/numpy/_core/_methods.py:145: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3860: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+.venv/lib/python3.12/site-packages/numpy/_core/_methods.py:145: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+# TPC-DS destination benchmark
+
+Rule check (best trajectory vs best reference, unique sharing, 2+ steps before arrival):
+
+
+hit@5, search methods, unique, 1 step before arrival:
+
+| method | GP |
+|---|---|
+| attention_belief | 1.00 |
+| crowd | 0.00 |
+| goal_recog | 1.00 |
+| goal_recog_nopeers | 1.00 |
+| insight_global | 0.00 |
+
+hit@5 by fraction of the trajectory observed (unique, arrived sessions):
+
+|  | 0.1 | 0.3 | 0.5 | 0.7 | 0.9 |
+|---|---|---|---|---|---|
+| ('GP', 'attention_belief') | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 |
+| ('GP', 'crowd') | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| ('GP', 'goal_recog') | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 |
+| ('GP', 'goal_recog_nopeers') | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 |
+| ('GP', 'insight_global') | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+
+Post-hoc elicitation without anchoring (unique, arrived sessions):
+
+| method | coverage | sessions | ended_early | steps_saved | wrong_shown |
+|---|---|---|---|---|---|
+| attention_belief | 0.25 | 0.00 |  |  |  |
+| attention_belief | 0.50 | 0.00 |  |  |  |
+| attention_belief | 1.00 | 0.00 |  |  |  |
+| crowd | 0.25 | 0.00 |  |  |  |
+| crowd | 0.50 | 0.00 |  |  |  |
+| crowd | 1.00 | 0.00 |  |  |  |
+| goal_recog | 0.25 | 0.00 |  |  |  |
+| goal_recog | 0.50 | 0.00 |  |  |  |
+| goal_recog | 1.00 | 0.00 |  |  |  |
+| goal_recog_nopeers | 0.25 | 0.00 |  |  |  |
+| goal_recog_nopeers | 0.50 | 0.00 |  |  |  |
+| goal_recog_nopeers | 1.00 | 0.00 |  |  |  |
+| insight_global | 0.25 | 0.00 |  |  |  |
+| insight_global | 0.50 | 0.00 |  |  |  |
+| insight_global | 1.00 | 0.00 |  |  |  |
+
+Arrival rate and realised directedness by generator (per session, null sessions excluded):
+
+family  beta  sessions  arrived  improving
+    GP   NaN       465    0.112       0.17
+
+Null sessions (no target): share of prefixes where a top-5 candidate matches some plant:
+
+Series([], )
+

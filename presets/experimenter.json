@@ -1,0 +1,10 @@
+{
+ "description": "Experimenter strategy only (Klahr 2000: ~18.4 experiments, a third without a hypothesis).",
+ "strategy": 1,
+ "model": "presets/literature.json",
+ "profile": "literature",
+ "rationality": 3.87,
+ "share": 0.5,
+ "max_steps": 60,
+ "infeasible": "feasible"
+}

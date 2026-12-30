@@ -1,0 +1,26 @@
+sharing,setting,slice,group,method,sessions,hitk,jk,p10
+unique,GP,1 before,search,attention_belief,2,1.0,1.0,0.7
+unique,GP,1 before,search,crowd,2,0.0,0.0025807751365478143,0.0
+unique,GP,1 before,search,goal_recog,2,1.0,1.0,1.0
+unique,GP,1 before,search,goal_recog_nopeers,2,1.0,1.0,1.0
+unique,GP,1 before,search,insight_global,2,0.0,0.029654608173611856,0.35
+unique,GP,2 before,search,attention_belief,2,0.0,0.015205854692561466,0.45
+unique,GP,2 before,search,crowd,2,0.0,0.0025807751365478143,0.0
+unique,GP,2 before,search,goal_recog,2,0.5,0.5109618559574605,0.75
+unique,GP,2 before,search,goal_recog_nopeers,2,0.5,0.5011171213546566,0.5
+unique,GP,2 before,search,insight_global,2,0.0,0.029654608173611856,0.35
+unique,GP,3+ before,search,attention_belief,1,0.125,0.13193183669381342,0.25625000000000003
+unique,GP,3+ before,search,crowd,1,0.0,0.002982951452646553,0.0
+unique,GP,3+ before,search,goal_recog,1,0.125,0.1338024352853627,0.26875
+unique,GP,3+ before,search,goal_recog_nopeers,1,0.125,0.13442119909056607,0.33125000000000004
+unique,GP,3+ before,search,insight_global,1,0.0,0.003982979834804279,0.1
+unique,GP,never arrives,search,attention_belief,96,0.04346943697503745,0.04461542447001063,0.2322570509072199
+unique,GP,never arrives,search,crowd,96,0.0,0.005681542893878652,0.17708333333333334
+unique,GP,never arrives,search,goal_recog,96,0.07567891824751581,0.07454113937856365,0.28373249673602796
+unique,GP,never arrives,search,goal_recog_nopeers,96,0.10829300554910311,0.09495150676458812,0.3072772083651591
+unique,GP,never arrives,search,insight_global,96,0.11458333333333333,0.07731296299489683,0.296875
+unique,GP,no history,search,attention_belief,153,0.0,0.0,0.19673202614379087
+unique,GP,no history,search,crowd,153,0.0,0.008233422371958449,0.18562091503267975
+unique,GP,no history,search,goal_recog,153,0.0,0.012150195571978686,0.20784313725490197
+unique,GP,no history,search,goal_recog_nopeers,153,0.026143790849673203,0.031585940472961635,0.24052287581699344
+unique,GP,no history,search,insight_global,153,0.08496732026143791,0.06552337947317151,0.2993464052287582

@@ -1,0 +1,26 @@
+sharing,setting,slice,group,method,sessions,hitk,jk,p10
+unique,GP,1 before,search,attention_belief,3,0.3333333333333333,0.35543391012101927,0.7333333333333334
+unique,GP,1 before,search,crowd,3,0.0,0.0010258011126131384,0.20000000000000004
+unique,GP,1 before,search,goal_recog,3,0.6666666666666666,0.6825020699873622,0.8333333333333334
+unique,GP,1 before,search,goal_recog_nopeers,3,0.6666666666666666,0.6825020699873622,0.8333333333333334
+unique,GP,1 before,search,insight_global,3,0.0,0.10276791798693537,0.3666666666666667
+unique,GP,2 before,search,attention_belief,1,0.0,0.0,0.2
+unique,GP,2 before,search,crowd,1,0.0,0.0006806425265450585,0.2
+unique,GP,2 before,search,goal_recog,1,0.0,0.0015432098765432098,0.2
+unique,GP,2 before,search,goal_recog_nopeers,1,0.0,0.0015432098765432098,0.2
+unique,GP,2 before,search,insight_global,1,0.0,0.0024096385542168677,0.1
+unique,GP,3+ before,search,attention_belief,1,0.3076923076923077,0.3078110161443495,0.23076923076923078
+unique,GP,3+ before,search,crowd,1,0.0,0.0006806425265450585,0.2
+unique,GP,3+ before,search,goal_recog,1,0.7692307692307693,0.7695868945868946,0.5076923076923077
+unique,GP,3+ before,search,goal_recog_nopeers,1,0.7692307692307693,0.7695868945868946,0.7076923076923076
+unique,GP,3+ before,search,insight_global,1,0.0,0.0024096385542168677,0.1
+unique,GP,never arrives,search,attention_belief,171,0.050626566416040096,0.05244907700003042,0.2430005569479254
+unique,GP,never arrives,search,crowd,171,0.0,0.004180180504726593,0.20175438596491227
+unique,GP,never arrives,search,goal_recog,171,0.059120022277917,0.06312658175760628,0.2581481481481481
+unique,GP,never arrives,search,goal_recog_nopeers,171,0.08056251740462267,0.07283048498338342,0.2619653299916458
+unique,GP,never arrives,search,insight_global,171,0.08187134502923976,0.0606696592058858,0.2754385964912281
+unique,GP,no history,search,attention_belief,175,0.0,0.0,0.1931428571428572
+unique,GP,no history,search,crowd,175,0.0,0.004108924542377131,0.20228571428571432
+unique,GP,no history,search,goal_recog,175,0.011428571428571429,0.01472441393020091,0.21371428571428575
+unique,GP,no history,search,goal_recog_nopeers,175,0.04,0.039378610902578354,0.2502857142857143
+unique,GP,no history,search,insight_global,175,0.08,0.06106498335733152,0.2771428571428572

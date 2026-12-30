@@ -1,0 +1,62 @@
+{
+ "profile": "react_ida",
+ "model": "profiles/process-model-v1/model-react_ida.json",
+ "seeds": [
+  190,
+  191,
+  192,
+  193,
+  194,
+  195,
+  196,
+  197,
+  198,
+  199
+ ],
+ "per_seed": 100,
+ "arm": "shallow-1",
+ "depths_file": "profiles/directed-v1/directed.json",
+ "directed_share": 0.5,
+ "length_model": "geometric",
+ "infeasible": "skip",
+ "max_steps": 60,
+ "rationality": 1.0,
+ "directed_share_by_strategy": [
+  0.5,
+  0.5,
+  0.5
+ ],
+ "depth_distribution": [
+  0.7813218678132187,
+  0.19068093190680932,
+  0.0185981401859814,
+  0.0046995300469953,
+  0.0046995300469953,
+  0.0
+ ],
+ "strategy_mix": [
+  0.318,
+  0.046,
+  0.636
+ ],
+ "real_directed": null,
+ "generated_directed": 0.484,
+ "arrival_rate": 0.010330578512396695,
+ "steps_median": 3.0,
+ "arrival_by_start": {
+  "1": 0.01
+ },
+ "arrival_by_depth": {
+  "2.0": 0.01
+ },
+ "endpoint_valid": {
+  "false": 0.07,
+  "true": 0.029
+ },
+ "directed_progress": {
+  "start_distance": 1.0,
+  "best_distance": 0.99,
+  "end_distance": 1.388,
+  "endpoint_jaccard": 0.308
+ }
+}

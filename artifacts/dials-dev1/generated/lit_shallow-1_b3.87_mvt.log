@@ -1,0 +1,71 @@
+{
+ "profile": "literature",
+ "model": "presets/literature.json",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "per_seed": 100,
+ "arm": "shallow-1",
+ "depths_file": null,
+ "directed_share": 0.5,
+ "length_model": "semimarkov",
+ "infeasible": "skip",
+ "max_steps": 60,
+ "rationality": 3.87,
+ "dials": {
+  "gamma": null,
+  "switch_on": "step",
+  "switch_goal": "unrelated",
+  "concurrent": 1,
+  "alpha": null,
+  "notice": 1.0,
+  "stop": "mvt",
+  "stop_params": {
+   "w": 11
+  },
+  "budget": null,
+  "budget_params": null
+ },
+ "dials_label": "mvt:w=11",
+ "directed_share_by_strategy": [
+  0.5,
+  0.5
+ ],
+ "depth_distribution": null,
+ "strategy_mix": [
+  0.35,
+  0.65
+ ],
+ "real_directed": null,
+ "generated_directed": 0.492,
+ "arrival_rate": 0.6097560975609756,
+ "steps_median": 12.0,
+ "arrival_by_start": {
+  "1": 0.61
+ },
+ "arrival_by_depth": {
+  "2.0": 0.61
+ },
+ "endpoint_valid": {
+  "false": 0.049,
+  "true": 0.64
+ },
+ "directed_progress": {
+  "start_distance": 1.0,
+  "best_distance": 0.394,
+  "end_distance": 0.805,
+  "endpoint_jaccard": 0.658
+ }
+}
+action     add  backtrack   drop  group   jump  pivot  restart  start   stop  switch   tune   view
+dataset                                                                                           
+gp       0.122      0.122  0.044  0.217  0.006  0.173    0.003  0.073  0.073   0.013  0.002  0.152

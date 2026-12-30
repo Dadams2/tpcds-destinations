@@ -1,0 +1,69 @@
+{
+ "profile": "literature",
+ "model": "presets/literature.json",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "per_seed": 100,
+ "arm": "shallow-1",
+ "depths_file": null,
+ "directed_share": 0.5,
+ "length_model": "semimarkov",
+ "infeasible": "skip",
+ "max_steps": 60,
+ "rationality": Infinity,
+ "dials": {
+  "gamma": null,
+  "switch_on": "step",
+  "switch_goal": "unrelated",
+  "concurrent": 1,
+  "alpha": null,
+  "notice": 1.0,
+  "stop": "model",
+  "stop_params": null,
+  "budget": "green",
+  "budget_params": {
+   "b0": 15,
+   "g": 3
+  }
+ },
+ "dials_label": "green:b0=15,g=3",
+ "directed_share_by_strategy": [
+  0.5,
+  0.5
+ ],
+ "depth_distribution": null,
+ "strategy_mix": [
+  0.35,
+  0.65
+ ],
+ "real_directed": null,
+ "generated_directed": 0.492,
+ "arrival_rate": 0.6727642276422764,
+ "steps_median": 15.0,
+ "arrival_by_start": {
+  "1": 0.673
+ },
+ "arrival_by_depth": {
+  "2.0": 0.673
+ },
+ "endpoint_valid": {
+  "false": 0.065,
+  "true": 0.685
+ },
+ "directed_progress": {
+  "start_distance": 1.0,
+  "best_distance": 0.327,
+  "end_distance": 0.612,
+  "endpoint_jaccard": 0.725
+ }
+}

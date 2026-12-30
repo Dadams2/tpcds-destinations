@@ -1,0 +1,521 @@
+estimate,seed,n_sessions,value
+"esw, two to go, off: d = goal_recog - insight_global",220,31,0.4479788741623004
+"esw, two to go, off: d = goal_recog - insight_global",221,23,0.3867148618133479
+"esw, two to go, off: d = goal_recog - insight_global",222,32,0.4115453823582094
+"esw, two to go, off: d = goal_recog - insight_global",223,25,0.325805063263951
+"esw, two to go, off: d = goal_recog - insight_global",224,30,0.3296642703971196
+"esw, two to go, off: d = goal_recog - insight_global",225,36,0.287701288938752
+"esw, two to go, off: d = goal_recog - insight_global",226,27,0.30102172559459567
+"esw, two to go, off: d = goal_recog - insight_global",227,26,0.3790146958089389
+"esw, two to go, off: d = goal_recog - insight_global",228,32,0.39627810711577255
+"esw, two to go, off: d = goal_recog - insight_global",229,28,0.33957484985896896
+"esw, two to go, off: d = goal_recog - attention_belief",220,31,0.24630835102189508
+"esw, two to go, off: d = goal_recog - attention_belief",221,23,0.2719053791278649
+"esw, two to go, off: d = goal_recog - attention_belief",222,32,0.30828452813563106
+"esw, two to go, off: d = goal_recog - attention_belief",223,25,0.2604056892301749
+"esw, two to go, off: d = goal_recog - attention_belief",224,30,0.2674371676500462
+"esw, two to go, off: d = goal_recog - attention_belief",225,36,0.27580618680385166
+"esw, two to go, off: d = goal_recog - attention_belief",226,27,0.25956456432605957
+"esw, two to go, off: d = goal_recog - attention_belief",227,26,0.25748920567052885
+"esw, two to go, off: d = goal_recog - attention_belief",228,32,0.3347512323717148
+"esw, two to go, off: d = goal_recog - attention_belief",229,28,0.28942901591475606
+"esw, two to go, g0.65U: d = goal_recog - insight_global",220,31,0.04915133024714579
+"esw, two to go, g0.65U: d = goal_recog - insight_global",221,23,-0.08673016180105324
+"esw, two to go, g0.65U: d = goal_recog - insight_global",222,32,-0.02497718532235309
+"esw, two to go, g0.65U: d = goal_recog - insight_global",223,25,-0.02745072698800219
+"esw, two to go, g0.65U: d = goal_recog - insight_global",224,30,-0.07860812901166805
+"esw, two to go, g0.65U: d = goal_recog - insight_global",225,36,-0.07852083375835352
+"esw, two to go, g0.65U: d = goal_recog - insight_global",226,27,-0.09640426546102589
+"esw, two to go, g0.65U: d = goal_recog - insight_global",227,26,0.021118270254387988
+"esw, two to go, g0.65U: d = goal_recog - insight_global",228,32,-0.14207761967936286
+"esw, two to go, g0.65U: d = goal_recog - insight_global",229,28,-0.03951689927434858
+"esw, two to go, g1.0U: d = goal_recog - insight_global",220,31,0.019132932673541953
+"esw, two to go, g1.0U: d = goal_recog - insight_global",221,23,-0.12401380498079959
+"esw, two to go, g1.0U: d = goal_recog - insight_global",222,32,-0.08132946107904225
+"esw, two to go, g1.0U: d = goal_recog - insight_global",223,25,-0.05450156622377184
+"esw, two to go, g1.0U: d = goal_recog - insight_global",224,30,-0.08068552234075925
+"esw, two to go, g1.0U: d = goal_recog - insight_global",225,36,-0.15117030360453473
+"esw, two to go, g1.0U: d = goal_recog - insight_global",226,27,-0.11660298133225735
+"esw, two to go, g1.0U: d = goal_recog - insight_global",227,26,-0.009178401502646288
+"esw, two to go, g1.0U: d = goal_recog - insight_global",228,32,-0.12436731074201311
+"esw, two to go, g1.0U: d = goal_recog - insight_global",229,28,-0.05203088873443725
+"esw, two to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",220,31,-0.42884594148875843
+"esw, two to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",221,23,-0.5107286667941475
+"esw, two to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",222,32,-0.4928748434372517
+"esw, two to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",223,25,-0.3803066294877228
+"esw, two to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",224,30,-0.41034979273787886
+"esw, two to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",225,36,-0.4388715925432867
+"esw, two to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",226,27,-0.417624706926853
+"esw, two to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",227,26,-0.38819309731158513
+"esw, two to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",228,32,-0.5206454178577856
+"esw, two to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",229,28,-0.39160573859340625
+"esw, two to go: contrast aspiration - off, goal_recog - attention_belief",220,31,-0.03550976082520265
+"esw, two to go: contrast aspiration - off, goal_recog - attention_belief",221,23,-0.011407575526613022
+"esw, two to go: contrast aspiration - off, goal_recog - attention_belief",222,32,-0.04470911831571597
+"esw, two to go: contrast aspiration - off, goal_recog - attention_belief",223,25,-0.03710352173311507
+"esw, two to go: contrast aspiration - off, goal_recog - attention_belief",224,30,-0.04669357781155214
+"esw, two to go: contrast aspiration - off, goal_recog - attention_belief",225,36,-0.04376134860868166
+"esw, two to go: contrast aspiration - off, goal_recog - attention_belief",226,27,-0.004026596842965584
+"esw, two to go: contrast aspiration - off, goal_recog - attention_belief",227,26,-0.052913446593154514
+"esw, two to go: contrast aspiration - off, goal_recog - attention_belief",228,32,-0.037897958109196925
+"esw, two to go: contrast aspiration - off, goal_recog - attention_belief",229,28,-0.0434362847675569
+"esw, two to go, aspiration: d = goal_recog - attention_belief",220,31,0.21079859019669242
+"esw, two to go, aspiration: d = goal_recog - attention_belief",221,23,0.26049780360125185
+"esw, two to go, aspiration: d = goal_recog - attention_belief",222,32,0.2635754098199151
+"esw, two to go, aspiration: d = goal_recog - attention_belief",223,25,0.22330216749705978
+"esw, two to go, aspiration: d = goal_recog - attention_belief",224,30,0.2207435898384941
+"esw, two to go, aspiration: d = goal_recog - attention_belief",225,36,0.23204483819517
+"esw, two to go, aspiration: d = goal_recog - attention_belief",226,27,0.255537967483094
+"esw, two to go, aspiration: d = goal_recog - attention_belief",227,26,0.20457575907737435
+"esw, two to go, aspiration: d = goal_recog - attention_belief",228,32,0.29685327426251784
+"esw, two to go, aspiration: d = goal_recog - attention_belief",229,28,0.24599273114719916
+"esw, two to go: contrast frustration - off, goal_recog - attention_belief",220,31,-0.1438889961831854
+"esw, two to go: contrast frustration - off, goal_recog - attention_belief",221,23,-0.12904823627072207
+"esw, two to go: contrast frustration - off, goal_recog - attention_belief",222,32,-0.20363423051658344
+"esw, two to go: contrast frustration - off, goal_recog - attention_belief",223,25,-0.18031045113493677
+"esw, two to go: contrast frustration - off, goal_recog - attention_belief",224,30,-0.1854133581262367
+"esw, two to go: contrast frustration - off, goal_recog - attention_belief",225,36,-0.18415054306487455
+"esw, two to go: contrast frustration - off, goal_recog - attention_belief",226,27,-0.15943228919378444
+"esw, two to go: contrast frustration - off, goal_recog - attention_belief",227,26,-0.16421997490129808
+"esw, two to go: contrast frustration - off, goal_recog - attention_belief",228,32,-0.2196098633240957
+"esw, two to go: contrast frustration - off, goal_recog - attention_belief",229,28,-0.17293241727530026
+"esw, two to go, frustration: d = goal_recog - attention_belief",220,31,0.10241935483870968
+"esw, two to go, frustration: d = goal_recog - attention_belief",221,23,0.14285714285714285
+"esw, two to go, frustration: d = goal_recog - attention_belief",222,32,0.10465029761904762
+"esw, two to go, frustration: d = goal_recog - attention_belief",223,25,0.0800952380952381
+"esw, two to go, frustration: d = goal_recog - attention_belief",224,30,0.08202380952380953
+"esw, two to go, frustration: d = goal_recog - attention_belief",225,36,0.09165564373897708
+"esw, two to go, frustration: d = goal_recog - attention_belief",226,27,0.10013227513227513
+"esw, two to go, frustration: d = goal_recog - attention_belief",227,26,0.09326923076923076
+"esw, two to go, frustration: d = goal_recog - attention_belief",228,32,0.11514136904761904
+"esw, two to go, frustration: d = goal_recog - attention_belief",229,28,0.11649659863945579
+"esw, two to go: contrast mvt - off, goal_recog - attention_belief",220,31,-0.171039533817594
+"esw, two to go: contrast mvt - off, goal_recog - attention_belief",221,23,-0.14944161101192285
+"esw, two to go: contrast mvt - off, goal_recog - attention_belief",222,32,-0.26140952813563106
+"esw, two to go: contrast mvt - off, goal_recog - attention_belief",223,25,-0.22440568923017487
+"esw, two to go: contrast mvt - off, goal_recog - attention_belief",224,30,-0.2313260565389351
+"esw, two to go: contrast mvt - off, goal_recog - attention_belief",225,36,-0.21271094870861354
+"esw, two to go: contrast mvt - off, goal_recog - attention_belief",226,27,-0.20092258901741758
+"esw, two to go: contrast mvt - off, goal_recog - attention_belief",227,26,-0.1985148466961699
+"esw, two to go: contrast mvt - off, goal_recog - attention_belief",228,32,-0.25298039903838143
+"esw, two to go: contrast mvt - off, goal_recog - attention_belief",229,28,-0.21978615877189892
+"esw, two to go, mvt: d = goal_recog - attention_belief",220,31,0.07526881720430106
+"esw, two to go, mvt: d = goal_recog - attention_belief",221,23,0.12246376811594202
+"esw, two to go, mvt: d = goal_recog - attention_belief",222,32,0.046875
+"esw, two to go, mvt: d = goal_recog - attention_belief",223,25,0.036000000000000004
+"esw, two to go, mvt: d = goal_recog - attention_belief",224,30,0.03611111111111111
+"esw, two to go, mvt: d = goal_recog - attention_belief",225,36,0.0630952380952381
+"esw, two to go, mvt: d = goal_recog - attention_belief",226,27,0.05864197530864197
+"esw, two to go, mvt: d = goal_recog - attention_belief",227,26,0.05897435897435897
+"esw, two to go, mvt: d = goal_recog - attention_belief",228,32,0.08177083333333333
+"esw, two to go, mvt: d = goal_recog - attention_belief",229,28,0.06964285714285715
+"esw, two to go: contrast cutoff - off, goal_recog - attention_belief",220,31,0.10502157609667899
+"esw, two to go: contrast cutoff - off, goal_recog - attention_belief",221,23,0.07432111189216772
+"esw, two to go: contrast cutoff - off, goal_recog - attention_belief",222,32,0.10309205412614302
+"esw, two to go: contrast cutoff - off, goal_recog - attention_belief",223,25,0.06307422899580632
+"esw, two to go: contrast cutoff - off, goal_recog - attention_belief",224,30,0.05003676501167527
+"esw, two to go: contrast cutoff - off, goal_recog - attention_belief",225,36,0.13811497012225227
+"esw, two to go: contrast cutoff - off, goal_recog - attention_belief",226,27,0.07026083806198886
+"esw, two to go: contrast cutoff - off, goal_recog - attention_belief",227,26,0.05299603845974814
+"esw, two to go: contrast cutoff - off, goal_recog - attention_belief",228,32,0.12166348413785893
+"esw, two to go: contrast cutoff - off, goal_recog - attention_belief",229,28,0.10063039938452192
+"esw, two to go, cutoff: d = goal_recog - attention_belief",220,31,0.3513299271185741
+"esw, two to go, cutoff: d = goal_recog - attention_belief",221,23,0.3462264910200326
+"esw, two to go, cutoff: d = goal_recog - attention_belief",222,32,0.4113765822617741
+"esw, two to go, cutoff: d = goal_recog - attention_belief",223,25,0.32347991822598116
+"esw, two to go, cutoff: d = goal_recog - attention_belief",224,30,0.3174739326617215
+"esw, two to go, cutoff: d = goal_recog - attention_belief",225,36,0.4139211569261039
+"esw, two to go, cutoff: d = goal_recog - attention_belief",226,27,0.32982540238804847
+"esw, two to go, cutoff: d = goal_recog - attention_belief",227,26,0.310485244130277
+"esw, two to go, cutoff: d = goal_recog - attention_belief",228,32,0.45641471650957366
+"esw, two to go, cutoff: d = goal_recog - attention_belief",229,28,0.390059415299278
+"esw, one to go, off: d = goal_recog - insight_global",220,26,0.571485177469447
+"esw, one to go, off: d = goal_recog - insight_global",221,21,0.5460678819363423
+"esw, one to go, off: d = goal_recog - insight_global",222,31,0.5476032798328535
+"esw, one to go, off: d = goal_recog - insight_global",223,20,0.5611294480373428
+"esw, one to go, off: d = goal_recog - insight_global",224,29,0.47292610167140947
+"esw, one to go, off: d = goal_recog - insight_global",225,32,0.44653953395294954
+"esw, one to go, off: d = goal_recog - insight_global",226,26,0.40228268270013107
+"esw, one to go, off: d = goal_recog - insight_global",227,24,0.6797289353986331
+"esw, one to go, off: d = goal_recog - insight_global",228,29,0.4650195926849396
+"esw, one to go, off: d = goal_recog - insight_global",229,26,0.4509404612879885
+"esw, one to go, off: d = goal_recog - attention_belief",220,26,0.33119426471604607
+"esw, one to go, off: d = goal_recog - attention_belief",221,21,0.4017130064297318
+"esw, one to go, off: d = goal_recog - attention_belief",222,31,0.35434035325377067
+"esw, one to go, off: d = goal_recog - attention_belief",223,20,0.34240968169257646
+"esw, one to go, off: d = goal_recog - attention_belief",224,29,0.3263929807831494
+"esw, one to go, off: d = goal_recog - attention_belief",225,32,0.26896798701694324
+"esw, one to go, off: d = goal_recog - attention_belief",226,26,0.15036068081330745
+"esw, one to go, off: d = goal_recog - attention_belief",227,24,0.33752597822851405
+"esw, one to go, off: d = goal_recog - attention_belief",228,29,0.3425734594484032
+"esw, one to go, off: d = goal_recog - attention_belief",229,26,0.19285368888693297
+"esw, one to go, g0.65U: d = goal_recog - insight_global",220,28,0.05983169271959432
+"esw, one to go, g0.65U: d = goal_recog - insight_global",221,21,-0.07488948247553516
+"esw, one to go, g0.65U: d = goal_recog - insight_global",222,32,-0.012278958511447207
+"esw, one to go, g0.65U: d = goal_recog - insight_global",223,20,-0.01945594918465526
+"esw, one to go, g0.65U: d = goal_recog - insight_global",224,30,-0.061350568334682616
+"esw, one to go, g0.65U: d = goal_recog - insight_global",225,33,-0.09560073921700037
+"esw, one to go, g0.65U: d = goal_recog - insight_global",226,26,-0.05573994536659344
+"esw, one to go, g0.65U: d = goal_recog - insight_global",227,24,0.019871822720129252
+"esw, one to go, g0.65U: d = goal_recog - insight_global",228,29,-0.10260900967448787
+"esw, one to go, g0.65U: d = goal_recog - insight_global",229,26,-0.015065930277967116
+"esw, one to go, g1.0U: d = goal_recog - insight_global",220,28,0.026415630790483396
+"esw, one to go, g1.0U: d = goal_recog - insight_global",221,21,-0.11597024162517042
+"esw, one to go, g1.0U: d = goal_recog - insight_global",222,32,-0.07735925782100049
+"esw, one to go, g1.0U: d = goal_recog - insight_global",223,21,-0.056142109300274114
+"esw, one to go, g1.0U: d = goal_recog - insight_global",224,30,-0.07536915317312633
+"esw, one to go, g1.0U: d = goal_recog - insight_global",225,33,-0.1424345528586186
+"esw, one to go, g1.0U: d = goal_recog - insight_global",226,26,-0.1178194963136894
+"esw, one to go, g1.0U: d = goal_recog - insight_global",227,24,-0.004571860234459228
+"esw, one to go, g1.0U: d = goal_recog - insight_global",228,29,-0.11547576188330945
+"esw, one to go, g1.0U: d = goal_recog - insight_global",229,26,-0.0419745629024918
+"esw, one to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",220,26,-0.5430375750796957
+"esw, one to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",221,21,-0.6620381235615126
+"esw, one to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",222,31,-0.6246930206250384
+"esw, one to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",223,20,-0.6125786628026306
+"esw, one to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",224,29,-0.5439976394367125
+"esw, one to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",225,32,-0.5916394523026857
+"esw, one to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",226,26,-0.5201021790138205
+"esw, one to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",227,24,-0.6843007956330922
+"esw, one to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",228,29,-0.5804953545682491
+"esw, one to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",229,26,-0.49291502419048033
+"esw, one to go: contrast aspiration - off, goal_recog - attention_belief",220,26,-0.010148764311272505
+"esw, one to go: contrast aspiration - off, goal_recog - attention_belief",221,21,-0.014092954523965636
+"esw, one to go: contrast aspiration - off, goal_recog - attention_belief",222,31,0.04909925938118973
+"esw, one to go: contrast aspiration - off, goal_recog - attention_belief",223,20,0.022262949614872553
+"esw, one to go: contrast aspiration - off, goal_recog - attention_belief",224,29,-0.016484020847639294
+"esw, one to go: contrast aspiration - off, goal_recog - attention_belief",225,32,-0.016075352902640817
+"esw, one to go: contrast aspiration - off, goal_recog - attention_belief",226,26,-0.005709245878471712
+"esw, one to go: contrast aspiration - off, goal_recog - attention_belief",227,24,0.01225465842336682
+"esw, one to go: contrast aspiration - off, goal_recog - attention_belief",228,29,0.00119351195797678
+"esw, one to go: contrast aspiration - off, goal_recog - attention_belief",229,26,0.038802050820724854
+"esw, one to go, aspiration: d = goal_recog - attention_belief",220,26,0.32104550040477353
+"esw, one to go, aspiration: d = goal_recog - attention_belief",221,21,0.3876200519057662
+"esw, one to go, aspiration: d = goal_recog - attention_belief",222,31,0.4034396126349604
+"esw, one to go, aspiration: d = goal_recog - attention_belief",223,20,0.364672631307449
+"esw, one to go, aspiration: d = goal_recog - attention_belief",224,29,0.30990895993551015
+"esw, one to go, aspiration: d = goal_recog - attention_belief",225,32,0.2528926341143024
+"esw, one to go, aspiration: d = goal_recog - attention_belief",226,26,0.14465143493483573
+"esw, one to go, aspiration: d = goal_recog - attention_belief",227,24,0.3497806366518809
+"esw, one to go, aspiration: d = goal_recog - attention_belief",228,29,0.3437669714063799
+"esw, one to go, aspiration: d = goal_recog - attention_belief",229,26,0.23165573970765785
+"esw, one to go: contrast frustration - off, goal_recog - attention_belief",220,26,-0.08760452112630249
+"esw, one to go: contrast frustration - off, goal_recog - attention_belief",221,21,-0.13187173658846194
+"esw, one to go: contrast frustration - off, goal_recog - attention_belief",222,31,-0.16079196615699648
+"esw, one to go: contrast frustration - off, goal_recog - attention_belief",223,20,-0.17574301502590975
+"esw, one to go: contrast frustration - off, goal_recog - attention_belief",224,29,-0.050530911817632175
+"esw, one to go: contrast frustration - off, goal_recog - attention_belief",225,32,-0.06063465368360989
+"esw, one to go: contrast frustration - off, goal_recog - attention_belief",226,26,-0.03497606542869206
+"esw, one to go: contrast frustration - off, goal_recog - attention_belief",227,24,-0.07363708933962518
+"esw, one to go: contrast frustration - off, goal_recog - attention_belief",228,29,-0.12418265485070198
+"esw, one to go: contrast frustration - off, goal_recog - attention_belief",229,26,0.06355656752332343
+"esw, one to go, frustration: d = goal_recog - attention_belief",220,26,0.2435897435897436
+"esw, one to go, frustration: d = goal_recog - attention_belief",221,21,0.2698412698412699
+"esw, one to go, frustration: d = goal_recog - attention_belief",222,31,0.19354838709677422
+"esw, one to go, frustration: d = goal_recog - attention_belief",223,20,0.16666666666666669
+"esw, one to go, frustration: d = goal_recog - attention_belief",224,29,0.27586206896551724
+"esw, one to go, frustration: d = goal_recog - attention_belief",225,32,0.20833333333333334
+"esw, one to go, frustration: d = goal_recog - attention_belief",226,26,0.11538461538461539
+"esw, one to go, frustration: d = goal_recog - attention_belief",227,24,0.2638888888888889
+"esw, one to go, frustration: d = goal_recog - attention_belief",228,29,0.21839080459770116
+"esw, one to go, frustration: d = goal_recog - attention_belief",229,26,0.25641025641025644
+"esw, one to go: contrast mvt - off, goal_recog - attention_belief",220,26,-0.10683529035707172
+"esw, one to go: contrast mvt - off, goal_recog - attention_belief",221,21,-0.1533003080170334
+"esw, one to go: contrast mvt - off, goal_recog - attention_belief",222,31,-0.18175970809248032
+"esw, one to go: contrast mvt - off, goal_recog - attention_belief",223,20,-0.13240968169257644
+"esw, one to go: contrast mvt - off, goal_recog - attention_belief",224,29,-0.050530911817632175
+"esw, one to go: contrast mvt - off, goal_recog - attention_belief",225,32,-0.07997989177884798
+"esw, one to go: contrast mvt - off, goal_recog - attention_belief",226,26,-0.08433503978766642
+"esw, one to go: contrast mvt - off, goal_recog - attention_belief",227,24,-0.09794264489518074
+"esw, one to go: contrast mvt - off, goal_recog - attention_belief",228,29,-0.12327953498206488
+"esw, one to go: contrast mvt - off, goal_recog - attention_belief",229,26,0.04945400342075933
+"esw, one to go, mvt: d = goal_recog - attention_belief",220,26,0.22435897435897434
+"esw, one to go, mvt: d = goal_recog - attention_belief",221,21,0.24841269841269842
+"esw, one to go, mvt: d = goal_recog - attention_belief",222,31,0.17258064516129035
+"esw, one to go, mvt: d = goal_recog - attention_belief",223,20,0.21000000000000002
+"esw, one to go, mvt: d = goal_recog - attention_belief",224,29,0.27586206896551724
+"esw, one to go, mvt: d = goal_recog - attention_belief",225,32,0.18898809523809523
+"esw, one to go, mvt: d = goal_recog - attention_belief",226,26,0.06602564102564103
+"esw, one to go, mvt: d = goal_recog - attention_belief",227,24,0.23958333333333334
+"esw, one to go, mvt: d = goal_recog - attention_belief",228,29,0.21929392446633825
+"esw, one to go, mvt: d = goal_recog - attention_belief",229,26,0.24230769230769234
+"esw, one to go: contrast cutoff - off, goal_recog - attention_belief",220,26,0.05887157170004164
+"esw, one to go: contrast cutoff - off, goal_recog - attention_belief",221,21,0.04840926315355756
+"esw, one to go: contrast cutoff - off, goal_recog - attention_belief",222,31,0.12021870419880662
+"esw, one to go: contrast cutoff - off, goal_recog - attention_belief",223,20,0.048979082208677624
+"esw, one to go: contrast cutoff - off, goal_recog - attention_belief",224,29,0.04803149068697773
+"esw, one to go: contrast cutoff - off, goal_recog - attention_belief",225,32,0.07154891267828149
+"esw, one to go: contrast cutoff - off, goal_recog - attention_belief",226,26,0.05391772622788117
+"esw, one to go: contrast cutoff - off, goal_recog - attention_belief",227,24,0.021470389183108812
+"esw, one to go: contrast cutoff - off, goal_recog - attention_belief",228,29,0.0499810624316869
+"esw, one to go: contrast cutoff - off, goal_recog - attention_belief",229,26,0.021452647208701787
+"esw, one to go, cutoff: d = goal_recog - attention_belief",220,26,0.3900658364160877
+"esw, one to go, cutoff: d = goal_recog - attention_belief",221,21,0.4501222695832894
+"esw, one to go, cutoff: d = goal_recog - attention_belief",222,31,0.47455905745257726
+"esw, one to go, cutoff: d = goal_recog - attention_belief",223,20,0.39138876390125404
+"esw, one to go, cutoff: d = goal_recog - attention_belief",224,29,0.37442447147012714
+"esw, one to go, cutoff: d = goal_recog - attention_belief",225,32,0.3405168996952247
+"esw, one to go, cutoff: d = goal_recog - attention_belief",226,26,0.2042784070411886
+"esw, one to go, cutoff: d = goal_recog - attention_belief",227,24,0.35899636741162294
+"esw, one to go, cutoff: d = goal_recog - attention_belief",228,29,0.39255452188009
+"esw, one to go, cutoff: d = goal_recog - attention_belief",229,26,0.2143063360956348
+"sqlshare, two to go, off: d = goal_recog - insight_global",220,10,0.11875
+"sqlshare, two to go, off: d = goal_recog - insight_global",221,12,0.1275252525252525
+"sqlshare, two to go, off: d = goal_recog - insight_global",222,15,-0.013606023606023603
+"sqlshare, two to go, off: d = goal_recog - insight_global",223,14,0.1771026592455164
+"sqlshare, two to go, off: d = goal_recog - insight_global",224,11,0.07504873294346978
+"sqlshare, two to go, off: d = goal_recog - insight_global",225,14,-0.024999999999999998
+"sqlshare, two to go, off: d = goal_recog - insight_global",226,10,0.101010101010101
+"sqlshare, two to go, off: d = goal_recog - insight_global",227,11,0.06738437001594896
+"sqlshare, two to go, off: d = goal_recog - insight_global",228,12,0.10416666666666667
+"sqlshare, two to go, off: d = goal_recog - insight_global",229,14,0.05442176870748299
+"sqlshare, two to go, off: d = goal_recog - attention_belief",220,10,0.1125
+"sqlshare, two to go, off: d = goal_recog - attention_belief",221,12,0.14166666666666666
+"sqlshare, two to go, off: d = goal_recog - attention_belief",222,15,0.10724053724053724
+"sqlshare, two to go, off: d = goal_recog - attention_belief",223,14,0.061897675736961456
+"sqlshare, two to go, off: d = goal_recog - attention_belief",224,11,0.04270777954988481
+"sqlshare, two to go, off: d = goal_recog - attention_belief",225,14,0.07619047619047621
+"sqlshare, two to go, off: d = goal_recog - attention_belief",226,10,0.08020202020202019
+"sqlshare, two to go, off: d = goal_recog - attention_belief",227,11,0.019936204146730464
+"sqlshare, two to go, off: d = goal_recog - attention_belief",228,12,0.027243589743589744
+"sqlshare, two to go, off: d = goal_recog - attention_belief",229,14,0.047619047619047616
+"sqlshare, two to go, g0.65U: d = goal_recog - insight_global",220,10,0.0020833333333333333
+"sqlshare, two to go, g0.65U: d = goal_recog - insight_global",221,12,-0.06121933621933623
+"sqlshare, two to go, g0.65U: d = goal_recog - insight_global",222,15,0.022222222222222223
+"sqlshare, two to go, g0.65U: d = goal_recog - insight_global",223,14,-0.026994582798154226
+"sqlshare, two to go, g0.65U: d = goal_recog - insight_global",224,11,-0.06709197235513024
+"sqlshare, two to go, g0.65U: d = goal_recog - insight_global",225,14,-0.176984126984127
+"sqlshare, two to go, g0.65U: d = goal_recog - insight_global",226,10,-0.10222222222222221
+"sqlshare, two to go, g0.65U: d = goal_recog - insight_global",227,11,0.009740259740259742
+"sqlshare, two to go, g0.65U: d = goal_recog - insight_global",228,12,0.0033316464237516893
+"sqlshare, two to go, g0.65U: d = goal_recog - insight_global",229,14,0.005952380952380959
+"sqlshare, two to go, g1.0U: d = goal_recog - insight_global",220,10,0.004166666666666667
+"sqlshare, two to go, g1.0U: d = goal_recog - insight_global",221,13,-0.09372294372294372
+"sqlshare, two to go, g1.0U: d = goal_recog - insight_global",222,15,-0.0866056166056166
+"sqlshare, two to go, g1.0U: d = goal_recog - insight_global",223,14,-0.03171605180533752
+"sqlshare, two to go, g1.0U: d = goal_recog - insight_global",224,11,-0.10175438596491228
+"sqlshare, two to go, g1.0U: d = goal_recog - insight_global",225,14,-0.1487528344671202
+"sqlshare, two to go, g1.0U: d = goal_recog - insight_global",226,10,-0.18595959595959596
+"sqlshare, two to go, g1.0U: d = goal_recog - insight_global",227,11,-0.008202323991797676
+"sqlshare, two to go, g1.0U: d = goal_recog - insight_global",228,12,-0.029183535762483132
+"sqlshare, two to go, g1.0U: d = goal_recog - insight_global",229,14,-0.041666666666666664
+"sqlshare, two to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",220,10,-0.11458333333333334
+"sqlshare, two to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",221,12,-0.2201298701298701
+"sqlshare, two to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",222,15,-0.07299959299959301
+"sqlshare, two to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",223,14,-0.2088187110508539
+"sqlshare, two to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",224,11,-0.17680311890838205
+"sqlshare, two to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",225,14,-0.12375283446712018
+"sqlshare, two to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",226,10,-0.286969696969697
+"sqlshare, two to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",227,11,-0.07558669400774663
+"sqlshare, two to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",228,12,-0.1333502024291498
+"sqlshare, two to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",229,14,-0.09608843537414966
+"sqlshare, two to go: contrast aspiration - off, goal_recog - attention_belief",220,10,-0.07749999999999999
+"sqlshare, two to go: contrast aspiration - off, goal_recog - attention_belief",221,12,0.052949836016696485
+"sqlshare, two to go: contrast aspiration - off, goal_recog - attention_belief",222,15,0.044150451174841426
+"sqlshare, two to go: contrast aspiration - off, goal_recog - attention_belief",223,14,0.027539649580762538
+"sqlshare, two to go: contrast aspiration - off, goal_recog - attention_belief",224,11,-0.0011027184509796602
+"sqlshare, two to go: contrast aspiration - off, goal_recog - attention_belief",225,14,0.11868085427019415
+"sqlshare, two to go: contrast aspiration - off, goal_recog - attention_belief",226,10,0.13174933726404317
+"sqlshare, two to go: contrast aspiration - off, goal_recog - attention_belief",227,11,0.028462064251537935
+"sqlshare, two to go: contrast aspiration - off, goal_recog - attention_belief",228,12,0.07498029748029748
+"sqlshare, two to go: contrast aspiration - off, goal_recog - attention_belief",229,14,0.13629239208932914
+"sqlshare, two to go, aspiration: d = goal_recog - attention_belief",220,31,0.128474770419036
+"sqlshare, two to go, aspiration: d = goal_recog - attention_belief",221,22,0.19158125143590257
+"sqlshare, two to go, aspiration: d = goal_recog - attention_belief",222,32,0.22748794455172547
+"sqlshare, two to go, aspiration: d = goal_recog - attention_belief",223,25,0.16052407122174564
+"sqlshare, two to go, aspiration: d = goal_recog - attention_belief",224,30,0.11135608097251751
+"sqlshare, two to go, aspiration: d = goal_recog - attention_belief",225,36,0.137542441987316
+"sqlshare, two to go, aspiration: d = goal_recog - attention_belief",226,27,0.16286295837010756
+"sqlshare, two to go, aspiration: d = goal_recog - attention_belief",227,26,0.1927328208989021
+"sqlshare, two to go, aspiration: d = goal_recog - attention_belief",228,32,0.16353179091413353
+"sqlshare, two to go, aspiration: d = goal_recog - attention_belief",229,28,0.08833260081295087
+"sqlshare, two to go: contrast frustration - off, goal_recog - attention_belief",220,10,-0.1125
+"sqlshare, two to go: contrast frustration - off, goal_recog - attention_belief",221,12,0.03888888888888889
+"sqlshare, two to go: contrast frustration - off, goal_recog - attention_belief",222,15,0.02609279609279608
+"sqlshare, two to go: contrast frustration - off, goal_recog - attention_belief",223,14,-0.04404053287981859
+"sqlshare, two to go: contrast frustration - off, goal_recog - attention_belief",224,11,-0.019980506822612085
+"sqlshare, two to go: contrast frustration - off, goal_recog - attention_belief",225,14,0.007142857142857133
+"sqlshare, two to go: contrast frustration - off, goal_recog - attention_belief",226,10,0.003131313131313135
+"sqlshare, two to go: contrast frustration - off, goal_recog - attention_belief",227,11,-0.019936204146730464
+"sqlshare, two to go: contrast frustration - off, goal_recog - attention_belief",228,12,0.036248473748473745
+"sqlshare, two to go: contrast frustration - off, goal_recog - attention_belief",229,14,0.026190476190476198
+"sqlshare, two to go, frustration: d = goal_recog - attention_belief",220,31,0.023387096774193553
+"sqlshare, two to go, frustration: d = goal_recog - attention_belief",221,22,0.12878787878787878
+"sqlshare, two to go, frustration: d = goal_recog - attention_belief",222,32,0.13820684523809523
+"sqlshare, two to go, frustration: d = goal_recog - attention_belief",223,25,0.016666666666666666
+"sqlshare, two to go, frustration: d = goal_recog - attention_belief",224,30,0.010833333333333332
+"sqlshare, two to go, frustration: d = goal_recog - attention_belief",225,36,0.06635802469135803
+"sqlshare, two to go, frustration: d = goal_recog - attention_belief",226,27,0.041666666666666664
+"sqlshare, two to go, frustration: d = goal_recog - attention_belief",227,26,0.054700854700854715
+"sqlshare, two to go, frustration: d = goal_recog - attention_belief",228,32,0.07700892857142858
+"sqlshare, two to go, frustration: d = goal_recog - attention_belief",229,28,0.022619047619047622
+"sqlshare, two to go: contrast mvt - off, goal_recog - attention_belief",220,10,-0.1125
+"sqlshare, two to go: contrast mvt - off, goal_recog - attention_belief",221,12,0.025000000000000005
+"sqlshare, two to go: contrast mvt - off, goal_recog - attention_belief",222,15,-0.04057387057387058
+"sqlshare, two to go: contrast mvt - off, goal_recog - attention_belief",223,14,-0.061897675736961456
+"sqlshare, two to go: contrast mvt - off, goal_recog - attention_belief",224,11,-0.027556264398369657
+"sqlshare, two to go: contrast mvt - off, goal_recog - attention_belief",225,14,0.030952380952380946
+"sqlshare, two to go: contrast mvt - off, goal_recog - attention_belief",226,10,-0.0552020202020202
+"sqlshare, two to go: contrast mvt - off, goal_recog - attention_belief",227,11,-0.019936204146730464
+"sqlshare, two to go: contrast mvt - off, goal_recog - attention_belief",228,12,-0.010576923076923076
+"sqlshare, two to go: contrast mvt - off, goal_recog - attention_belief",229,14,-0.011904761904761902
+"sqlshare, two to go, mvt: d = goal_recog - attention_belief",220,31,0.01075268817204301
+"sqlshare, two to go, mvt: d = goal_recog - attention_belief",221,22,0.07954545454545454
+"sqlshare, two to go, mvt: d = goal_recog - attention_belief",222,32,0.084375
+"sqlshare, two to go, mvt: d = goal_recog - attention_belief",223,25,0.0
+"sqlshare, two to go, mvt: d = goal_recog - attention_belief",224,30,0.005555555555555556
+"sqlshare, two to go, mvt: d = goal_recog - attention_belief",225,36,0.06944444444444445
+"sqlshare, two to go, mvt: d = goal_recog - attention_belief",226,27,0.009259259259259259
+"sqlshare, two to go, mvt: d = goal_recog - attention_belief",227,26,0.02564102564102564
+"sqlshare, two to go, mvt: d = goal_recog - attention_belief",228,32,0.059375
+"sqlshare, two to go, mvt: d = goal_recog - attention_belief",229,28,0.017857142857142856
+"sqlshare, two to go: contrast cutoff - off, goal_recog - attention_belief",220,10,-0.0814891818796484
+"sqlshare, two to go: contrast cutoff - off, goal_recog - attention_belief",221,12,0.12791540251272557
+"sqlshare, two to go: contrast cutoff - off, goal_recog - attention_belief",222,15,0.1597102472769709
+"sqlshare, two to go: contrast cutoff - off, goal_recog - attention_belief",223,14,0.011646684535883325
+"sqlshare, two to go: contrast cutoff - off, goal_recog - attention_belief",224,11,-0.04131248789090147
+"sqlshare, two to go: contrast cutoff - off, goal_recog - attention_belief",225,14,0.1661033445208322
+"sqlshare, two to go: contrast cutoff - off, goal_recog - attention_belief",226,10,0.14824625566004876
+"sqlshare, two to go: contrast cutoff - off, goal_recog - attention_belief",227,11,0.05151169319402402
+"sqlshare, two to go: contrast cutoff - off, goal_recog - attention_belief",228,12,0.11024802279955952
+"sqlshare, two to go: contrast cutoff - off, goal_recog - attention_belief",229,14,0.08700339069797199
+"sqlshare, two to go, cutoff: d = goal_recog - attention_belief",220,31,0.15531966846295825
+"sqlshare, two to go, cutoff: d = goal_recog - attention_belief",221,22,0.254458939497098
+"sqlshare, two to go, cutoff: d = goal_recog - attention_belief",222,32,0.34163443932926807
+"sqlshare, two to go, cutoff: d = goal_recog - attention_belief",223,25,0.20089836960425195
+"sqlshare, two to go, cutoff: d = goal_recog - attention_belief",224,30,0.10664639977569353
+"sqlshare, two to go, cutoff: d = goal_recog - attention_belief",225,36,0.1777892573425873
+"sqlshare, two to go, cutoff: d = goal_recog - attention_belief",226,27,0.20223102051509276
+"sqlshare, two to go, cutoff: d = goal_recog - attention_belief",227,26,0.24754835422232552
+"sqlshare, two to go, cutoff: d = goal_recog - attention_belief",228,32,0.22464419012687847
+"sqlshare, two to go, cutoff: d = goal_recog - attention_belief",229,28,0.10809650981521936
+"sqlshare, one to go, off: d = goal_recog - insight_global",220,9,0.6110673764182536
+"sqlshare, one to go, off: d = goal_recog - insight_global",221,11,0.4393939393939394
+"sqlshare, one to go, off: d = goal_recog - insight_global",222,12,0.30121336996336995
+"sqlshare, one to go, off: d = goal_recog - insight_global",223,11,0.5484389348025712
+"sqlshare, one to go, off: d = goal_recog - insight_global",224,11,0.6536239588871168
+"sqlshare, one to go, off: d = goal_recog - insight_global",225,13,0.42435897435897435
+"sqlshare, one to go, off: d = goal_recog - insight_global",226,9,0.5728395061728394
+"sqlshare, one to go, off: d = goal_recog - insight_global",227,10,0.6062865497076023
+"sqlshare, one to go, off: d = goal_recog - insight_global",228,11,0.5942507784613048
+"sqlshare, one to go, off: d = goal_recog - insight_global",229,13,0.5238095238095238
+"sqlshare, one to go, off: d = goal_recog - attention_belief",220,9,-0.10476333283350828
+"sqlshare, one to go, off: d = goal_recog - attention_belief",221,11,0.1787878787878788
+"sqlshare, one to go, off: d = goal_recog - attention_belief",222,12,0.11902472527472528
+"sqlshare, one to go, off: d = goal_recog - attention_belief",223,11,-0.016528925619834708
+"sqlshare, one to go, off: d = goal_recog - attention_belief",224,11,0.15621123515860358
+"sqlshare, one to go, off: d = goal_recog - attention_belief",225,13,0.2388888888888889
+"sqlshare, one to go, off: d = goal_recog - attention_belief",226,9,0.0617283950617284
+"sqlshare, one to go, off: d = goal_recog - attention_belief",227,10,0.13015995872033023
+"sqlshare, one to go, off: d = goal_recog - attention_belief",228,11,0.12453482190324296
+"sqlshare, one to go, off: d = goal_recog - attention_belief",229,13,0.17216117216117216
+"sqlshare, one to go, g0.65U: d = goal_recog - insight_global",220,9,0.1896876271876272
+"sqlshare, one to go, g0.65U: d = goal_recog - insight_global",221,11,-0.0650137741046832
+"sqlshare, one to go, g0.65U: d = goal_recog - insight_global",222,13,0.08681318681318681
+"sqlshare, one to go, g0.65U: d = goal_recog - insight_global",223,11,0.16587200678109768
+"sqlshare, one to go, g0.65U: d = goal_recog - insight_global",224,11,-0.06678185362395889
+"sqlshare, one to go, g0.65U: d = goal_recog - insight_global",225,13,0.07277167277167276
+"sqlshare, one to go, g0.65U: d = goal_recog - insight_global",226,9,0.030246913580246906
+"sqlshare, one to go, g0.65U: d = goal_recog - insight_global",227,10,0.01846282372598162
+"sqlshare, one to go, g0.65U: d = goal_recog - insight_global",228,11,0.10403631456263036
+"sqlshare, one to go, g0.65U: d = goal_recog - insight_global",229,14,0.15561224489795916
+"sqlshare, one to go, g1.0U: d = goal_recog - insight_global",220,9,0.03207671957671957
+"sqlshare, one to go, g1.0U: d = goal_recog - insight_global",221,12,-0.0715007215007215
+"sqlshare, one to go, g1.0U: d = goal_recog - insight_global",222,14,-0.0711080586080586
+"sqlshare, one to go, g1.0U: d = goal_recog - insight_global",223,11,-0.03671328671328671
+"sqlshare, one to go, g1.0U: d = goal_recog - insight_global",224,11,-0.08888888888888889
+"sqlshare, one to go, g1.0U: d = goal_recog - insight_global",225,13,-0.1681041181041181
+"sqlshare, one to go, g1.0U: d = goal_recog - insight_global",226,9,-0.19427609427609427
+"sqlshare, one to go, g1.0U: d = goal_recog - insight_global",227,10,-0.0031746031746031746
+"sqlshare, one to go, g1.0U: d = goal_recog - insight_global",228,11,-0.027051895472948104
+"sqlshare, one to go, g1.0U: d = goal_recog - insight_global",229,14,-0.007653061224489797
+"sqlshare, one to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",220,9,-0.5789906568415341
+"sqlshare, one to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",221,11,-0.5044077134986226
+"sqlshare, one to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",222,12,-0.3749135124135124
+"sqlshare, one to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",223,11,-0.5851522215158579
+"sqlshare, one to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",224,11,-0.7425128477760056
+"sqlshare, one to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",225,13,-0.5924630924630925
+"sqlshare, one to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",226,9,-0.7671156004489338
+"sqlshare, one to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",227,10,-0.6094611528822055
+"sqlshare, one to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",228,11,-0.6213026739342529
+"sqlshare, one to go: contrast gamma 1 unrelated - off, goal_recog - insight_global",229,13,-0.5128205128205129
+"sqlshare, one to go: contrast aspiration - off, goal_recog - attention_belief",220,9,0.20984269791287335
+"sqlshare, one to go: contrast aspiration - off, goal_recog - attention_belief",221,11,0.09065783054155148
+"sqlshare, one to go: contrast aspiration - off, goal_recog - attention_belief",222,12,0.05501381071503022
+"sqlshare, one to go: contrast aspiration - off, goal_recog - attention_belief",223,11,-0.03756746818244145
+"sqlshare, one to go: contrast aspiration - off, goal_recog - attention_belief",224,11,0.01838878701012895
+"sqlshare, one to go: contrast aspiration - off, goal_recog - attention_belief",225,13,0.0449525273438317
+"sqlshare, one to go: contrast aspiration - off, goal_recog - attention_belief",226,9,0.11698548365215032
+"sqlshare, one to go: contrast aspiration - off, goal_recog - attention_belief",227,10,-0.08286948616212311
+"sqlshare, one to go: contrast aspiration - off, goal_recog - attention_belief",228,11,0.16051604187135704
+"sqlshare, one to go: contrast aspiration - off, goal_recog - attention_belief",229,13,-0.08447834940360512
+"sqlshare, one to go, aspiration: d = goal_recog - attention_belief",220,27,0.28486712741885034
+"sqlshare, one to go, aspiration: d = goal_recog - attention_belief",221,19,0.22609699946600412
+"sqlshare, one to go, aspiration: d = goal_recog - attention_belief",222,29,0.19425204828705056
+"sqlshare, one to go, aspiration: d = goal_recog - attention_belief",223,21,0.15548263950520708
+"sqlshare, one to go, aspiration: d = goal_recog - attention_belief",224,29,0.2593775578574338
+"sqlshare, one to go, aspiration: d = goal_recog - attention_belief",225,34,0.25041454307915895
+"sqlshare, one to go, aspiration: d = goal_recog - attention_belief",226,25,0.193645194800256
+"sqlshare, one to go, aspiration: d = goal_recog - attention_belief",227,24,0.15637543301787685
+"sqlshare, one to go, aspiration: d = goal_recog - attention_belief",228,28,0.19494815707637375
+"sqlshare, one to go, aspiration: d = goal_recog - attention_belief",229,25,0.14441745395646124
+"sqlshare, one to go: contrast frustration - off, goal_recog - attention_belief",220,9,0.06772629579647121
+"sqlshare, one to go: contrast frustration - off, goal_recog - attention_belief",221,11,0.12424242424242425
+"sqlshare, one to go: contrast frustration - off, goal_recog - attention_belief",222,12,-0.09124694749694749
+"sqlshare, one to go: contrast frustration - off, goal_recog - attention_belief",223,11,-0.0137741046831956
+"sqlshare, one to go: contrast frustration - off, goal_recog - attention_belief",224,11,-0.034999113946482356
+"sqlshare, one to go: contrast frustration - off, goal_recog - attention_belief",225,13,-0.08504273504273503
+"sqlshare, one to go: contrast frustration - off, goal_recog - attention_belief",226,9,0.012345679012345678
+"sqlshare, one to go: contrast frustration - off, goal_recog - attention_belief",227,10,0.036506707946336446
+"sqlshare, one to go: contrast frustration - off, goal_recog - attention_belief",228,11,-0.033625730994152045
+"sqlshare, one to go: contrast frustration - off, goal_recog - attention_belief",229,13,0.03296703296703297
+"sqlshare, one to go, frustration: d = goal_recog - attention_belief",220,27,0.11111111111111113
+"sqlshare, one to go, frustration: d = goal_recog - attention_belief",221,19,0.1754385964912281
+"sqlshare, one to go, frustration: d = goal_recog - attention_belief",222,29,0.09195402298850576
+"sqlshare, one to go, frustration: d = goal_recog - attention_belief",223,21,2.64338815386942e-18
+"sqlshare, one to go, frustration: d = goal_recog - attention_belief",224,29,0.12643678160919541
+"sqlshare, one to go, frustration: d = goal_recog - attention_belief",225,34,0.09803921568627451
+"sqlshare, one to go, frustration: d = goal_recog - attention_belief",226,25,0.08
+"sqlshare, one to go, frustration: d = goal_recog - attention_belief",227,24,0.1527777777777778
+"sqlshare, one to go, frustration: d = goal_recog - attention_belief",228,28,0.07142857142857142
+"sqlshare, one to go, frustration: d = goal_recog - attention_belief",229,25,0.21333333333333335
+"sqlshare, one to go: contrast mvt - off, goal_recog - attention_belief",220,9,0.1492077772779527
+"sqlshare, one to go: contrast mvt - off, goal_recog - attention_belief",221,11,0.021212121212121203
+"sqlshare, one to go: contrast mvt - off, goal_recog - attention_belief",222,12,-0.15235805860805862
+"sqlshare, one to go: contrast mvt - off, goal_recog - attention_belief",223,11,-0.028925619834710748
+"sqlshare, one to go: contrast mvt - off, goal_recog - attention_belief",224,11,-0.05015062909799751
+"sqlshare, one to go: contrast mvt - off, goal_recog - attention_belief",225,13,-0.06581196581196581
+"sqlshare, one to go: contrast mvt - off, goal_recog - attention_belief",226,9,-0.0617283950617284
+"sqlshare, one to go: contrast mvt - off, goal_recog - attention_belief",227,10,-0.020159958720330225
+"sqlshare, one to go: contrast mvt - off, goal_recog - attention_belief",228,11,-0.09726209463051569
+"sqlshare, one to go: contrast mvt - off, goal_recog - attention_belief",229,13,0.03296703296703297
+"sqlshare, one to go, mvt: d = goal_recog - attention_belief",220,27,0.09259259259259259
+"sqlshare, one to go, mvt: d = goal_recog - attention_belief",221,19,0.0649122807017544
+"sqlshare, one to go, mvt: d = goal_recog - attention_belief",222,29,0.049425287356321845
+"sqlshare, one to go, mvt: d = goal_recog - attention_belief",223,21,0.011904761904761904
+"sqlshare, one to go, mvt: d = goal_recog - attention_belief",224,29,0.07471264367816093
+"sqlshare, one to go, mvt: d = goal_recog - attention_belief",225,34,0.09390756302521008
+"sqlshare, one to go, mvt: d = goal_recog - attention_belief",226,25,0.023333333333333334
+"sqlshare, one to go, mvt: d = goal_recog - attention_belief",227,24,0.09444444444444444
+"sqlshare, one to go, mvt: d = goal_recog - attention_belief",228,28,0.04404761904761905
+"sqlshare, one to go, mvt: d = goal_recog - attention_belief",229,25,0.20933333333333334
+"sqlshare, one to go: contrast cutoff - off, goal_recog - attention_belief",220,9,0.17751369532978728
+"sqlshare, one to go: contrast cutoff - off, goal_recog - attention_belief",221,11,0.030674090367799587
+"sqlshare, one to go: contrast cutoff - off, goal_recog - attention_belief",222,12,0.008215374990022681
+"sqlshare, one to go: contrast cutoff - off, goal_recog - attention_belief",223,11,-0.03315330813788815
+"sqlshare, one to go: contrast cutoff - off, goal_recog - attention_belief",224,11,-0.03808766319078148
+"sqlshare, one to go: contrast cutoff - off, goal_recog - attention_belief",225,13,0.04102672789675442
+"sqlshare, one to go: contrast cutoff - off, goal_recog - attention_belief",226,9,0.17987897585598733
+"sqlshare, one to go: contrast cutoff - off, goal_recog - attention_belief",227,10,-0.08431991451367986
+"sqlshare, one to go: contrast cutoff - off, goal_recog - attention_belief",228,11,0.16540971631715734
+"sqlshare, one to go: contrast cutoff - off, goal_recog - attention_belief",229,13,0.0377381239450205
+"sqlshare, one to go, cutoff: d = goal_recog - attention_belief",220,27,0.30733324733313316
+"sqlshare, one to go, cutoff: d = goal_recog - attention_belief",221,19,0.21654744211702695
+"sqlshare, one to go, cutoff: d = goal_recog - attention_belief",222,29,0.1414342705812116
+"sqlshare, one to go, cutoff: d = goal_recog - attention_belief",223,21,0.22248577746101386
+"sqlshare, one to go, cutoff: d = goal_recog - attention_belief",224,29,0.22874492858174195
+"sqlshare, one to go, cutoff: d = goal_recog - attention_belief",225,34,0.2288992654078524
+"sqlshare, one to go, cutoff: d = goal_recog - attention_belief",226,25,0.20059451090988667
+"sqlshare, one to go, cutoff: d = goal_recog - attention_belief",227,24,0.18038115204146887
+"sqlshare, one to go, cutoff: d = goal_recog - attention_belief",228,28,0.23450010671777693
+"sqlshare, one to go, cutoff: d = goal_recog - attention_belief",229,25,0.21663708026300607

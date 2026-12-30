@@ -1,0 +1,5 @@
+setting,sharing,sessions,with_goal,null_sessions,arrived,never_arrive,arrived_at_step_1,arrived_at_step_2,arrived_at_step_3_or_later,n_contributing,eligible_prefixes,eligible_per_session_mean,eligible_per_session_median,arrival_step_median,never_arrive_with_window_prefix
+G1 beta=3.87,shared,280,240,40,220,20,0,1,219,219,2370,10.821917808219178,8.0,10.0,20
+G1 beta=3.87,unique,280,240,40,229,11,0,0,229,229,2674,11.676855895196507,9.0,11.0,11
+G2,shared,280,240,40,230,10,0,0,230,230,4435,19.282608695652176,20.0,22.0,10
+G2,unique,280,240,40,230,10,0,0,230,230,4513,19.621739130434783,19.0,21.0,10

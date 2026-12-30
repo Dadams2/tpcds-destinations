@@ -1,0 +1,26 @@
+sharing,setting,slice,group,method,sessions,hitk,jk,p10
+unique,GP,1 before,search,attention_belief,5,0.8,0.8000875656742558,0.62
+unique,GP,1 before,search,crowd,5,0.0,0.0008141858787671158,0.1
+unique,GP,1 before,search,goal_recog,5,0.8,0.8000875656742558,0.7
+unique,GP,1 before,search,goal_recog_nopeers,5,0.8,0.8000875656742558,0.7
+unique,GP,1 before,search,insight_global,5,0.0,0.03519925919857762,0.27999999999999997
+unique,GP,2 before,search,attention_belief,2,0.5,0.5002189141856392,0.35
+unique,GP,2 before,search,crowd,2,0.0,0.0006559405942810768,0.1
+unique,GP,2 before,search,goal_recog,2,0.5,0.5002189141856392,0.55
+unique,GP,2 before,search,goal_recog_nopeers,2,0.5,0.5002189141856392,0.55
+unique,GP,2 before,search,insight_global,2,0.0,0.0,0.1
+unique,GP,3+ before,search,attention_belief,1,0.0,0.0006555954083466531,0.1
+unique,GP,3+ before,search,crowd,1,0.0,0.000807645609699709,0.0
+unique,GP,3+ before,search,goal_recog,1,0.0,0.0006555954083466531,0.1
+unique,GP,3+ before,search,goal_recog_nopeers,1,0.0,0.0006555954083466531,0.1
+unique,GP,3+ before,search,insight_global,1,0.0,0.0,0.1
+unique,GP,never arrives,search,attention_belief,282,0.2813737828365488,0.28845876850471425,0.37599112184922573
+unique,GP,never arrives,search,crowd,282,0.0,0.005303513947609624,0.20248226950354614
+unique,GP,never arrives,search,goal_recog,282,0.4046008576437237,0.4207723660926416,0.4850137546421965
+unique,GP,never arrives,search,goal_recog_nopeers,282,0.4243243932360537,0.4370769648295455,0.49470511266688777
+unique,GP,never arrives,search,insight_global,282,0.09219858156028368,0.06872435362046551,0.29113475177304965
+unique,GP,no history,search,attention_belief,313,1.0,1.0,0.7872204472843449
+unique,GP,no history,search,crowd,313,0.0,0.0048568004257223615,0.20031948881789138
+unique,GP,no history,search,goal_recog,313,1.0,1.0,0.7872204472843449
+unique,GP,no history,search,goal_recog_nopeers,313,1.0,1.0,0.7872204472843449
+unique,GP,no history,search,insight_global,313,0.08626198083067092,0.06576626146691768,0.28658146964856235

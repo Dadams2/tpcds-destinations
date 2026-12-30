@@ -1,0 +1,14 @@
+Built data/tpcds_shallow/sf1_seed9_60b8561eed: 2880404 rows, 24 plants
+Built data/tpcds_shallow/sf1_seed6_30a824619e: 2880404 rows, 24 plants
+Built data/tpcds_shallow/sf1_seed3_6c38d32f4f: 2880404 rows, 24 plants
+Built data/tpcds_shallow/sf1_seed8_f8bab12cd0: 2880404 rows, 24 plants
+Built data/tpcds_shallow/sf1_seed7_eae63403ed: 2880404 rows, 24 plants
+Built data/tpcds_shallow/sf1_seed5_80f5c45a61: 2880404 rows, 24 plants
+Built data/tpcds_shallow/sf1_seed4_0e417f8456: 2880404 rows, 24 plants
+data/tpcds_shallow/sf1_seed3_6c38d32f4f valid 24/24 rank1 24/24
+data/tpcds_shallow/sf1_seed4_0e417f8456 valid 24/24 rank1 24/24
+data/tpcds_shallow/sf1_seed5_80f5c45a61 valid 24/24 rank1 24/24
+data/tpcds_shallow/sf1_seed6_30a824619e valid 24/24 rank1 24/24
+data/tpcds_shallow/sf1_seed7_eae63403ed valid 24/24 rank1 24/24
+data/tpcds_shallow/sf1_seed8_f8bab12cd0 valid 24/24 rank1 24/24
+data/tpcds_shallow/sf1_seed9_60b8561eed valid 24/24 rank1 24/24

@@ -1,0 +1,15 @@
+sharing,setting,slice,group,method,sessions,hitk,jk,p10
+unique,GP,never arrives,search,attention_belief,4,0.125,0.1257175798077145,0.2125
+unique,GP,never arrives,search,current,4,0.0,0.04086857274707704,0.2125
+unique,GP,never arrives,search,goal_recog,4,0.125,0.12621190298280932,0.2125
+unique,GP,never arrives,search,insight_generic,4,0.25,0.15551648323683803,0.45
+unique,GP,never arrives,search,insight_global,4,0.25,0.1532960804186385,0.325
+unique,GP,never arrives,search,predicate_relax,4,0.0,0.08062676903910548,0.2625
+unique,GP,never arrives,search,random,4,0.0,0.015943786407991035,0.17500000000000002
+unique,GP,no history,search,attention_belief,4,0.0,0.0,0.15
+unique,GP,no history,search,current,4,0.0,0.0,0.15
+unique,GP,no history,search,goal_recog,4,0.0,0.0006315917227678015,0.15
+unique,GP,no history,search,insight_generic,4,0.25,0.15551648323683803,0.45
+unique,GP,no history,search,insight_global,4,0.25,0.1532960804186385,0.325
+unique,GP,no history,search,predicate_relax,4,0.0,0.0,0.15
+unique,GP,no history,search,random,4,0.0,0.00516329433998153,0.125

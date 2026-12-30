@@ -1,0 +1,53 @@
+{
+ "profile": "literature",
+ "model": "presets/literature.json",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "per_seed": 100,
+ "arm": "shallow-1",
+ "depths_file": null,
+ "directed_share": 0.5,
+ "length_model": "semimarkov",
+ "infeasible": "feasible",
+ "max_steps": 60,
+ "rationality": 3.87,
+ "directed_share_by_strategy": [
+  0.5,
+  0.5
+ ],
+ "depth_distribution": null,
+ "strategy_mix": [
+  0.35,
+  0.65
+ ],
+ "real_directed": null,
+ "generated_directed": 0.492,
+ "arrival_rate": 0.6056910569105691,
+ "steps_median": 10.0,
+ "arrival_by_start": {
+  "1": 0.606
+ },
+ "arrival_by_depth": {
+  "2.0": 0.606
+ },
+ "endpoint_valid": {
+  "false": 0.077,
+  "true": 0.632
+ },
+ "directed_progress": {
+  "start_distance": 1.0,
+  "best_distance": 0.394,
+  "end_distance": 0.756,
+  "endpoint_jaccard": 0.665
+ }
+}

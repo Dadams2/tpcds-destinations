@@ -1,0 +1,23 @@
+H11a  PASS  esw shallow-2: contrast -0.439 [-0.488, -0.388] n=290, threshold -0.32
+H11b  PASS  esw shallow-1: contrast -0.583 [-0.635, -0.531] n=264, threshold -0.40
+H11c  PASS  sqlshare shallow-2: contrast -0.147 [-0.222, -0.066] n=123, threshold -0.10
+H11d  PASS  sqlshare shallow-1: contrast -0.582 [-0.679, -0.484] n=110, threshold -0.45
+H12a  PASS  esw shallow-2: d -0.079 [-0.088, -0.070] n=290
+H12b  PASS  esw shallow-1: d -0.074 [-0.084, -0.064] n=270
+H12c  PASS  sqlshare shallow-2: d -0.073 [-0.103, -0.047] n=124
+H12d  PASS  sqlshare shallow-1: d -0.064 [-0.098, -0.031] n=114
+H13a  PASS  esw shallow-2: off goal_recog; aspiration goal_recog, frustration goal_recog, mvt goal_recog, cutoff goal_recog
+H13b  PASS  esw shallow-1: off goal_recog; aspiration goal_recog, frustration goal_recog, mvt goal_recog, cutoff goal_recog
+H13c  PASS  sqlshare shallow-2: off goal_recog; aspiration goal_recog, frustration goal_recog, mvt goal_recog, cutoff goal_recog
+H13d  PASS  sqlshare shallow-1: off goal_recog; aspiration goal_recog, frustration goal_recog, mvt goal_recog, cutoff goal_recog
+H14a  FAIL  esw shallow-2: aspiration -0.037 [-0.055, -0.019] inside; frustration -0.176 [-0.208, -0.145] OUTSIDE; mvt -0.214 [-0.247, -0.182] OUTSIDE; cutoff +0.091 [+0.069, +0.113] OUTSIDE
+H14b  FAIL  esw shallow-1: aspiration +0.006 [-0.012, +0.025] inside; frustration -0.082 [-0.130, -0.035] OUTSIDE; mvt -0.095 [-0.143, -0.048] OUTSIDE; cutoff +0.056 [+0.036, +0.076] inside
+H14c  FAIL  sqlshare shallow-2: aspiration +0.057 [+0.018, +0.094] inside; frustration -0.003 [-0.036, +0.026] inside; mvt -0.026 [-0.060, +0.003] inside; cutoff +0.079 [+0.036, +0.124] OUTSIDE
+H14d  FAIL  sqlshare shallow-1: aspiration +0.044 [-0.017, +0.103] OUTSIDE; frustration -0.002 [-0.054, +0.043] inside; mvt -0.031 [-0.082, +0.016] inside; cutoff +0.044 [-0.018, +0.107] OUTSIDE
+H15a  PASS  esw shallow-2 frustration: contrast -0.176 [-0.208, -0.145] n=290, threshold -0.13
+H15b  PASS  esw shallow-2 mvt: contrast -0.214 [-0.247, -0.182] n=290, threshold -0.16
+H15c  PASS  esw shallow-1 mvt: contrast -0.095 [-0.143, -0.048] n=264, threshold -0.08
+H15d  PASS  esw shallow-2 cutoff: contrast +0.091 [+0.069, +0.113] n=290, threshold +0.07
+H15e  FAIL  sqlshare shallow-2 aspiration: contrast +0.057 [+0.018, +0.094] n=123, threshold +0.06
+H15f  FAIL  sqlshare shallow-2 cutoff: contrast +0.079 [+0.036, +0.124] n=123, threshold +0.08
+H15 composite (at least five of six): does not hold (4 of 6)

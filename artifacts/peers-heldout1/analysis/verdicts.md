@@ -1,0 +1,21 @@
+| # | Rule | Result | Verdict |
+|---|---|---|---|
+| P1 | `goal_recog_nopeers` - `insight_global` >= +0.12, lower bound > 0 (ESW, two to go: the lead over mining with roles holds without the endpoints (H1a's threshold)) | 0.217 vs 0.086, +0.131 [+0.106, +0.156], seed-level [+0.096, +0.162], n = 904, seeds +/-: 10/0 | **pass** |
+| P2 | `goal_recog_nopeers` - `attention_belief` >= +0.15, lower bound > 0 (ESW, one to go: the lead over the local heuristic holds without the endpoints (H2a's threshold)) | 0.381 vs 0.150, +0.231 [+0.209, +0.253], seed-level [+0.209, +0.252], n = 874, seeds +/-: 10/0 | **pass** |
+| P3 | `goal_recog_nopeers` - `attention_belief` >= +0.10, lower bound > 0 (RDA, one to go: the lead over the local heuristic holds without the endpoints (H2b's threshold)) | 0.462 vs 0.311, +0.151 [+0.124, +0.179], seed-level [+0.118, +0.186], n = 488, seeds +/-: 10/0 | **pass** |
+| P4 | `goal_recog` - `goal_recog_nopeers`: upper bound < +0.02 (in the three cells of P1-P3 the endpoints add less than 0.02 to hit@5) | esw shallow-2: 0.210 vs 0.217, -0.006 [-0.011, -0.002], seed-level [-0.010, -0.003], n = 904, seeds +/-: 1/9<br>esw shallow-1: 0.331 vs 0.381, -0.050 [-0.060, -0.040], seed-level [-0.060, -0.041], n = 874, seeds +/-: 0/10<br>rda shallow-1: 0.439 vs 0.462, -0.023 [-0.036, -0.013], seed-level [-0.033, -0.013], n = 488, seeds +/-: 0/8 | **pass** |
+| P5 | `goal_recog` - `goal_recog_nopeers` <= -0.02, upper bound < 0 (ESW, one to go: the endpoints lower hit@5) | 0.331 vs 0.381, -0.050 [-0.060, -0.040], seed-level [-0.060, -0.041], n = 874, seeds +/-: 0/10 | **pass** |
+| P6 | the 95% interval of `goal_recog` - `goal_recog_nopeers` (hit@5) lies below 0 in at least 7 of the ten profile x arm cells (the endpoints lower hit@5 across profiles) | below 0 in 10 of 10; above 0 in 0:  | **pass** |
+| P7 | `goal_recog` - `goal_recog_nopeers` <= -0.02, upper bound < 0 (two to go, sessions without a goal: the endpoints lower the false-destination rate, in each profile) | esw shallow-2: 0.103 vs 0.159, -0.056 [-0.067, -0.045], seed-level [-0.088, -0.022], n = 896, seeds +/-: 2/8<br>sqlshare shallow-2: 0.159 vs 0.520, -0.361 [-0.399, -0.323], seed-level [-0.509, -0.210], n = 620, seeds +/-: 1/9<br>rda shallow-2: 0.035 vs 0.075, -0.040 [-0.051, -0.030], seed-level [-0.061, -0.022], n = 896, seeds +/-: 0/10<br>trivago shallow-2: 0.038 vs 0.281, -0.243 [-0.269, -0.217], seed-level [-0.328, -0.152], n = 877, seeds +/-: 1/9<br>react_ida shallow-2: 0.209 vs 0.528, -0.320 [-0.347, -0.292], seed-level [-0.401, -0.243], n = 890, seeds +/-: 0/10 | **pass** |
+| P8 | `goal_recog_nopeers` - `insight_global` <= -0.20, upper bound < 0 (two to go, sessions without a goal: without the endpoints goal recognition still names fewer false destinations than mining with roles, in each profile (H4's threshold)) | esw shallow-2: 0.159 vs 1.000, -0.841 [-0.853, -0.828], seed-level [-0.861, -0.817], n = 896, seeds +/-: 0/10<br>sqlshare shallow-2: 0.520 vs 1.000, -0.480 [-0.513, -0.446], seed-level [-0.611, -0.363], n = 620, seeds +/-: 0/10<br>rda shallow-2: 0.075 vs 1.000, -0.925 [-0.939, -0.910], seed-level [-0.946, -0.902], n = 896, seeds +/-: 0/10<br>trivago shallow-2: 0.281 vs 1.000, -0.719 [-0.744, -0.692], seed-level [-0.810, -0.635], n = 877, seeds +/-: 0/10<br>react_ida shallow-2: 0.528 vs 1.000, -0.472 [-0.501, -0.444], seed-level [-0.546, -0.404], n = 890, seeds +/-: 0/10 | **pass** |
+
+`goal_recog`'s own leads on the same sessions (no verdict; the threshold is the profile experiment's):
+
+| Profile | Arm | Against | Threshold | goal_recog | goal_recog_nopeers |
+|---|---|---|---|---|---|
+| esw | shallow-2 | insight_global | +0.12 | +0.124 [+0.099, +0.150], n = 904 | +0.131 [+0.106, +0.156], n = 904 |
+| esw | shallow-1 | attention_belief | +0.15 | +0.181 [+0.159, +0.203], n = 874 | +0.231 [+0.209, +0.253], n = 874 |
+| rda | shallow-1 | attention_belief | +0.10 | +0.128 [+0.103, +0.154], n = 488 | +0.151 [+0.124, +0.179], n = 488 |
+| trivago | shallow-1 | attention_belief | +0.13 | +0.141 [+0.113, +0.170], n = 534 | +0.167 [+0.138, +0.196], n = 534 |
+| sqlshare | shallow-2 | insight_global | +0.04 | +0.003 [-0.033, +0.038], n = 349 | +0.027 [-0.005, +0.059], n = 349 |
+| sqlshare | shallow-1 | attention_belief | +0.03 | +0.058 [+0.024, +0.094], n = 328 | +0.135 [+0.095, +0.175], n = 328 |

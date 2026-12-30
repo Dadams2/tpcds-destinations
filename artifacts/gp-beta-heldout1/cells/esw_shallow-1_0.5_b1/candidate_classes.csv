@@ -1,0 +1,8 @@
+method,target,valid_non_target,invalid
+attention_belief,0.08888888888888889,0.35555555555555557,0.5555555555555556
+current,0.0,0.0,1.0
+goal_recog,0.088,0.176,0.736
+insight_generic,0.0,0.4,0.6
+insight_global,0.0,0.696,0.30400000000000005
+predicate_relax,0.0,0.15789473684210525,0.8421052631578947
+random,0.0,0.0,1.0

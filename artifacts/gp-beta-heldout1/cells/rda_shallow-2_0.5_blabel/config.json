@@ -1,0 +1,147 @@
+{
+ "output": "artifacts/gp-beta-heldout1/cells/rda_shallow-2_0.5_blabel",
+ "sf": 1.0,
+ "seeds": [
+  190,
+  191,
+  192,
+  193,
+  194,
+  195,
+  196,
+  197,
+  198,
+  199
+ ],
+ "betas": [
+  "0.0",
+  "1.0",
+  "2.0",
+  "3.0",
+  "3.87",
+  "4.0",
+  "6.0",
+  "inf"
+ ],
+ "families": [
+  "GP"
+ ],
+ "sharing": [
+  "unique"
+ ],
+ "per_kind": null,
+ "view": "narrow",
+ "n_null": 4,
+ "max_steps": 40,
+ "p_back": 0.1,
+ "p_typo": 0.05,
+ "tau": 10.0,
+ "structural_gain": 0.35,
+ "tail_fraction": 0.3,
+ "compositional_swap": 0.8,
+ "methods": [
+  "goal_recog",
+  "insight_generic",
+  "insight_global",
+  "current",
+  "predicate_relax",
+  "attention_belief",
+  "random"
+ ],
+ "models_dir": null,
+ "llm_cmd": null,
+ "llm_settings": [
+  "G1:3.87",
+  "G2"
+ ],
+ "llm_per_setting": 100,
+ "rankers": [],
+ "process_model": null,
+ "process_profile": "rda",
+ "process_sessions": null,
+ "process_depth": "profile",
+ "process_arm": "shallow-2",
+ "process_depths": "profiles/directed-v1/directed.json",
+ "process_depths_key": "depths_all",
+ "process_share": 0.5,
+ "process_n": 60,
+ "process_max_steps": 60,
+ "process_infeasible": "skip",
+ "process_rationality": null,
+ "process_fits": [
+  "profiles/process-model-v1",
+  "profiles/process-model-v2-length-lognormal"
+ ],
+ "prereg": "tpcds-beta-prereg.md",
+ "shallow_root": "data/tpcds_shallow",
+ "ranker_families": [
+  "G2"
+ ],
+ "max_sessions": null,
+ "workers": 48,
+ "shard": "0/1",
+ "data_root": "data/tpcds_dest",
+ "llm_only": false,
+ "resummarize": false,
+ "include": [],
+ "db_dirs": {
+  "190": "data/tpcds_shallow/sf1_seed190_03fe877385",
+  "191": "data/tpcds_shallow/sf1_seed191_e68c9ff419",
+  "192": "data/tpcds_shallow/sf1_seed192_7f1d96df96",
+  "193": "data/tpcds_shallow/sf1_seed193_66e51eb24f",
+  "194": "data/tpcds_shallow/sf1_seed194_a377a9d4da",
+  "195": "data/tpcds_shallow/sf1_seed195_45e15f290e",
+  "196": "data/tpcds_shallow/sf1_seed196_ced21fc42a",
+  "197": "data/tpcds_shallow/sf1_seed197_f4ec90dc97",
+  "198": "data/tpcds_shallow/sf1_seed198_4c0d8dbf3f",
+  "199": "data/tpcds_shallow/sf1_seed199_3416c612da"
+ },
+ "plant_config": {
+  "per_kind": 8,
+  "context_support": [
+   0.002,
+   0.02
+  ],
+  "min_context_rows": 40,
+  "max_overlap": 0.05,
+  "structural_gain": 0.35,
+  "compositional_swap": 0.8,
+  "tail_fraction": 0.3,
+  "max_attempts": 400,
+  "context_attempts": 5000,
+  "kinds": [
+   "structural",
+   "distributional",
+   "join_only"
+  ],
+  "context_size": 1,
+  "shallow_source": "fca021abf257b53e"
+ },
+ "gen": {
+  "p_back": 0.1,
+  "p_typo": 0.05,
+  "tau": 10.0,
+  "max_steps": 40,
+  "process_model": "profiles/process-model-v1/model-rda.json",
+  "process_profile": "rda",
+  "process_shares": [
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "process_depths": [
+   0.26570000000000005,
+   0.30950000000000005,
+   0.20940000000000003,
+   0.10100000000000002,
+   0.04870000000000001,
+   0.06570000000000001
+  ],
+  "process_arm": "shallow-2",
+  "process_n": 60,
+  "process_max_steps": 60,
+  "process_infeasible": "skip"
+ },
+ "llm_sessions": []
+}

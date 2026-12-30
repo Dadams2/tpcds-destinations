@@ -1,0 +1,7 @@
+run,quantity,published,recomputed,match
+1,H1: goal_recog / insight_generic / insight_global hit@5; n sessions,0.39 / 0.1 / 0.13 / 229,0.3897 / 0.1048 / 0.1266 / 229,yes
+1,"H1: goal_recog - insight_generic (the note prints +0.29, the difference of the two rounded means)",0.29,0.2849,NO
+1,"H1: Wilcoxon p (published ""p ~ 2e-17"")",2e-17,1.74e-17,yes
+2,"H1a ESW two to go, GR - IG, shares pooled: value, lo, hi, n",0.125 / 0.099 / 0.151 / 889,0.1255 / 0.0994 / 0.1511 / 889,yes
+3,"H5a ESW two to go beta_contrast (inf - 0), GR - IG: value, lo, hi, n (sessions over the four betas)",0.562 / 0.503 / 0.623 / 1176,0.5616 / 0.5027 / 0.6228 / 1176,yes
+4,"H7a two to go dial_contrast gamma 1 U, GR - IG: value, lo, hi, n",-0.28 / -0.327 / -0.232 / 307,-0.2795 / -0.3267 / -0.2323 / 307,yes

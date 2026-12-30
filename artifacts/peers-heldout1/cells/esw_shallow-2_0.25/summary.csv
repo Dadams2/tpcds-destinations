@@ -1,0 +1,26 @@
+sharing,setting,slice,group,method,sessions,hitk,jk,p10
+unique,GP,1 before,search,attention_belief,4,0.5,0.5401889717979066,0.775
+unique,GP,1 before,search,crowd,4,0.0,0.00519870136348056,0.15000000000000002
+unique,GP,1 before,search,goal_recog,4,0.75,0.6612360445313958,0.875
+unique,GP,1 before,search,goal_recog_nopeers,4,0.75,0.6612360445313958,0.875
+unique,GP,1 before,search,insight_global,4,0.25,0.16008241549085608,0.325
+unique,GP,2 before,search,attention_belief,4,0.25,0.28156178198521187,0.525
+unique,GP,2 before,search,crowd,4,0.0,0.00519870136348056,0.15000000000000002
+unique,GP,2 before,search,goal_recog,4,0.25,0.2840066610748278,0.5
+unique,GP,2 before,search,goal_recog_nopeers,4,0.25,0.2840066610748278,0.525
+unique,GP,2 before,search,insight_global,4,0.25,0.16008241549085608,0.325
+unique,GP,3+ before,search,attention_belief,4,0.041666666666666664,0.04320986674476228,0.1875
+unique,GP,3+ before,search,crowd,4,0.0,0.00519870136348056,0.15000000000000002
+unique,GP,3+ before,search,goal_recog,4,0.17708333333333334,0.18111349835693605,0.2895833333333333
+unique,GP,3+ before,search,goal_recog_nopeers,4,0.17708333333333334,0.20232032801759908,0.33541666666666664
+unique,GP,3+ before,search,insight_global,4,0.25,0.16008241549085608,0.32500000000000007
+unique,GP,never arrives,search,attention_belief,149,0.06756777785627531,0.071437395199778,0.25747284502874807
+unique,GP,never arrives,search,crowd,149,0.0,0.008655853266899518,0.210738255033557
+unique,GP,never arrives,search,goal_recog,149,0.2303965681745652,0.23774445810156317,0.41249440251112157
+unique,GP,never arrives,search,goal_recog_nopeers,149,0.2444137875337821,0.24861230642028556,0.4289339952604572
+unique,GP,never arrives,search,insight_global,149,0.08053691275167785,0.0629848818619585,0.2986577181208054
+unique,GP,no history,search,attention_belief,153,0.0,0.0,0.19673202614379087
+unique,GP,no history,search,crowd,153,0.0,0.008565470210600985,0.20915032679738563
+unique,GP,no history,search,goal_recog,153,0.0,0.0034712697217764788,0.18366013071895426
+unique,GP,no history,search,goal_recog_nopeers,153,0.026143790849673203,0.031585940472961635,0.24052287581699344
+unique,GP,no history,search,insight_global,153,0.08496732026143791,0.06552337947317151,0.2993464052287582

@@ -1,0 +1,69 @@
+{
+ "profile": "literature",
+ "model": "presets/literature.json",
+ "seeds": [
+  200,
+  201,
+  202,
+  203,
+  204,
+  205,
+  206,
+  207,
+  208,
+  209
+ ],
+ "per_seed": 100,
+ "arm": "shallow-2",
+ "depths_file": null,
+ "directed_share": 0.5,
+ "length_model": "semimarkov",
+ "infeasible": "feasible",
+ "max_steps": 60,
+ "rationality": 3.87,
+ "dials": {
+  "gamma": 0.65,
+  "switch_on": "step",
+  "switch_goal": "unrelated",
+  "concurrent": 1,
+  "alpha": null,
+  "notice": 1.0,
+  "stop": "model",
+  "stop_params": null,
+  "budget": null,
+  "budget_params": null
+ },
+ "dials_label": "g0.65U",
+ "directed_share_by_strategy": [
+  0.5,
+  0.5
+ ],
+ "depth_distribution": null,
+ "strategy_mix": [
+  0.35,
+  0.65
+ ],
+ "real_directed": null,
+ "generated_directed": 0.534,
+ "arrival_rate": 0.15730337078651685,
+ "steps_median": 13.0,
+ "arrival_by_start": {
+  "0": 0.157
+ },
+ "arrival_by_depth": {
+  "2.0": 0.157
+ },
+ "endpoint_valid": {
+  "false": 0.039,
+  "true": 0.176
+ },
+ "directed_progress": {
+  "start_distance": 2.0,
+  "best_distance": 1.524,
+  "end_distance": 2.865,
+  "endpoint_jaccard": 0.038
+ }
+}
+action     add  backtrack   drop  group   jump  pivot  restart  start   stop  switch   tune   view
+dataset                                                                                           
+gp       0.167      0.156  0.012  0.299  0.006  0.118      0.0  0.061  0.061   0.017  0.002  0.103

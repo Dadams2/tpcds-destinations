@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "src/tpcds_destinations/run.py", line 722, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "src/tpcds_destinations/run.py", line 652, in main
+    d = build_shallow(args.sf, seed, plant_config, args.shallow_root)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "src/tpcds_destinations/shallow.py", line 88, in build_shallow
+    return data.build(sf, seed, config, root)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "src/tpcds_destinations/data.py", line 116, in build
+    os.replace(tmp, out / 'facts.parquet')
+FileNotFoundError: [Errno 2] No such file or directory: 'data/tpcds_shallow/sf1_seed201_f826440ff1/facts.parquet.tmp' -> 'data/tpcds_shallow/sf1_seed201_f826440ff1/facts.parquet'

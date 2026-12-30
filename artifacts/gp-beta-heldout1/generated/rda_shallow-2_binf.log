@@ -1,0 +1,67 @@
+{
+ "profile": "rda",
+ "model": "profiles/process-model-v1/model-rda.json",
+ "seeds": [
+  190,
+  191,
+  192,
+  193,
+  194,
+  195,
+  196,
+  197,
+  198,
+  199
+ ],
+ "per_seed": 100,
+ "arm": "shallow-2",
+ "depths_file": "profiles/directed-v1/directed.json",
+ "directed_share": 0.5,
+ "length_model": "geometric",
+ "infeasible": "skip",
+ "max_steps": 60,
+ "rationality": Infinity,
+ "directed_share_by_strategy": [
+  0.5,
+  0.5,
+  0.5,
+  0.5
+ ],
+ "depth_distribution": [
+  0.26570000000000005,
+  0.30950000000000005,
+  0.20940000000000003,
+  0.10100000000000002,
+  0.04870000000000001,
+  0.06570000000000001
+ ],
+ "strategy_mix": [
+  0.379,
+  0.041,
+  0.488,
+  0.092
+ ],
+ "real_directed": null,
+ "generated_directed": 0.484,
+ "arrival_rate": 0.01652892561983471,
+ "steps_median": 3.0,
+ "arrival_by_start": {
+  "0": 0.017
+ },
+ "arrival_by_depth": {
+  "2.0": 0.017
+ },
+ "endpoint_valid": {
+  "false": 0.025,
+  "true": 0.037
+ },
+ "directed_progress": {
+  "start_distance": 2.0,
+  "best_distance": 1.723,
+  "end_distance": 2.791,
+  "endpoint_jaccard": 0.031
+ }
+}
+action     add  backtrack  browse  collect   drop   jump  lookup  pivot  restart  start   stop  view
+dataset                                                                                             
+gp       0.071      0.027   0.046    0.037  0.005  0.036   0.252  0.025    0.001  0.155  0.155  0.19

@@ -1,0 +1,63 @@
+{
+ "profile": "rda",
+ "model": "profiles/process-model-v1/model-rda.json",
+ "seeds": [
+  180,
+  181,
+  182,
+  183,
+  184,
+  185,
+  186,
+  187,
+  188,
+  189
+ ],
+ "per_seed": 100,
+ "arm": "shallow-1",
+ "depths_file": "profiles/directed-v1/directed.json",
+ "directed_share": 0.5,
+ "length_model": "geometric",
+ "infeasible": "skip",
+ "max_steps": 60,
+ "directed_share_by_strategy": [
+  0.5,
+  0.5,
+  0.5,
+  0.5
+ ],
+ "depth_distribution": [
+  0.26570000000000005,
+  0.30950000000000005,
+  0.20940000000000003,
+  0.10100000000000002,
+  0.04870000000000001,
+  0.06570000000000001
+ ],
+ "strategy_mix": [
+  0.379,
+  0.041,
+  0.488,
+  0.092
+ ],
+ "real_directed": null,
+ "generated_directed": 0.486,
+ "arrival_rate": 0.13786008230452676,
+ "steps_median": 3.0,
+ "arrival_by_start": {
+  "1": 0.138
+ },
+ "arrival_by_depth": {
+  "2.0": 0.138
+ },
+ "endpoint_valid": {
+  "false": 0.033,
+  "true": 0.158
+ },
+ "directed_progress": {
+  "start_distance": 1.0,
+  "best_distance": 0.862,
+  "end_distance": 2.553,
+  "endpoint_jaccard": 0.172
+ }
+}

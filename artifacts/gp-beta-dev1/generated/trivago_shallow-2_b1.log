@@ -1,0 +1,67 @@
+{
+ "profile": "trivago",
+ "model": "profiles/process-model-v1/model-trivago.json",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "per_seed": 100,
+ "arm": "shallow-2",
+ "depths_file": "profiles/directed-v1/directed.json",
+ "directed_share": 0.5,
+ "length_model": "geometric",
+ "infeasible": "skip",
+ "max_steps": 60,
+ "rationality": 1.0,
+ "directed_share_by_strategy": [
+  0.5,
+  0.5,
+  0.5,
+  0.5
+ ],
+ "depth_distribution": [
+  0.6715671567156716,
+  0.1294129412941294,
+  0.06890689068906891,
+  0.0371037103710371,
+  0.028902890289028902,
+  0.06410641064106411
+ ],
+ "strategy_mix": [
+  0.343,
+  0.18,
+  0.281,
+  0.196
+ ],
+ "real_directed": null,
+ "generated_directed": 0.492,
+ "arrival_rate": 0.0,
+ "steps_median": 4.0,
+ "arrival_by_start": {
+  "0": 0.0
+ },
+ "arrival_by_depth": {
+  "2.0": 0.0
+ },
+ "endpoint_valid": {
+  "false": 0.008,
+  "true": 0.004
+ },
+ "directed_progress": {
+  "start_distance": 2.0,
+  "best_distance": 1.986,
+  "end_distance": 4.116,
+  "endpoint_jaccard": 0.001
+ }
+}
+action     add  backtrack  browse  collect  group  jump  lookup  pivot  restart  start   stop  switch   view
+dataset                                                                                                     
+gp       0.039      0.011   0.017      0.2  0.025   0.0   0.311  0.021    0.005  0.133  0.133   0.002  0.102

@@ -1,0 +1,124 @@
+{
+ "output": "artifacts/tpcds-dest-heldout2",
+ "sf": 1.0,
+ "seeds": [
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119
+ ],
+ "betas": [
+  "0.0",
+  "1.0",
+  "2.0",
+  "3.0",
+  "3.87",
+  "4.0",
+  "6.0",
+  "inf"
+ ],
+ "families": [
+  "G1",
+  "G2"
+ ],
+ "sharing": [
+  "unique",
+  "shared"
+ ],
+ "per_kind": 6,
+ "n_null": 4,
+ "max_steps": 40,
+ "p_back": 0.35,
+ "p_typo": 0.04,
+ "tau": 10.0,
+ "structural_gain": 0.35,
+ "tail_fraction": 0.3,
+ "compositional_swap": 0.8,
+ "methods": [
+  "random",
+  "current",
+  "crowd",
+  "insight_global",
+  "insight_context",
+  "predicate_relax",
+  "attention_belief",
+  "implicit_labels",
+  "insight_generic",
+  "subgroup_beam",
+  "aide_tree",
+  "dsm_box",
+  "markov",
+  "gru",
+  "transformer",
+  "markov_same",
+  "gru_same",
+  "transformer_same",
+  "goal_recog",
+  "goal_recog_matched"
+ ],
+ "models_dir": "artifacts/seqmodels-v1",
+ "llm_cmd": null,
+ "llm_settings": [
+  "G1:3.87",
+  "G2"
+ ],
+ "llm_per_setting": 100,
+ "rankers": [
+  "mdi",
+  "competing_models",
+  "value_profile",
+  "predicate_match",
+  "recurrence",
+  "frequency",
+  "random"
+ ],
+ "ranker_families": [
+  "G2"
+ ],
+ "max_sessions": null,
+ "workers": 63,
+ "shard": "0/1",
+ "data_root": "data/tpcds_dest",
+ "llm_only": false,
+ "resummarize": false,
+ "include": [],
+ "db_dirs": {
+  "110": "data/tpcds_dest/sf1_seed110_9faaf41dc3",
+  "111": "data/tpcds_dest/sf1_seed111_76e35cb4ce",
+  "112": "data/tpcds_dest/sf1_seed112_459e9eebef",
+  "113": "data/tpcds_dest/sf1_seed113_780157a352",
+  "114": "data/tpcds_dest/sf1_seed114_6ffd74453a",
+  "115": "data/tpcds_dest/sf1_seed115_1a7e8dfa74",
+  "116": "data/tpcds_dest/sf1_seed116_8ec8554aea",
+  "117": "data/tpcds_dest/sf1_seed117_f4c6d8fa12",
+  "118": "data/tpcds_dest/sf1_seed118_f087044448",
+  "119": "data/tpcds_dest/sf1_seed119_bb36d95c0a"
+ },
+ "plant_config": {
+  "per_kind": 6,
+  "context_support": [
+   0.002,
+   0.02
+  ],
+  "min_context_rows": 40,
+  "max_overlap": 0.0,
+  "structural_gain": 0.35,
+  "compositional_swap": 0.8,
+  "tail_fraction": 0.3,
+  "max_attempts": 400,
+  "context_attempts": 5000
+ },
+ "gen": {
+  "p_back": 0.35,
+  "p_typo": 0.04,
+  "tau": 10.0,
+  "max_steps": 40
+ },
+ "llm_sessions": []
+}

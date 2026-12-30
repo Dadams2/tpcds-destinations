@@ -1,0 +1,503 @@
+{
+ "command": "PYTHONPATH=src:../query-data-predictor/src PYTHONHASHSEED=0 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MPLCONFIGDIR=/tmp/mpl .venv/bin/python artifacts/example/example_session.py --seed 2 --session 18",
+ "seed": 2,
+ "session": 18,
+ "session_id": "18",
+ "choice": "Picked by hand among the 11 sessions of dev seeds 0-3 that are directed, arrive in 5-7 steps and contain a non-progress step (`--scan --seeds 0 1 2 3` lists them), for a categorical pattern and a mix of step kinds. No criterion was relaxed.",
+ "run_session_file": "s2_GP_bnan_unique_18.json",
+ "seed_parts": {
+  "block_targets": [
+   2,
+   663,
+   1
+  ],
+  "block_rng": [
+   2,
+   663,
+   29
+  ],
+  "session": [
+   2,
+   31,
+   663,
+   18
+  ]
+ },
+ "database": "data/tpcds_shallow/sf1_seed2_0b6c4e6a94",
+ "facts_sha256": "1f412552735975e70ede87377cb572cdef27a979e7a0db0c26e3f96e38bb692e",
+ "settings": {
+  "preset": "literature-base",
+  "arm": "shallow-2",
+  "sharing": "unique",
+  "sessions_per_block": 60,
+  "beta": 3.87,
+  "directed_share": 0.5,
+  "infeasible": "feasible",
+  "max_steps": 60,
+  "dials": "off",
+  "model": "presets/literature.json"
+ },
+ "matches_gp_block": true,
+ "strategy": "theorist",
+ "drawn_length": 26,
+ "action_mix": {
+  "add": 0.1902,
+  "drop": 0.1033,
+  "tune": 0.0242,
+  "pivot": 0.336,
+  "jump": 0.0203,
+  "group": 0.086,
+  "view": 0.1172,
+  "backtrack": 0.1,
+  "switch": 0.0228
+ },
+ "arrival_rule": "distance (ignoring grouping) <= 1 and row Jaccard with the destination >= 0.9",
+ "arrival": 5,
+ "n_steps": 5,
+ "non_progress_steps": [
+  4
+ ],
+ "farther_steps": [
+  2
+ ],
+ "kinds": [
+  "add",
+  "pivot",
+  "add",
+  "group",
+  "pivot"
+ ],
+ "plant": {
+  "plant_id": "p09",
+  "kind": "structural",
+  "context": [
+   {
+    "field": "i_class",
+    "op": "eq",
+    "term": "monitors",
+    "sql": "i_class = 'monitors'",
+    "text": "item class = monitors"
+   }
+  ],
+  "pattern": [
+   {
+    "field": "cd_education_status",
+    "op": "eq",
+    "term": "Advanced Degree",
+    "sql": "cd_education_status = 'Advanced Degree'",
+    "text": "education = Advanced Degree"
+   }
+  ],
+  "text": "item class = monitors AND education = Advanced Degree",
+  "context_rows": 19662,
+  "extension_rows": 9568,
+  "table_rows": 2880404,
+  "baseline_rate": 0.13898189281781306,
+  "context_rate": 0.4866239446648357,
+  "lift": 3.5013478000528857,
+  "oracle_rank": 1,
+  "final_oracle_rank": 1,
+  "scorer_lift": 3.5013478000528857,
+  "scorer_binomial_p": 0.0,
+  "scorer_valid": true,
+  "sql": {
+   "view": "facts",
+   "destination": "SELECT * FROM facts WHERE cd_education_status = 'Advanced Degree' AND i_class = 'monitors'",
+   "destination_count": "SELECT COUNT(*) FROM facts WHERE cd_education_status = 'Advanced Degree' AND i_class = 'monitors'",
+   "destination_rows": 9568,
+   "see_pattern": "SELECT 'inside the context' AS scope, COUNT(*) AS n_rows,\n       SUM(CASE WHEN cd_education_status = 'Advanced Degree' THEN 1 ELSE 0 END) AS pattern_rows,\n       AVG(CASE WHEN cd_education_status = 'Advanced Degree' THEN 1.0 ELSE 0.0 END) AS pattern_share\nFROM facts WHERE i_class = 'monitors'\nUNION ALL\nSELECT 'all rows', COUNT(*), SUM(CASE WHEN cd_education_status = 'Advanced Degree' THEN 1 ELSE 0 END),\n       AVG(CASE WHEN cd_education_status = 'Advanced Degree' THEN 1.0 ELSE 0.0 END)\nFROM facts\nORDER BY scope DESC",
+   "see_pattern_result": [
+    {
+     "scope": "inside the context",
+     "n_rows": 19662,
+     "pattern_rows": 9568,
+     "pattern_share": 0.4866239446648357
+    },
+    {
+     "scope": "all rows",
+     "n_rows": 2880404,
+     "pattern_rows": 400324,
+     "pattern_share": 0.13898189281781306
+    }
+   ],
+   "group_by": "SELECT cd_education_status, COUNT(*) AS n_rows,\n       COUNT(*) * 1.0 / SUM(COUNT(*)) OVER () AS share_in_context,\n       (SELECT COUNT(*) FROM facts g WHERE g.cd_education_status IS NOT DISTINCT FROM f.cd_education_status) * 1.0\n         / (SELECT COUNT(*) FROM facts) AS share_overall\nFROM facts f WHERE i_class = 'monitors'\nGROUP BY cd_education_status ORDER BY n_rows DESC",
+   "group_by_result": [
+    {
+     "value": "Advanced Degree",
+     "n_rows": 9568,
+     "share_in_context": 0.4866239446648357,
+     "share_overall": 0.13898189281781306
+    },
+    {
+     "value": "2 yr Degree",
+     "n_rows": 1562,
+     "share_in_context": 0.07944257959515817,
+     "share_overall": 0.1342627631401706
+    },
+    {
+     "value": "4 yr Degree",
+     "n_rows": 1556,
+     "share_in_context": 0.07913742243922287,
+     "share_overall": 0.13673984621601692
+    },
+    {
+     "value": "Unknown",
+     "n_rows": 1555,
+     "share_in_context": 0.07908656291323365,
+     "share_overall": 0.13499668796460496
+    },
+    {
+     "value": "College",
+     "n_rows": 1535,
+     "share_in_context": 0.0780693723934493,
+     "share_overall": 0.13671623841655545
+    },
+    {
+     "value": "Primary",
+     "n_rows": 1515,
+     "share_in_context": 0.07705218187366494,
+     "share_overall": 0.13678393725324642
+    },
+    {
+     "value": "Secondary",
+     "n_rows": 1494,
+     "share_in_context": 0.07598413182789136,
+     "share_overall": 0.13663361111844033
+    },
+    {
+     "value": "NULL",
+     "n_rows": 877,
+     "share_in_context": 0.04460380429254399,
+     "share_overall": 0.04488502307315224
+    }
+   ]
+  }
+ },
+ "steps": [
+  {
+   "step": 0,
+   "kind": "start",
+   "state": [],
+   "grouping": null,
+   "state_text": "(no filter)",
+   "where": "TRUE",
+   "rows": 2880404,
+   "distance": 2.0,
+   "distance_ignoring_grouping": 2.0,
+   "jaccard": 0.0033217562536366424,
+   "arrival_checked": false,
+   "arrived": false
+  },
+  {
+   "step": 1,
+   "strategy": "theorist",
+   "mode": 0,
+   "drawn_kind": "drop",
+   "infeasible_kinds": [
+    "drop",
+    "backtrack"
+   ],
+   "kind": "add",
+   "coarse_action": "filter",
+   "n_moves": 414,
+   "distance_before": 2.0,
+   "chosen": {
+    "move": "add education = Advanced Degree",
+    "delta": -1.0,
+    "probability": 0.4588735732547428,
+    "distance_after": 1.0
+   },
+   "alternatives": [
+    {
+     "move": "add item class = monitors",
+     "delta": -1.0,
+     "probability": 0.4588735732547428,
+     "distance_after": 1.0
+    },
+    {
+     "move": "add customer's birth month = 1",
+     "delta": 1.0,
+     "probability": 0.00019964284827794692,
+     "distance_after": 3.0
+    }
+   ],
+   "moves_by_delta": [
+    {
+     "delta": -1.0,
+     "moves": 2,
+     "probability": 0.9177471465094856
+    },
+    {
+     "delta": 1.0,
+     "moves": 412,
+     "probability": 0.08225285349051444
+    }
+   ],
+   "progress": "closer",
+   "state": [
+    {
+     "field": "cd_education_status",
+     "op": "eq",
+     "term": "Advanced Degree",
+     "sql": "cd_education_status = 'Advanced Degree'",
+     "text": "education = Advanced Degree"
+    }
+   ],
+   "grouping": null,
+   "state_text": "education = Advanced Degree",
+   "where": "cd_education_status = 'Advanced Degree'",
+   "rows": 400324,
+   "distance": 1.0,
+   "distance_ignoring_grouping": 1.0,
+   "jaccard": 0.02390064048121022,
+   "arrival_checked": true,
+   "arrived": false
+  },
+  {
+   "step": 2,
+   "strategy": "theorist",
+   "mode": 0,
+   "drawn_kind": "pivot",
+   "infeasible_kinds": [],
+   "kind": "pivot",
+   "coarse_action": "filter",
+   "n_moves": 6,
+   "distance_before": 1.0,
+   "chosen": {
+    "move": "change education = Advanced Degree to education = College",
+    "delta": 2.0,
+    "probability": 0.16666666666666666,
+    "distance_after": 3.0
+   },
+   "alternatives": [
+    {
+     "move": "change education = Advanced Degree to education = 2 yr Degree",
+     "delta": 2.0,
+     "probability": 0.16666666666666666,
+     "distance_after": 3.0
+    }
+   ],
+   "moves_by_delta": [
+    {
+     "delta": 2.0,
+     "moves": 6,
+     "probability": 0.9999999999999999
+    }
+   ],
+   "progress": "farther",
+   "state": [
+    {
+     "field": "cd_education_status",
+     "op": "eq",
+     "term": "College",
+     "sql": "cd_education_status = 'College'",
+     "text": "education = College"
+    }
+   ],
+   "grouping": null,
+   "state_text": "education = College",
+   "where": "cd_education_status = 'College'",
+   "rows": 393798,
+   "distance": 3.0,
+   "distance_ignoring_grouping": 3.0,
+   "jaccard": 0.0,
+   "arrival_checked": false,
+   "arrived": false
+  },
+  {
+   "step": 3,
+   "strategy": "theorist",
+   "mode": 0,
+   "drawn_kind": "add",
+   "infeasible_kinds": [],
+   "kind": "add",
+   "coarse_action": "filter",
+   "n_moves": 407,
+   "distance_before": 3.0,
+   "chosen": {
+    "move": "add item class = monitors",
+    "delta": -1.0,
+    "probability": 0.8498782969522247,
+    "distance_after": 2.0
+   },
+   "alternatives": [
+    {
+     "move": "add customer's birth month = 1",
+     "delta": 1.0,
+     "probability": 0.00036975788928023486,
+     "distance_after": 4.0
+    }
+   ],
+   "moves_by_delta": [
+    {
+     "delta": -1.0,
+     "moves": 1,
+     "probability": 0.8498782969522247
+    },
+    {
+     "delta": 1.0,
+     "moves": 406,
+     "probability": 0.15012170304777472
+    }
+   ],
+   "progress": "closer",
+   "state": [
+    {
+     "field": "cd_education_status",
+     "op": "eq",
+     "term": "College",
+     "sql": "cd_education_status = 'College'",
+     "text": "education = College"
+    },
+    {
+     "field": "i_class",
+     "op": "eq",
+     "term": "monitors",
+     "sql": "i_class = 'monitors'",
+     "text": "item class = monitors"
+    }
+   ],
+   "grouping": null,
+   "state_text": "education = College AND item class = monitors",
+   "where": "cd_education_status = 'College' AND i_class = 'monitors'",
+   "rows": 1535,
+   "distance": 2.0,
+   "distance_ignoring_grouping": 2.0,
+   "jaccard": 0.0,
+   "arrival_checked": false,
+   "arrived": false
+  },
+  {
+   "step": 4,
+   "strategy": "theorist",
+   "mode": 0,
+   "drawn_kind": "group",
+   "infeasible_kinds": [],
+   "kind": "group",
+   "coarse_action": "group",
+   "n_moves": 24,
+   "distance_before": 2.0,
+   "chosen": {
+    "move": "group by sales price",
+    "delta": 0.0,
+    "probability": 0.041666666666666664,
+    "distance_after": 2.0
+   },
+   "alternatives": [
+    {
+     "move": "group by customer's birth month",
+     "delta": 0.0,
+     "probability": 0.041666666666666664,
+     "distance_after": 2.0
+    }
+   ],
+   "moves_by_delta": [
+    {
+     "delta": 0.0,
+     "moves": 24,
+     "probability": 0.9999999999999996
+    }
+   ],
+   "progress": "same",
+   "state": [
+    {
+     "field": "cd_education_status",
+     "op": "eq",
+     "term": "College",
+     "sql": "cd_education_status = 'College'",
+     "text": "education = College"
+    },
+    {
+     "field": "i_class",
+     "op": "eq",
+     "term": "monitors",
+     "sql": "i_class = 'monitors'",
+     "text": "item class = monitors"
+    }
+   ],
+   "grouping": "ss_sales_price",
+   "state_text": "education = College AND item class = monitors; grouped by sales price",
+   "where": "cd_education_status = 'College' AND i_class = 'monitors'",
+   "rows": 1535,
+   "distance": 2.0,
+   "distance_ignoring_grouping": 2.0,
+   "jaccard": 0.0,
+   "arrival_checked": false,
+   "arrived": false
+  },
+  {
+   "step": 5,
+   "strategy": "theorist",
+   "mode": 0,
+   "drawn_kind": "pivot",
+   "infeasible_kinds": [],
+   "kind": "pivot",
+   "coarse_action": "filter",
+   "n_moves": 104,
+   "distance_before": 2.0,
+   "chosen": {
+    "move": "change education = College to education = Advanced Degree",
+    "delta": -2.0,
+    "probability": 0.9978108946673776,
+    "distance_after": 0.0
+   },
+   "alternatives": [
+    {
+     "move": "change education = College to education = 2 yr Degree",
+     "delta": 0.0,
+     "probability": 0.00043411915757365487,
+     "distance_after": 2.0
+    },
+    {
+     "move": "change item class = monitors to item class = accent",
+     "delta": 2.0,
+     "probability": 1.8887290565742235e-07,
+     "distance_after": 4.0
+    }
+   ],
+   "moves_by_delta": [
+    {
+     "delta": -2.0,
+     "moves": 1,
+     "probability": 0.9978108946673776
+    },
+    {
+     "delta": 0.0,
+     "moves": 5,
+     "probability": 0.0021705957878682745
+    },
+    {
+     "delta": 2.0,
+     "moves": 98,
+     "probability": 1.8509544754427374e-05
+    }
+   ],
+   "progress": "closer",
+   "state": [
+    {
+     "field": "cd_education_status",
+     "op": "eq",
+     "term": "Advanced Degree",
+     "sql": "cd_education_status = 'Advanced Degree'",
+     "text": "education = Advanced Degree"
+    },
+    {
+     "field": "i_class",
+     "op": "eq",
+     "term": "monitors",
+     "sql": "i_class = 'monitors'",
+     "text": "item class = monitors"
+    }
+   ],
+   "grouping": null,
+   "state_text": "education = Advanced Degree AND item class = monitors",
+   "where": "cd_education_status = 'Advanced Degree' AND i_class = 'monitors'",
+   "rows": 9568,
+   "distance": 0.0,
+   "distance_ignoring_grouping": 0.0,
+   "jaccard": 1.0,
+   "arrival_checked": true,
+   "arrived": true
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+| # | Rule | Result | Verdict |
+|---|---|---|---|
+| C1 | G1 beta=3.87: `goal_recog` - `insight_generic` >= +0.10, p < .05 (the headline again, on new seeds (the baselines H1 rule)) | 0.400 vs 0.130, +0.270 [+0.212, +0.327], seed-level [+0.233, +0.308], p = 5.6e-15, n = 231, seeds +/-: 10/0 | **pass** |
+| C2 | G1 beta=3.87: `goal_recog` - `pool_overlap` >= +0.02, p < .05 (the likelihood adds to a naive ranking of the same pool) | 0.400 vs 0.348, +0.051 [+0.030, +0.073], seed-level [+0.033, +0.070], p = 1.1e-06, n = 231, seeds +/-: 10/0 | **pass** |
+| C3 | G1 beta=3.87: `pool_overlap` recovers >= 50% of the lead of `goal_recog` over `insight_generic`, and the 95% interval of pool_overlap - (goal_recog + insight_generic) / 2 is above 0 | share 0.81 (+0.219 of +0.270); +0.084 [+0.046, +0.118], seed-level [+0.052, +0.116], n = 231 | **pass** |
+| C4 | G1 beta=3.87: `pool_overlap` - `insight_generic` >= +0.10, p < .05 (the pool with a naive use of the history beats history-free mining) | 0.348 vs 0.130, +0.219 [+0.157, +0.280], seed-level [+0.172, +0.269], p = 2.7e-10, n = 231, seeds +/-: 10/0 | **pass** |
+| C5 | GR: `goal_recog` - `insight_generic` >= +0.09, p < .05 (the lead holds for an analyst the likelihood does not describe) | 0.326 vs 0.135, +0.191 [+0.119, +0.258], seed-level [+0.110, +0.264], p = 2.6e-06, n = 222, seeds +/-: 8/2 | **pass** |
+| C6 | GR: `goal_recog` - `insight_global` >= +0.09, p < .05 (the same, against the miner told the planted roles) | 0.326 vs 0.135, +0.191 [+0.119, +0.258], seed-level [+0.110, +0.264], p = 2.6e-06, n = 222, seeds +/-: 8/2 | **pass** |
+| C7 | GR: `goal_recog` - `pool_overlap` >= +0.02, p < .05 (the likelihood adds to the naive ranking under that analyst too) | 0.326 vs 0.316, +0.010 [-0.013, +0.033], seed-level [-0.019, +0.040], p = 0.32, n = 222, seeds +/-: 5/2 | **fail** |
+| C8 | the lead `goal_recog` - `insight_generic` under GR minus the lead under G1, the same plants: <= -0.04 with the 95% upper bound < 0 | +0.186 vs +0.273, -0.087 [-0.147, -0.027], seed-level [-0.164, -0.014], n = 214 | **pass** |

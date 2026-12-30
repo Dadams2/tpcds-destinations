@@ -1,0 +1,50 @@
+{
+ "profile": "suss",
+ "model": "profiles/process-model-v1/model.json",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "per_seed": 200,
+ "directed_share_by_strategy": [
+  0.371,
+  0.85,
+  0.668,
+  0.547
+ ],
+ "depth_distribution": [
+  0.1536784741144414,
+  0.33242506811989103,
+  0.2501362397820163,
+  0.11008174386920981,
+  0.05885558583106267,
+  0.09482288828337875
+ ],
+ "strategy_mix": [
+  0.034,
+  0.307,
+  0.468,
+  0.19
+ ],
+ "real_directed": 0.6128924515698063,
+ "generated_directed": 0.6583333333333333,
+ "arrival_rate": 0.030379746835443037,
+ "steps_median": 4.0,
+ "arrival_by_depth": {
+  "1.0": 0.19,
+  "2.0": 0.009,
+  "3.0": 0.0,
+  "4.0": 0.0
+ },
+ "endpoint_valid": {
+  "false": 0.01,
+  "true": 0.008
+ },
+ "directed_progress": {
+  "start_distance": 2.494,
+  "best_distance": 2.215,
+  "end_distance": 3.37,
+  "endpoint_jaccard": 0.035
+ }
+}

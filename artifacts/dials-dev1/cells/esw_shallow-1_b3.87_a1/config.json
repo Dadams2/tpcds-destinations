@@ -1,0 +1,170 @@
+{
+ "output": "artifacts/dials-dev1/cells/esw_shallow-1_b3.87_a1",
+ "sf": 1.0,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "betas": [
+  "0.0",
+  "1.0",
+  "2.0",
+  "3.0",
+  "3.87",
+  "4.0",
+  "6.0",
+  "inf"
+ ],
+ "families": [
+  "GP"
+ ],
+ "sharing": [
+  "unique"
+ ],
+ "per_kind": null,
+ "view": "narrow",
+ "n_null": 4,
+ "max_steps": 40,
+ "p_back": 0.1,
+ "p_typo": 0.05,
+ "tau": 10.0,
+ "structural_gain": 0.35,
+ "tail_fraction": 0.3,
+ "compositional_swap": 0.8,
+ "methods": [
+  "goal_recog",
+  "insight_generic",
+  "insight_global",
+  "current",
+  "predicate_relax",
+  "attention_belief",
+  "random"
+ ],
+ "models_dir": null,
+ "llm_cmd": null,
+ "llm_settings": [
+  "G1:3.87",
+  "G2"
+ ],
+ "llm_per_setting": 100,
+ "rankers": [],
+ "process_model": null,
+ "process_profile": "esw",
+ "process_sessions": null,
+ "process_depth": "profile",
+ "process_arm": "shallow-1",
+ "process_depths": "profiles/directed-v1/directed.json",
+ "process_depths_key": "depths_all",
+ "process_share": 0.5,
+ "process_n": 30,
+ "process_max_steps": 157,
+ "process_infeasible": "skip",
+ "process_rationality": 3.87,
+ "process_gamma": null,
+ "process_switch_on": null,
+ "process_switch_goal": null,
+ "process_concurrent": null,
+ "process_alpha": 1.0,
+ "process_notice": null,
+ "process_stop": null,
+ "process_stop_params": null,
+ "process_budget": null,
+ "process_budget_params": null,
+ "process_preset": null,
+ "process_strategy": null,
+ "process_fits": [
+  "profiles/process-model-v1",
+  "profiles/process-model-v2-length-lognormal"
+ ],
+ "prereg": null,
+ "shallow_root": "data/tpcds_shallow",
+ "ranker_families": [
+  "G2"
+ ],
+ "max_sessions": null,
+ "workers": 8,
+ "shard": "0/1",
+ "data_root": "data/tpcds_dest",
+ "llm_only": false,
+ "resummarize": false,
+ "include": [],
+ "db_dirs": {
+  "0": "data/tpcds_shallow/sf1_seed0_2f49a45ecd",
+  "1": "data/tpcds_shallow/sf1_seed1_d197243f4e",
+  "2": "data/tpcds_shallow/sf1_seed2_0b6c4e6a94",
+  "3": "data/tpcds_shallow/sf1_seed3_6c38d32f4f",
+  "4": "data/tpcds_shallow/sf1_seed4_0e417f8456",
+  "5": "data/tpcds_shallow/sf1_seed5_80f5c45a61",
+  "6": "data/tpcds_shallow/sf1_seed6_30a824619e",
+  "7": "data/tpcds_shallow/sf1_seed7_eae63403ed",
+  "8": "data/tpcds_shallow/sf1_seed8_f8bab12cd0",
+  "9": "data/tpcds_shallow/sf1_seed9_60b8561eed"
+ },
+ "plant_config": {
+  "per_kind": 8,
+  "context_support": [
+   0.002,
+   0.02
+  ],
+  "min_context_rows": 40,
+  "max_overlap": 0.05,
+  "structural_gain": 0.35,
+  "compositional_swap": 0.8,
+  "tail_fraction": 0.3,
+  "max_attempts": 400,
+  "context_attempts": 5000,
+  "kinds": [
+   "structural",
+   "distributional",
+   "join_only"
+  ],
+  "context_size": 1,
+  "shallow_source": "fca021abf257b53e"
+ },
+ "gen": {
+  "p_back": 0.1,
+  "p_typo": 0.05,
+  "tau": 10.0,
+  "max_steps": 40,
+  "process_model": "profiles/process-model-v2-length-lognormal/model-esw.json",
+  "process_profile": "esw",
+  "process_shares": [
+   0.5,
+   0.5
+  ],
+  "process_depths": [
+   0.7082,
+   0.1674,
+   0.0858,
+   0.03,
+   0.0086,
+   0.0
+  ],
+  "process_arm": "shallow-1",
+  "process_n": 30,
+  "process_max_steps": 157,
+  "process_infeasible": "skip",
+  "process_rationality": 3.87,
+  "process_dials": {
+   "gamma": null,
+   "switch_on": "step",
+   "switch_goal": "unrelated",
+   "concurrent": 1,
+   "alpha": 1.0,
+   "notice": 1.0,
+   "stop": "model",
+   "stop_params": null,
+   "budget": null,
+   "budget_params": null
+  }
+ },
+ "llm_sessions": []
+}

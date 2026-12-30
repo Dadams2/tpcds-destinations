@@ -1,0 +1,6 @@
+method,target,valid_non_target,invalid
+attention_belief,0.6133333333333333,0.2,0.18666666666666665
+crowd,0.0,0.0,1.0
+goal_recog,0.35,0.4875,0.16249999999999998
+goal_recog_nopeers,0.4,0.4875,0.11250000000000004
+insight_global,0.0,0.9625,0.03749999999999998

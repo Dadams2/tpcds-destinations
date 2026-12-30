@@ -1,0 +1,15 @@
+arm,cell,goal_sessions,sessions_where_changes_differ_from_n_switches,switches_total,spells_total
+two to go,off (no switch),321,0,0,321
+two to go,gamma .1 U,321,0,339,660
+two to go,gamma .25 U,321,0,940,1261
+two to go,gamma .65 U,321,0,2721,3042
+two to go,gamma 1 U,321,0,4418,4739
+two to go,gamma .25 R,321,0,869,1190
+two to go,gamma 1 R,321,0,3746,4067
+one to go,off (no switch),321,0,0,321
+one to go,gamma .1 U,321,0,252,573
+one to go,gamma .25 U,321,0,745,1066
+one to go,gamma .65 U,321,0,2226,2547
+one to go,gamma 1 U,321,0,3748,4069
+one to go,gamma .25 R,321,0,664,985
+one to go,gamma 1 R,321,0,3095,3416

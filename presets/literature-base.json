@@ -1,0 +1,9 @@
+{
+ "description": "Literature base: theorists and experimenters (Klahr 2000), action mix from Rieh & Xie 2006, beta-hat 3.87, directed share 0.5; every dial off.",
+ "model": "presets/literature.json",
+ "profile": "literature",
+ "rationality": 3.87,
+ "share": 0.5,
+ "max_steps": 60,
+ "infeasible": "feasible"
+}

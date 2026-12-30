@@ -1,0 +1,35 @@
+Regression: a default sweep under the pristine dials source and under the controls branch
+=========================================================================================
+Question: with no control requested, does the sweep give what it gave before?
+
+Command (the same for every run; only --output and the source on PYTHONPATH differ):
+  PYTHONHASHSEED=0 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MPLCONFIGDIR=/tmp/mpl \
+  python -m tpcds_destinations.run --output <dir> --sf 1 --seeds 0 --betas 3.87 --families G1 G2 \
+    --sharing unique shared --p-back 0.35 --p-typo 0.04 --max-sessions 2 --workers 3 --data-root data/tpcds_dest
+No --methods and no --rankers, so every default method (19 destination methods) and ranker (7, one also named `random`; 25 names) runs:
+8 sessions (dev seed 0; G1 and G2; unique and shared; 2 sessions each), 2,965 points.
+
+Runs: before, before2, before3 = `git archive` of dials at 9d1b87b (pristine source), three separate runs;
+      after = the controls branch at f96a755 (src/ is the same at HEAD).
+
+Result
+  - after equals before2 and before3 in every cell of points.csv.gz except `seconds` (wall-clock).
+  - before differs from before2, before3 and after in one cell: the in-result ranker `mdi`, p10 at the last
+    prefix (26 of 26) of the G2 shared session 0, is 0.4 in that run and 0.5 in the other three. So the pristine
+    source does not reproduce that cell itself; `mdi` comes from query-data-predictor, which the branch does
+    not change. `before` ran while the machine was loaded (about 50 of 64 cores); the other three did not differ.
+    A rerun of that session alone with `--methods current --rankers mdi` gave 0.5 twice under each source.
+  - config.json differs only in `output`.
+
+Output of the comparison (scratch script, not kept):
+rows per run: {'before': 2965, 'before2': 2965, 'before3': 2965, 'after': 2965} | methods and rankers: 25 | sessions: 8
+same columns in every run: True
+before   vs before2 : cells that differ outside `seconds`: 1 {'p10': [('G2', 'shared', 0, 25, 'mdi', np.float64(0.4), np.float64(0.5))]}
+before   vs before3 : cells that differ outside `seconds`: 1 {'p10': [('G2', 'shared', 0, 25, 'mdi', np.float64(0.4), np.float64(0.5))]}
+before   vs after   : cells that differ outside `seconds`: 1 {'p10': [('G2', 'shared', 0, 25, 'mdi', np.float64(0.4), np.float64(0.5))]}
+before2  vs before3 : cells that differ outside `seconds`: 0 
+before2  vs after   : cells that differ outside `seconds`: 0 
+before3  vs after   : cells that differ outside `seconds`: 0 
+config.json keys that differ, before vs before2: ['output']
+config.json keys that differ, before vs before3: ['output']
+config.json keys that differ, before vs after: ['output']

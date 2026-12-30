@@ -1,0 +1,331 @@
+run,estimate,seed,n_sessions,value
+1,"G1 at beta-hat, H1 slice: goal_recog - insight_generic",110,21,0.29714285714285715
+1,"G1 at beta-hat, H1 slice: goal_recog - insight_generic",111,23,0.3171242832312553
+1,"G1 at beta-hat, H1 slice: goal_recog - insight_generic",112,23,0.28277135793398445
+1,"G1 at beta-hat, H1 slice: goal_recog - insight_generic",113,23,0.3476778530734475
+1,"G1 at beta-hat, H1 slice: goal_recog - insight_generic",114,23,0.19453383977180264
+1,"G1 at beta-hat, H1 slice: goal_recog - insight_generic",115,24,0.33369049428832037
+1,"G1 at beta-hat, H1 slice: goal_recog - insight_generic",116,24,0.08842925894556329
+1,"G1 at beta-hat, H1 slice: goal_recog - insight_generic",117,23,0.38997548345374433
+1,"G1 at beta-hat, H1 slice: goal_recog - insight_generic",118,21,0.30806926909315235
+1,"G1 at beta-hat, H1 slice: goal_recog - insight_generic",119,24,0.29853748103748107
+1,"G1 at beta-hat, H1 slice: goal_recog - insight_global",110,21,0.29714285714285715
+1,"G1 at beta-hat, H1 slice: goal_recog - insight_global",111,23,0.23016776149212487
+1,"G1 at beta-hat, H1 slice: goal_recog - insight_global",112,23,0.2392930970644192
+1,"G1 at beta-hat, H1 slice: goal_recog - insight_global",113,23,0.3476778530734475
+1,"G1 at beta-hat, H1 slice: goal_recog - insight_global",114,23,0.19453383977180264
+1,"G1 at beta-hat, H1 slice: goal_recog - insight_global",115,24,0.33369049428832037
+1,"G1 at beta-hat, H1 slice: goal_recog - insight_global",116,24,0.04676259227889663
+1,"G1 at beta-hat, H1 slice: goal_recog - insight_global",117,23,0.3464972225841791
+1,"G1 at beta-hat, H1 slice: goal_recog - insight_global",118,21,0.30806926909315235
+1,"G1 at beta-hat, H1 slice: goal_recog - insight_global",119,24,0.29853748103748107
+2,"esw, two to go, shares pooled: goal_recog - insight_global",180,77,0.14326850685825324
+2,"esw, two to go, shares pooled: goal_recog - insight_global",181,84,0.07119239097367729
+2,"esw, two to go, shares pooled: goal_recog - insight_global",182,89,0.10213156508884018
+2,"esw, two to go, shares pooled: goal_recog - insight_global",183,89,0.12591849836365088
+2,"esw, two to go, shares pooled: goal_recog - insight_global",184,76,0.14016950322068358
+2,"esw, two to go, shares pooled: goal_recog - insight_global",185,100,0.23113044522510798
+2,"esw, two to go, shares pooled: goal_recog - insight_global",186,95,0.15442915160206563
+2,"esw, two to go, shares pooled: goal_recog - insight_global",187,88,0.1289270202584255
+2,"esw, two to go, shares pooled: goal_recog - insight_global",188,94,-0.031174339598128726
+2,"esw, two to go, shares pooled: goal_recog - insight_global",189,97,0.1792782527443737
+2,"sqlshare, two to go, shares pooled: goal_recog - insight_global",180,27,-0.09725415070242656
+2,"sqlshare, two to go, shares pooled: goal_recog - insight_global",181,29,-0.0507628518924595
+2,"sqlshare, two to go, shares pooled: goal_recog - insight_global",182,34,0.006127450980392161
+2,"sqlshare, two to go, shares pooled: goal_recog - insight_global",183,30,0.017777777777777774
+2,"sqlshare, two to go, shares pooled: goal_recog - insight_global",184,32,0.037766203703703705
+2,"sqlshare, two to go, shares pooled: goal_recog - insight_global",185,46,0.13133929489156132
+2,"sqlshare, two to go, shares pooled: goal_recog - insight_global",186,40,0.015865384615384615
+2,"sqlshare, two to go, shares pooled: goal_recog - insight_global",187,33,-0.0020202020202020215
+2,"sqlshare, two to go, shares pooled: goal_recog - insight_global",188,32,-0.1524702380952381
+2,"sqlshare, two to go, shares pooled: goal_recog - insight_global",189,46,0.017797419971333016
+2,"rda, two to go, shares pooled: goal_recog - insight_global",180,59,-0.0027845036319612605
+2,"rda, two to go, shares pooled: goal_recog - insight_global",181,48,-0.07662037037037037
+2,"rda, two to go, shares pooled: goal_recog - insight_global",182,61,-0.09505044136191677
+2,"rda, two to go, shares pooled: goal_recog - insight_global",183,55,-0.017254689754689755
+2,"rda, two to go, shares pooled: goal_recog - insight_global",184,42,-0.007936507936507938
+2,"rda, two to go, shares pooled: goal_recog - insight_global",185,55,0.05757575757575757
+2,"rda, two to go, shares pooled: goal_recog - insight_global",186,53,0.002515723270440251
+2,"rda, two to go, shares pooled: goal_recog - insight_global",187,62,-0.03225806451612903
+2,"rda, two to go, shares pooled: goal_recog - insight_global",188,61,-0.13544106167056988
+2,"rda, two to go, shares pooled: goal_recog - insight_global",189,61,0.015964090554254486
+2,"react_ida, two to go, shares pooled: goal_recog - insight_global",180,55,-0.08181818181818182
+2,"react_ida, two to go, shares pooled: goal_recog - insight_global",181,55,-0.06344497607655503
+2,"react_ida, two to go, shares pooled: goal_recog - insight_global",182,61,-0.04960258320914058
+2,"react_ida, two to go, shares pooled: goal_recog - insight_global",183,56,-0.03720723720723721
+2,"react_ida, two to go, shares pooled: goal_recog - insight_global",184,51,0.012240047534165181
+2,"react_ida, two to go, shares pooled: goal_recog - insight_global",185,63,0.07026639820236716
+2,"react_ida, two to go, shares pooled: goal_recog - insight_global",186,66,-0.012987012987012988
+2,"react_ida, two to go, shares pooled: goal_recog - insight_global",187,52,0.005941099962839093
+2,"react_ida, two to go, shares pooled: goal_recog - insight_global",188,62,-0.14567086139666785
+2,"react_ida, two to go, shares pooled: goal_recog - insight_global",189,65,0.000512820512820511
+2,"trivago, two to go, shares pooled: goal_recog - insight_global",180,47,-0.024082300678045357
+2,"trivago, two to go, shares pooled: goal_recog - insight_global",181,52,-0.09615384615384616
+2,"trivago, two to go, shares pooled: goal_recog - insight_global",182,57,-0.10038986354775829
+2,"trivago, two to go, shares pooled: goal_recog - insight_global",183,55,-0.013636363636363636
+2,"trivago, two to go, shares pooled: goal_recog - insight_global",184,47,0.00831644714623438
+2,"trivago, two to go, shares pooled: goal_recog - insight_global",185,57,0.027300393841747223
+2,"trivago, two to go, shares pooled: goal_recog - insight_global",186,55,-0.004166666666666668
+2,"trivago, two to go, shares pooled: goal_recog - insight_global",187,62,0.03380812735651446
+2,"trivago, two to go, shares pooled: goal_recog - insight_global",188,54,-0.16589506172839508
+2,"trivago, two to go, shares pooled: goal_recog - insight_global",189,61,0.05339401036122347
+2,"esw, one to go, shares pooled: goal_recog - attention_belief",180,74,0.2624807123223065
+2,"esw, one to go, shares pooled: goal_recog - attention_belief",181,83,0.2332650939334187
+2,"esw, one to go, shares pooled: goal_recog - attention_belief",182,87,0.1599519580704207
+2,"esw, one to go, shares pooled: goal_recog - attention_belief",183,84,0.25302530614190694
+2,"esw, one to go, shares pooled: goal_recog - attention_belief",184,74,0.1607775065767987
+2,"esw, one to go, shares pooled: goal_recog - attention_belief",185,97,0.16545592228392403
+2,"esw, one to go, shares pooled: goal_recog - attention_belief",186,91,0.19818136720644478
+2,"esw, one to go, shares pooled: goal_recog - attention_belief",187,85,0.18414848134860043
+2,"esw, one to go, shares pooled: goal_recog - attention_belief",188,92,0.1635543332386608
+2,"esw, one to go, shares pooled: goal_recog - attention_belief",189,95,0.180499911175102
+2,"sqlshare, one to go, shares pooled: goal_recog - attention_belief",180,24,0.07698754789272032
+2,"sqlshare, one to go, shares pooled: goal_recog - attention_belief",181,28,-0.01665753468947494
+2,"sqlshare, one to go, shares pooled: goal_recog - attention_belief",182,32,-0.022424768518518517
+2,"sqlshare, one to go, shares pooled: goal_recog - attention_belief",183,29,0.03563218390804598
+2,"sqlshare, one to go, shares pooled: goal_recog - attention_belief",184,31,0.06845589749927902
+2,"sqlshare, one to go, shares pooled: goal_recog - attention_belief",185,41,0.026487377514576152
+2,"sqlshare, one to go, shares pooled: goal_recog - attention_belief",186,40,0.003320070733863844
+2,"sqlshare, one to go, shares pooled: goal_recog - attention_belief",187,32,0.090625
+2,"sqlshare, one to go, shares pooled: goal_recog - attention_belief",188,29,-0.0333492561078768
+2,"sqlshare, one to go, shares pooled: goal_recog - attention_belief",189,46,0.06537105182548715
+2,"rda, one to go, shares pooled: goal_recog - attention_belief",180,43,0.1475267626430417
+2,"rda, one to go, shares pooled: goal_recog - attention_belief",181,49,0.1807418205377389
+2,"rda, one to go, shares pooled: goal_recog - attention_belief",182,48,0.16927910052910053
+2,"rda, one to go, shares pooled: goal_recog - attention_belief",183,49,0.10747489471979269
+2,"rda, one to go, shares pooled: goal_recog - attention_belief",184,42,0.09520030234315949
+2,"rda, one to go, shares pooled: goal_recog - attention_belief",185,59,0.08911865274631814
+2,"rda, one to go, shares pooled: goal_recog - attention_belief",186,53,0.04922813036020584
+2,"rda, one to go, shares pooled: goal_recog - attention_belief",187,50,0.17953823953823952
+2,"rda, one to go, shares pooled: goal_recog - attention_belief",188,51,0.07936507936507936
+2,"rda, one to go, shares pooled: goal_recog - attention_belief",189,54,0.15142830420608197
+2,"react_ida, one to go, shares pooled: goal_recog - attention_belief",180,45,-0.3501744977493172
+2,"react_ida, one to go, shares pooled: goal_recog - attention_belief",181,49,-0.4350362222811202
+2,"react_ida, one to go, shares pooled: goal_recog - attention_belief",182,54,-0.3967567579584487
+2,"react_ida, one to go, shares pooled: goal_recog - attention_belief",183,53,-0.3577072822355841
+2,"react_ida, one to go, shares pooled: goal_recog - attention_belief",184,51,-0.36624086537581346
+2,"react_ida, one to go, shares pooled: goal_recog - attention_belief",185,57,-0.4691425533530797
+2,"react_ida, one to go, shares pooled: goal_recog - attention_belief",186,56,-0.42067747246318676
+2,"react_ida, one to go, shares pooled: goal_recog - attention_belief",187,39,-0.4766374650990035
+2,"react_ida, one to go, shares pooled: goal_recog - attention_belief",188,50,-0.3936310160427808
+2,"react_ida, one to go, shares pooled: goal_recog - attention_belief",189,51,-0.4193728571892841
+2,"trivago, one to go, shares pooled: goal_recog - attention_belief",180,43,0.045309083681176705
+2,"trivago, one to go, shares pooled: goal_recog - attention_belief",181,44,0.13784271284271285
+2,"trivago, one to go, shares pooled: goal_recog - attention_belief",182,46,0.1404593594810986
+2,"trivago, one to go, shares pooled: goal_recog - attention_belief",183,49,0.161506657800965
+2,"trivago, one to go, shares pooled: goal_recog - attention_belief",184,35,0.1211152339723768
+2,"trivago, one to go, shares pooled: goal_recog - attention_belief",185,55,0.05239851058032876
+2,"trivago, one to go, shares pooled: goal_recog - attention_belief",186,56,0.12104591836734693
+2,"trivago, one to go, shares pooled: goal_recog - attention_belief",187,55,0.23108733307792867
+2,"trivago, one to go, shares pooled: goal_recog - attention_belief",188,55,0.13052403518687591
+2,"trivago, one to go, shares pooled: goal_recog - attention_belief",189,52,0.026732697127433966
+3,"esw, two to go, beta=0.0: goal_recog - insight_global",190,31,-0.16129032258064516
+3,"esw, two to go, beta=0.0: goal_recog - insight_global",191,26,0.0
+3,"esw, two to go, beta=0.0: goal_recog - insight_global",192,28,-0.14285714285714285
+3,"esw, two to go, beta=0.0: goal_recog - insight_global",193,30,-0.06666666666666667
+3,"esw, two to go, beta=0.0: goal_recog - insight_global",194,31,-0.03225806451612903
+3,"esw, two to go, beta=0.0: goal_recog - insight_global",195,31,-0.04279275651330689
+3,"esw, two to go, beta=0.0: goal_recog - insight_global",196,28,-0.14285714285714285
+3,"esw, two to go, beta=0.0: goal_recog - insight_global",197,31,-0.12365591397849462
+3,"esw, two to go, beta=0.0: goal_recog - insight_global",198,21,-0.14285714285714285
+3,"esw, two to go, beta=0.0: goal_recog - insight_global",199,37,-0.080631823876857
+3,"esw, two to go, beta=inf: goal_recog - insight_global",190,31,0.3390885185680136
+3,"esw, two to go, beta=inf: goal_recog - insight_global",191,26,0.44129520240945586
+3,"esw, two to go, beta=inf: goal_recog - insight_global",192,28,0.3834468045040413
+3,"esw, two to go, beta=inf: goal_recog - insight_global",193,30,0.5782380229802264
+3,"esw, two to go, beta=inf: goal_recog - insight_global",194,31,0.5212169890351903
+3,"esw, two to go, beta=inf: goal_recog - insight_global",195,31,0.4994978883903756
+3,"esw, two to go, beta=inf: goal_recog - insight_global",196,28,0.4504552453937713
+3,"esw, two to go, beta=inf: goal_recog - insight_global",197,31,0.4275940746454416
+3,"esw, two to go, beta=inf: goal_recog - insight_global",198,21,0.4622146509781094
+3,"esw, two to go, beta=inf: goal_recog - insight_global",199,37,0.5587291686867557
+3,"esw, two to go, beta contrast (inf - 0): goal_recog - insight_global",190,62,0.5003788411486587
+3,"esw, two to go, beta contrast (inf - 0): goal_recog - insight_global",191,52,0.44129520240945586
+3,"esw, two to go, beta contrast (inf - 0): goal_recog - insight_global",192,56,0.5263039473611841
+3,"esw, two to go, beta contrast (inf - 0): goal_recog - insight_global",193,60,0.6449046896468931
+3,"esw, two to go, beta contrast (inf - 0): goal_recog - insight_global",194,62,0.5534750535513193
+3,"esw, two to go, beta contrast (inf - 0): goal_recog - insight_global",195,62,0.5422906449036825
+3,"esw, two to go, beta contrast (inf - 0): goal_recog - insight_global",196,56,0.5933123882509141
+3,"esw, two to go, beta contrast (inf - 0): goal_recog - insight_global",197,62,0.5512499886239361
+3,"esw, two to go, beta contrast (inf - 0): goal_recog - insight_global",198,42,0.6050717938352522
+3,"esw, two to go, beta contrast (inf - 0): goal_recog - insight_global",199,74,0.6393609925636127
+3,"sqlshare, two to go, beta=0.0: goal_recog - insight_global",190,11,-0.36363636363636365
+3,"sqlshare, two to go, beta=0.0: goal_recog - insight_global",191,9,0.0
+3,"sqlshare, two to go, beta=0.0: goal_recog - insight_global",192,11,-0.09090909090909091
+3,"sqlshare, two to go, beta=0.0: goal_recog - insight_global",193,13,0.0
+3,"sqlshare, two to go, beta=0.0: goal_recog - insight_global",194,14,0.0
+3,"sqlshare, two to go, beta=0.0: goal_recog - insight_global",195,10,0.0
+3,"sqlshare, two to go, beta=0.0: goal_recog - insight_global",196,14,-0.14285714285714285
+3,"sqlshare, two to go, beta=0.0: goal_recog - insight_global",197,15,-0.2
+3,"sqlshare, two to go, beta=0.0: goal_recog - insight_global",198,6,-0.16666666666666666
+3,"sqlshare, two to go, beta=0.0: goal_recog - insight_global",199,17,0.0
+3,"sqlshare, two to go, beta=inf: goal_recog - insight_global",190,11,-0.25126262626262624
+3,"sqlshare, two to go, beta=inf: goal_recog - insight_global",191,9,0.14166666666666666
+3,"sqlshare, two to go, beta=inf: goal_recog - insight_global",192,10,0.24337944664031622
+3,"sqlshare, two to go, beta=inf: goal_recog - insight_global",193,13,0.23443223443223443
+3,"sqlshare, two to go, beta=inf: goal_recog - insight_global",194,14,0.16964285714285715
+3,"sqlshare, two to go, beta=inf: goal_recog - insight_global",195,10,0.30666666666666664
+3,"sqlshare, two to go, beta=inf: goal_recog - insight_global",196,14,0.4108511220580186
+3,"sqlshare, two to go, beta=inf: goal_recog - insight_global",197,15,0.04983164983164983
+3,"sqlshare, two to go, beta=inf: goal_recog - insight_global",198,6,-0.08333333333333333
+3,"sqlshare, two to go, beta=inf: goal_recog - insight_global",199,17,0.20549735731396632
+3,"sqlshare, two to go, beta contrast (inf - 0): goal_recog - insight_global",190,22,0.1123737373737374
+3,"sqlshare, two to go, beta contrast (inf - 0): goal_recog - insight_global",191,18,0.14166666666666666
+3,"sqlshare, two to go, beta contrast (inf - 0): goal_recog - insight_global",192,21,0.3342885375494071
+3,"sqlshare, two to go, beta contrast (inf - 0): goal_recog - insight_global",193,26,0.23443223443223443
+3,"sqlshare, two to go, beta contrast (inf - 0): goal_recog - insight_global",194,28,0.16964285714285715
+3,"sqlshare, two to go, beta contrast (inf - 0): goal_recog - insight_global",195,20,0.30666666666666664
+3,"sqlshare, two to go, beta contrast (inf - 0): goal_recog - insight_global",196,28,0.5537082649151615
+3,"sqlshare, two to go, beta contrast (inf - 0): goal_recog - insight_global",197,30,0.24983164983164985
+3,"sqlshare, two to go, beta contrast (inf - 0): goal_recog - insight_global",198,12,0.08333333333333333
+3,"sqlshare, two to go, beta contrast (inf - 0): goal_recog - insight_global",199,34,0.20549735731396632
+3,"rda, two to go, beta=0.0: goal_recog - insight_global",190,17,-0.058823529411764705
+3,"rda, two to go, beta=0.0: goal_recog - insight_global",191,15,0.0
+3,"rda, two to go, beta=0.0: goal_recog - insight_global",192,15,-0.2
+3,"rda, two to go, beta=0.0: goal_recog - insight_global",193,21,0.0
+3,"rda, two to go, beta=0.0: goal_recog - insight_global",194,16,0.0
+3,"rda, two to go, beta=0.0: goal_recog - insight_global",195,23,-0.043478260869565216
+3,"rda, two to go, beta=0.0: goal_recog - insight_global",196,14,-0.07142857142857142
+3,"rda, two to go, beta=0.0: goal_recog - insight_global",197,19,-0.15789473684210525
+3,"rda, two to go, beta=0.0: goal_recog - insight_global",198,14,0.0
+3,"rda, two to go, beta=0.0: goal_recog - insight_global",199,19,0.0
+3,"rda, two to go, beta=inf: goal_recog - insight_global",190,18,-0.05092592592592593
+3,"rda, two to go, beta=inf: goal_recog - insight_global",191,15,0.18333333333333332
+3,"rda, two to go, beta=inf: goal_recog - insight_global",192,20,-0.0819047619047619
+3,"rda, two to go, beta=inf: goal_recog - insight_global",193,22,0.09090909090909091
+3,"rda, two to go, beta=inf: goal_recog - insight_global",194,19,0.1285425101214575
+3,"rda, two to go, beta=inf: goal_recog - insight_global",195,21,0.11564625850340135
+3,"rda, two to go, beta=inf: goal_recog - insight_global",196,16,-0.01614583333333334
+3,"rda, two to go, beta=inf: goal_recog - insight_global",197,18,-0.10555555555555556
+3,"rda, two to go, beta=inf: goal_recog - insight_global",198,10,0.05
+3,"rda, two to go, beta=inf: goal_recog - insight_global",199,23,0.07312252964426878
+3,"rda, two to go, beta contrast (inf - 0): goal_recog - insight_global",190,35,0.007897603485838775
+3,"rda, two to go, beta contrast (inf - 0): goal_recog - insight_global",191,30,0.18333333333333332
+3,"rda, two to go, beta contrast (inf - 0): goal_recog - insight_global",192,35,0.11809523809523811
+3,"rda, two to go, beta contrast (inf - 0): goal_recog - insight_global",193,43,0.09090909090909091
+3,"rda, two to go, beta contrast (inf - 0): goal_recog - insight_global",194,35,0.1285425101214575
+3,"rda, two to go, beta contrast (inf - 0): goal_recog - insight_global",195,44,0.15912451937296657
+3,"rda, two to go, beta contrast (inf - 0): goal_recog - insight_global",196,30,0.055282738095238086
+3,"rda, two to go, beta contrast (inf - 0): goal_recog - insight_global",197,37,0.0523391812865497
+3,"rda, two to go, beta contrast (inf - 0): goal_recog - insight_global",198,24,0.05
+3,"rda, two to go, beta contrast (inf - 0): goal_recog - insight_global",199,42,0.07312252964426878
+3,"react_ida, two to go, beta=0.0: goal_recog - insight_global",190,20,-0.15
+3,"react_ida, two to go, beta=0.0: goal_recog - insight_global",191,17,0.0
+3,"react_ida, two to go, beta=0.0: goal_recog - insight_global",192,16,-0.125
+3,"react_ida, two to go, beta=0.0: goal_recog - insight_global",193,23,-0.07608695652173914
+3,"react_ida, two to go, beta=0.0: goal_recog - insight_global",194,22,-0.03409090909090909
+3,"react_ida, two to go, beta=0.0: goal_recog - insight_global",195,18,-0.1111111111111111
+3,"react_ida, two to go, beta=0.0: goal_recog - insight_global",196,17,-0.03921568627450981
+3,"react_ida, two to go, beta=0.0: goal_recog - insight_global",197,23,-0.13043478260869565
+3,"react_ida, two to go, beta=0.0: goal_recog - insight_global",198,10,0.0
+3,"react_ida, two to go, beta=0.0: goal_recog - insight_global",199,24,-0.041666666666666664
+3,"react_ida, two to go, beta=inf: goal_recog - insight_global",190,19,0.07456140350877193
+3,"react_ida, two to go, beta=inf: goal_recog - insight_global",191,17,0.35053475935828876
+3,"react_ida, two to go, beta=inf: goal_recog - insight_global",192,23,-0.04782608695652174
+3,"react_ida, two to go, beta=inf: goal_recog - insight_global",193,21,0.15476190476190477
+3,"react_ida, two to go, beta=inf: goal_recog - insight_global",194,17,0.11519607843137254
+3,"react_ida, two to go, beta=inf: goal_recog - insight_global",195,19,0.14661654135338345
+3,"react_ida, two to go, beta=inf: goal_recog - insight_global",196,16,0.20416666666666666
+3,"react_ida, two to go, beta=inf: goal_recog - insight_global",197,24,0.15451388888888887
+3,"react_ida, two to go, beta=inf: goal_recog - insight_global",198,14,0.0011904761904761882
+3,"react_ida, two to go, beta=inf: goal_recog - insight_global",199,20,0.021367521367521364
+3,"react_ida, two to go, beta contrast (inf - 0): goal_recog - insight_global",190,39,0.2245614035087719
+3,"react_ida, two to go, beta contrast (inf - 0): goal_recog - insight_global",191,34,0.35053475935828876
+3,"react_ida, two to go, beta contrast (inf - 0): goal_recog - insight_global",192,39,0.07717391304347826
+3,"react_ida, two to go, beta contrast (inf - 0): goal_recog - insight_global",193,44,0.2308488612836439
+3,"react_ida, two to go, beta contrast (inf - 0): goal_recog - insight_global",194,39,0.14928698752228164
+3,"react_ida, two to go, beta contrast (inf - 0): goal_recog - insight_global",195,37,0.2577276524644946
+3,"react_ida, two to go, beta contrast (inf - 0): goal_recog - insight_global",196,33,0.24338235294117647
+3,"react_ida, two to go, beta contrast (inf - 0): goal_recog - insight_global",197,47,0.2849486714975845
+3,"react_ida, two to go, beta contrast (inf - 0): goal_recog - insight_global",198,24,0.0011904761904761882
+3,"react_ida, two to go, beta contrast (inf - 0): goal_recog - insight_global",199,44,0.06303418803418803
+3,"trivago, two to go, beta=0.0: goal_recog - insight_global",190,21,-0.19047619047619047
+3,"trivago, two to go, beta=0.0: goal_recog - insight_global",191,19,0.0
+3,"trivago, two to go, beta=0.0: goal_recog - insight_global",192,13,-0.07692307692307693
+3,"trivago, two to go, beta=0.0: goal_recog - insight_global",193,15,-0.06666666666666667
+3,"trivago, two to go, beta=0.0: goal_recog - insight_global",194,22,-0.045454545454545456
+3,"trivago, two to go, beta=0.0: goal_recog - insight_global",195,20,-0.05
+3,"trivago, two to go, beta=0.0: goal_recog - insight_global",196,16,-0.0625
+3,"trivago, two to go, beta=0.0: goal_recog - insight_global",197,20,-0.1
+3,"trivago, two to go, beta=0.0: goal_recog - insight_global",198,12,-0.08333333333333333
+3,"trivago, two to go, beta=0.0: goal_recog - insight_global",199,23,-0.03804347826086957
+3,"trivago, two to go, beta=inf: goal_recog - insight_global",190,19,-0.02255639097744361
+3,"trivago, two to go, beta=inf: goal_recog - insight_global",191,18,0.10317460317460318
+3,"trivago, two to go, beta=inf: goal_recog - insight_global",192,15,-0.06095238095238095
+3,"trivago, two to go, beta=inf: goal_recog - insight_global",193,16,0.07569444444444444
+3,"trivago, two to go, beta=inf: goal_recog - insight_global",194,21,-0.047619047619047616
+3,"trivago, two to go, beta=inf: goal_recog - insight_global",195,21,0.019047619047619042
+3,"trivago, two to go, beta=inf: goal_recog - insight_global",196,21,-0.09137709137709138
+3,"trivago, two to go, beta=inf: goal_recog - insight_global",197,18,0.11634332745443857
+3,"trivago, two to go, beta=inf: goal_recog - insight_global",198,13,-0.06470588235294118
+3,"trivago, two to go, beta=inf: goal_recog - insight_global",199,21,-0.07142857142857142
+3,"trivago, two to go, beta contrast (inf - 0): goal_recog - insight_global",190,40,0.16791979949874686
+3,"trivago, two to go, beta contrast (inf - 0): goal_recog - insight_global",191,37,0.10317460317460318
+3,"trivago, two to go, beta contrast (inf - 0): goal_recog - insight_global",192,28,0.015970695970695975
+3,"trivago, two to go, beta contrast (inf - 0): goal_recog - insight_global",193,31,0.1423611111111111
+3,"trivago, two to go, beta contrast (inf - 0): goal_recog - insight_global",194,43,-0.0021645021645021606
+3,"trivago, two to go, beta contrast (inf - 0): goal_recog - insight_global",195,41,0.06904761904761905
+3,"trivago, two to go, beta contrast (inf - 0): goal_recog - insight_global",196,37,-0.02887709137709138
+3,"trivago, two to go, beta contrast (inf - 0): goal_recog - insight_global",197,38,0.21634332745443857
+3,"trivago, two to go, beta contrast (inf - 0): goal_recog - insight_global",198,25,0.018627450980392146
+3,"trivago, two to go, beta contrast (inf - 0): goal_recog - insight_global",199,44,-0.03338509316770186
+4,"two to go, off: d = goal_recog - insight_global (hit_active)",200,29,0.2402036173321003
+4,"two to go, off: d = goal_recog - insight_global (hit_active)",201,34,0.26019257703081233
+4,"two to go, off: d = goal_recog - insight_global (hit_active)",202,23,0.10735417596476197
+4,"two to go, off: d = goal_recog - insight_global (hit_active)",203,27,0.21168563946341723
+4,"two to go, off: d = goal_recog - insight_global (hit_active)",204,26,0.2799831747200168
+4,"two to go, off: d = goal_recog - insight_global (hit_active)",205,33,0.11246036593630176
+4,"two to go, off: d = goal_recog - insight_global (hit_active)",206,37,0.2717570894041482
+4,"two to go, off: d = goal_recog - insight_global (hit_active)",207,31,0.17810527993040726
+4,"two to go, off: d = goal_recog - insight_global (hit_active)",208,34,0.2444344894820673
+4,"two to go, off: d = goal_recog - insight_global (hit_active)",209,34,0.18151065155962465
+4,"two to go, gamma 1 unrelated: d = goal_recog - insight_global (hit_active)",200,30,-0.1292623448103324
+4,"two to go, gamma 1 unrelated: d = goal_recog - insight_global (hit_active)",201,34,-0.07862423252129135
+4,"two to go, gamma 1 unrelated: d = goal_recog - insight_global (hit_active)",202,25,-0.12243188861212823
+4,"two to go, gamma 1 unrelated: d = goal_recog - insight_global (hit_active)",203,28,-0.012395572263993316
+4,"two to go, gamma 1 unrelated: d = goal_recog - insight_global (hit_active)",204,28,0.013762626262626263
+4,"two to go, gamma 1 unrelated: d = goal_recog - insight_global (hit_active)",205,33,-0.1517957816437974
+4,"two to go, gamma 1 unrelated: d = goal_recog - insight_global (hit_active)",206,37,-0.01799912860588405
+4,"two to go, gamma 1 unrelated: d = goal_recog - insight_global (hit_active)",207,31,-0.16539333547722643
+4,"two to go, gamma 1 unrelated: d = goal_recog - insight_global (hit_active)",208,35,-0.04547092170201414
+4,"two to go, gamma 1 unrelated: d = goal_recog - insight_global (hit_active)",209,36,0.011917562724014336
+4,"two to go, dial contrast (gamma 1 unrelated - off), paired by session",200,29,-0.3585976138791875
+4,"two to go, dial contrast (gamma 1 unrelated - off), paired by session",201,34,-0.33881680955210364
+4,"two to go, dial contrast (gamma 1 unrelated - off), paired by session",202,23,-0.2263209503906069
+4,"two to go, dial contrast (gamma 1 unrelated - off), paired by session",203,27,-0.22454030699644734
+4,"two to go, dial contrast (gamma 1 unrelated - off), paired by session",204,26,-0.265161884898727
+4,"two to go, dial contrast (gamma 1 unrelated - off), paired by session",205,32,-0.2725141521919773
+4,"two to go, dial contrast (gamma 1 unrelated - off), paired by session",206,37,-0.28975621801003226
+4,"two to go, dial contrast (gamma 1 unrelated - off), paired by session",207,31,-0.3434986154076337
+4,"two to go, dial contrast (gamma 1 unrelated - off), paired by session",208,34,-0.2912427912341407
+4,"two to go, dial contrast (gamma 1 unrelated - off), paired by session",209,34,-0.16889205573419772
+4,"one to go, off: d = goal_recog - insight_global (hit_active)",200,27,0.12512088301561985
+4,"one to go, off: d = goal_recog - insight_global (hit_active)",201,31,0.1322011322011322
+4,"one to go, off: d = goal_recog - insight_global (hit_active)",202,16,0.09962731712731712
+4,"one to go, off: d = goal_recog - insight_global (hit_active)",203,21,0.1751440289034274
+4,"one to go, off: d = goal_recog - insight_global (hit_active)",204,20,0.21149015458225984
+4,"one to go, off: d = goal_recog - insight_global (hit_active)",205,29,0.1827249378973517
+4,"one to go, off: d = goal_recog - insight_global (hit_active)",206,28,0.19975581988865562
+4,"one to go, off: d = goal_recog - insight_global (hit_active)",207,26,0.0813034188034188
+4,"one to go, off: d = goal_recog - insight_global (hit_active)",208,26,0.1538329331389532
+4,"one to go, off: d = goal_recog - insight_global (hit_active)",209,27,0.2826631502706772
+4,"one to go, gamma 1 unrelated: d = goal_recog - insight_global (hit_active)",200,29,-0.12169943575516332
+4,"one to go, gamma 1 unrelated: d = goal_recog - insight_global (hit_active)",201,31,-0.09587798999089321
+4,"one to go, gamma 1 unrelated: d = goal_recog - insight_global (hit_active)",202,20,-0.08398604454323305
+4,"one to go, gamma 1 unrelated: d = goal_recog - insight_global (hit_active)",203,23,-0.010755148741418764
+4,"one to go, gamma 1 unrelated: d = goal_recog - insight_global (hit_active)",204,22,0.0
+4,"one to go, gamma 1 unrelated: d = goal_recog - insight_global (hit_active)",205,30,-0.13999476758764684
+4,"one to go, gamma 1 unrelated: d = goal_recog - insight_global (hit_active)",206,30,-0.01397337744988842
+4,"one to go, gamma 1 unrelated: d = goal_recog - insight_global (hit_active)",207,27,-0.16067142983207655
+4,"one to go, gamma 1 unrelated: d = goal_recog - insight_global (hit_active)",208,26,-0.04134346646642535
+4,"one to go, gamma 1 unrelated: d = goal_recog - insight_global (hit_active)",209,29,0.012782861990314715
+4,"one to go, dial contrast (gamma 1 unrelated - off), paired by session",200,27,-0.2502529546285996
+4,"one to go, dial contrast (gamma 1 unrelated - off), paired by session",201,31,-0.22807912219202542
+4,"one to go, dial contrast (gamma 1 unrelated - off), paired by session",202,16,-0.20335268889831248
+4,"one to go, dial contrast (gamma 1 unrelated - off), paired by session",203,21,-0.17898696958847335
+4,"one to go, dial contrast (gamma 1 unrelated - off), paired by session",204,20,-0.21149015458225984
+4,"one to go, dial contrast (gamma 1 unrelated - off), paired by session",205,29,-0.3217999848271013
+4,"one to go, dial contrast (gamma 1 unrelated - off), paired by session",206,28,-0.21198004298056902
+4,"one to go, dial contrast (gamma 1 unrelated - off), paired by session",207,26,-0.236842301819082
+4,"one to go, dial contrast (gamma 1 unrelated - off), paired by session",208,26,-0.19517639960537855
+4,"one to go, dial contrast (gamma 1 unrelated - off), paired by session",209,27,-0.2689334096144132

@@ -1,0 +1,99 @@
+{
+ "output": "artifacts/tpcds-dest-heldout1",
+ "sf": 1.0,
+ "seeds": [
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109
+ ],
+ "betas": [
+  "0.0",
+  "1.0",
+  "2.0",
+  "3.0",
+  "3.87",
+  "4.0",
+  "6.0",
+  "inf"
+ ],
+ "families": [
+  "G1",
+  "G2"
+ ],
+ "sharing": [
+  "unique",
+  "shared"
+ ],
+ "per_kind": 6,
+ "n_null": 4,
+ "max_steps": 40,
+ "p_back": 0.35,
+ "p_typo": 0.04,
+ "tau": 10.0,
+ "methods": [
+  "random",
+  "current",
+  "crowd",
+  "insight_global",
+  "insight_context",
+  "predicate_relax",
+  "attention_belief",
+  "implicit_labels"
+ ],
+ "rankers": [
+  "mdi",
+  "competing_models",
+  "value_profile",
+  "predicate_match",
+  "recurrence",
+  "frequency",
+  "random"
+ ],
+ "ranker_families": [
+  "G2"
+ ],
+ "max_sessions": null,
+ "workers": 63,
+ "shard": "0/1",
+ "data_root": "data/tpcds_dest",
+ "resummarize": false,
+ "db_dirs": {
+  "100": "data/tpcds_dest/sf1_seed100_43fc637494",
+  "101": "data/tpcds_dest/sf1_seed101_1d1db22152",
+  "102": "data/tpcds_dest/sf1_seed102_56ca698e93",
+  "103": "data/tpcds_dest/sf1_seed103_aefffc63ca",
+  "104": "data/tpcds_dest/sf1_seed104_d650f19d6d",
+  "105": "data/tpcds_dest/sf1_seed105_9027b114dd",
+  "106": "data/tpcds_dest/sf1_seed106_022071e85f",
+  "107": "data/tpcds_dest/sf1_seed107_81e6e49e58",
+  "108": "data/tpcds_dest/sf1_seed108_203b11cb84",
+  "109": "data/tpcds_dest/sf1_seed109_55145a3e20"
+ },
+ "plant_config": {
+  "per_kind": 6,
+  "context_support": [
+   0.002,
+   0.02
+  ],
+  "min_context_rows": 40,
+  "max_overlap": 0.0,
+  "structural_gain": 0.35,
+  "compositional_swap": 0.8,
+  "tail_fraction": 0.3,
+  "max_attempts": 400,
+  "context_attempts": 5000
+ },
+ "gen": {
+  "p_back": 0.35,
+  "p_typo": 0.04,
+  "tau": 10.0,
+  "max_steps": 40
+ }
+}

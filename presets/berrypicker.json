@@ -1,0 +1,11 @@
+{
+ "description": "Goals drift to related goals (Bates 1989) at gamma 0.25 per step (Baker et al. 2009, Exp. 1).",
+ "gamma": 0.25,
+ "switch_goal": "related",
+ "model": "presets/literature.json",
+ "profile": "literature",
+ "rationality": 3.87,
+ "share": 0.5,
+ "max_steps": 60,
+ "infeasible": "feasible"
+}

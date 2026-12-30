@@ -1,0 +1,78 @@
+{
+ "profile": "esw",
+ "model": "profiles/process-model-v2-length-lognormal/model-esw.json",
+ "seeds": [
+  220,
+  221,
+  222,
+  223,
+  224,
+  225,
+  226,
+  227,
+  228,
+  229
+ ],
+ "per_seed": 100,
+ "arm": "shallow-1",
+ "depths_file": "profiles/directed-v1/directed.json",
+ "directed_share": 0.5,
+ "length_model": "semimarkov",
+ "infeasible": "skip",
+ "max_steps": 157,
+ "rationality": 3.87,
+ "dials": {
+  "gamma": null,
+  "switch_on": "step",
+  "switch_goal": "unrelated",
+  "concurrent": 1,
+  "alpha": null,
+  "notice": 1.0,
+  "stop": "mvt",
+  "stop_params": {
+   "w": 3
+  },
+  "budget": null,
+  "budget_params": null
+ },
+ "dials_label": "mvt:w=3",
+ "directed_share_by_strategy": [
+  0.5,
+  0.5
+ ],
+ "depth_distribution": [
+  0.7082,
+  0.1674,
+  0.0858,
+  0.03,
+  0.0086,
+  0.0
+ ],
+ "strategy_mix": [
+  0.228,
+  0.772
+ ],
+ "real_directed": null,
+ "generated_directed": 0.5,
+ "arrival_rate": 0.144,
+ "steps_median": 4.0,
+ "arrival_by_start": {
+  "1": 0.144
+ },
+ "arrival_by_depth": {
+  "2.0": 0.144
+ },
+ "endpoint_valid": {
+  "false": 0.016,
+  "true": 0.144
+ },
+ "directed_progress": {
+  "start_distance": 1.0,
+  "best_distance": 0.856,
+  "end_distance": 1.604,
+  "endpoint_jaccard": 0.207
+ }
+}
+action     add  backtrack  browse   drop  group   jump  lookup  pivot  restart  start   stop   view
+dataset                                                                                            
+gp       0.049      0.095   0.277  0.012  0.024  0.003   0.022  0.006    0.027  0.154  0.154  0.177

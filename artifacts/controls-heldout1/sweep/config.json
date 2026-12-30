@@ -1,0 +1,133 @@
+{
+ "output": "artifacts/controls-heldout1/sweep",
+ "sf": 1.0,
+ "seeds": [
+  230,
+  231,
+  232,
+  233,
+  234,
+  235,
+  236,
+  237,
+  238,
+  239
+ ],
+ "betas": [
+  "3.87"
+ ],
+ "families": [
+  "G1",
+  "GR"
+ ],
+ "sharing": [
+  "unique"
+ ],
+ "per_kind": null,
+ "view": "narrow",
+ "n_null": 4,
+ "max_steps": 40,
+ "p_back": 0.35,
+ "p_typo": 0.04,
+ "tau": 10.0,
+ "row_beta": 400.0,
+ "row_gain": "jaccard",
+ "structural_gain": 0.35,
+ "tail_fraction": 0.3,
+ "compositional_swap": 0.8,
+ "methods": [
+  "insight_global",
+  "attention_belief",
+  "insight_generic",
+  "goal_recog",
+  "goal_recog_matched",
+  "pool_overlap",
+  "pool_overlap@count:0"
+ ],
+ "models_dir": null,
+ "llm_cmd": null,
+ "llm_settings": [
+  "G1:3.87",
+  "G2"
+ ],
+ "llm_per_setting": 100,
+ "rankers": [],
+ "process_model": null,
+ "process_profile": null,
+ "process_sessions": null,
+ "process_depth": "profile",
+ "process_arm": null,
+ "process_depths": null,
+ "process_depths_key": "depths_all",
+ "process_share": null,
+ "process_n": null,
+ "process_max_steps": null,
+ "process_infeasible": null,
+ "process_rationality": null,
+ "process_gamma": null,
+ "process_switch_on": null,
+ "process_switch_goal": null,
+ "process_concurrent": null,
+ "process_alpha": null,
+ "process_notice": null,
+ "process_stop": null,
+ "process_stop_params": null,
+ "process_budget": null,
+ "process_budget_params": null,
+ "process_preset": null,
+ "process_strategy": null,
+ "process_fits": null,
+ "prereg": null,
+ "shallow_root": "data/tpcds_shallow",
+ "ranker_families": [
+  "G2"
+ ],
+ "max_sessions": null,
+ "workers": 48,
+ "shard": "0/1",
+ "data_root": "data/tpcds_dest",
+ "llm_only": false,
+ "resummarize": false,
+ "include": [],
+ "db_dirs": {
+  "230": "data/tpcds_dest/sf1_seed230_6dc4fcec33",
+  "231": "data/tpcds_dest/sf1_seed231_a034760d4a",
+  "232": "data/tpcds_dest/sf1_seed232_63951366c4",
+  "233": "data/tpcds_dest/sf1_seed233_9a6e8772d2",
+  "234": "data/tpcds_dest/sf1_seed234_ab71a20bdf",
+  "235": "data/tpcds_dest/sf1_seed235_c10550bff9",
+  "236": "data/tpcds_dest/sf1_seed236_098b21856f",
+  "237": "data/tpcds_dest/sf1_seed237_7229ffc14d",
+  "238": "data/tpcds_dest/sf1_seed238_546a3246e1",
+  "239": "data/tpcds_dest/sf1_seed239_b1fd63ad6c"
+ },
+ "plant_config": {
+  "per_kind": 6,
+  "context_support": [
+   0.002,
+   0.02
+  ],
+  "min_context_rows": 40,
+  "max_overlap": 0.0,
+  "structural_gain": 0.35,
+  "compositional_swap": 0.8,
+  "tail_fraction": 0.3,
+  "max_attempts": 400,
+  "context_attempts": 5000,
+  "kinds": [
+   "structural",
+   "distributional",
+   "compositional",
+   "join_only"
+  ]
+ },
+ "gen": {
+  "p_back": 0.35,
+  "p_typo": 0.04,
+  "tau": 10.0,
+  "max_steps": 40,
+  "row_beta": 400.0,
+  "row_gain": "jaccard"
+ },
+ "llm_sessions": []
+}

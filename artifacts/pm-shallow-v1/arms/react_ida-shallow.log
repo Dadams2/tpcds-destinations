@@ -1,0 +1,56 @@
+{
+ "profile": "react_ida",
+ "model": "profiles/process-model-v1/model.json",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "per_seed": 200,
+ "arm": "shallow",
+ "depths_file": null,
+ "directed_share_by_strategy": [
+  0.371,
+  0.298,
+  0.71,
+  0.447
+ ],
+ "depth_distribution": [
+  0.45652173913043476,
+  0.43478260869565216,
+  0.06521739130434782,
+  0.021739130434782608,
+  0.021739130434782608,
+  0.0
+ ],
+ "strategy_mix": [
+  0.062,
+  0.872,
+  0.065,
+  0.001
+ ],
+ "real_directed": 0.32857142857142857,
+ "generated_directed": 0.33,
+ "arrival_rate": 0.08080808080808081,
+ "steps_median": 4.0,
+ "arrival_by_start": {
+  "0": 0.021,
+  "1": 0.136
+ },
+ "arrival_by_depth": {
+  "2.0": 0.081
+ },
+ "endpoint_valid": {
+  "false": 0.022,
+  "true": 0.081
+ },
+ "directed_progress": {
+  "start_distance": 1.48,
+  "best_distance": 1.222,
+  "end_distance": 1.672,
+  "endpoint_jaccard": 0.228
+ }
+}
+action     add  backtrack  browse  collect   drop  group   jump  lookup  pivot  restart  start   stop  switch   view
+dataset                                                                                                             
+gp       0.092      0.108   0.059      0.0  0.002  0.203  0.003   0.021  0.014    0.022  0.118  0.118   0.003  0.235

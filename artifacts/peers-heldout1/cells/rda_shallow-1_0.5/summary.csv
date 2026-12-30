@@ -1,0 +1,26 @@
+sharing,setting,slice,group,method,sessions,hitk,jk,p10
+unique,GP,1 before,search,attention_belief,5,1.0,1.0,0.76
+unique,GP,1 before,search,crowd,5,0.0,0.0004306885143203931,0.28
+unique,GP,1 before,search,goal_recog,5,1.0,1.0,0.8800000000000001
+unique,GP,1 before,search,goal_recog_nopeers,5,1.0,1.0,0.8800000000000001
+unique,GP,1 before,search,insight_global,5,0.2,0.12512544949060814,0.44000000000000006
+unique,GP,2 before,search,attention_belief,3,1.0,1.0,0.8333333333333334
+unique,GP,2 before,search,crowd,3,0.0,0.0007178141905339885,0.3
+unique,GP,2 before,search,goal_recog,3,1.0,1.0,0.9333333333333332
+unique,GP,2 before,search,goal_recog_nopeers,3,1.0,1.0,0.9333333333333332
+unique,GP,2 before,search,insight_global,3,0.3333333333333333,0.2085424158176802,0.5666666666666667
+unique,GP,3+ before,search,attention_belief,1,0.6666666666666666,0.6666666666666666,0.5
+unique,GP,3+ before,search,crowd,1,0.0,0.0,0.10000000000000002
+unique,GP,3+ before,search,goal_recog,1,1.0,1.0,0.9
+unique,GP,3+ before,search,goal_recog_nopeers,1,1.0,1.0,0.9
+unique,GP,3+ before,search,insight_global,1,1.0,0.6224153241151845,1.0
+unique,GP,never arrives,search,attention_belief,265,0.24968116672158963,0.25883525623685905,0.35688611749760685
+unique,GP,never arrives,search,crowd,265,0.0,0.0016742403914647242,0.20452830188679247
+unique,GP,never arrives,search,goal_recog,265,0.3978719700832558,0.4100317496360961,0.48388028210049117
+unique,GP,never arrives,search,goal_recog_nopeers,265,0.4046273388974481,0.4181650714018532,0.4928400187208347
+unique,GP,never arrives,search,insight_global,265,0.0830188679245283,0.06307884475713298,0.300377358490566
+unique,GP,no history,search,attention_belief,302,1.0,1.0,0.776158940397351
+unique,GP,no history,search,crowd,302,0.0,0.0015625162825595434,0.20629139072847683
+unique,GP,no history,search,goal_recog,302,1.0,1.0,0.776158940397351
+unique,GP,no history,search,goal_recog_nopeers,302,1.0,1.0,0.776158940397351
+unique,GP,no history,search,insight_global,302,0.08609271523178808,0.06383623197499165,0.29735099337748344

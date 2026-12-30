@@ -1,0 +1,55 @@
+{
+ "profile": "sqlshare",
+ "model": "profiles/process-model-v1/model.json",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "per_seed": 200,
+ "arm": "shallow-1",
+ "depths_file": null,
+ "directed_share_by_strategy": [
+  0.457,
+  0.281,
+  0.707,
+  0.427
+ ],
+ "depth_distribution": [
+  0.7276785714285714,
+  0.17633928571428573,
+  0.05803571428571429,
+  0.006696428571428571,
+  0.002232142857142857,
+  0.029017857142857144
+ ],
+ "strategy_mix": [
+  0.976,
+  0.014,
+  0.002,
+  0.008
+ ],
+ "real_directed": 0.4520686175580222,
+ "generated_directed": 0.4116666666666667,
+ "arrival_rate": 0.032388663967611336,
+ "steps_median": 6.0,
+ "arrival_by_start": {
+  "1": 0.032
+ },
+ "arrival_by_depth": {
+  "2.0": 0.032
+ },
+ "endpoint_valid": {
+  "false": 0.02,
+  "true": 0.04
+ },
+ "directed_progress": {
+  "start_distance": 1.0,
+  "best_distance": 0.968,
+  "end_distance": 2.251,
+  "endpoint_jaccard": 0.131
+ }
+}
+action     add  backtrack  browse  collect   drop  group   jump  lookup  pivot  restart  start   stop  switch   tune   view
+dataset                                                                                                                    
+gp       0.021      0.107    0.06    0.056  0.007  0.021  0.025    0.08  0.022    0.049  0.073  0.073   0.132  0.023  0.251

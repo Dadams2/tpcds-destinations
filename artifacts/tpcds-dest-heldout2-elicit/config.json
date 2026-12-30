@@ -1,0 +1,38 @@
+{
+ "dev_run": "artifacts/tpcds-dest-dev3",
+ "output": "artifacts/tpcds-dest-heldout2-elicit",
+ "seeds": [
+  110,
+  111,
+  112
+ ],
+ "settings": [
+  "G1:3.87",
+  "G2"
+ ],
+ "methods": [
+  "goal_recog",
+  "attention_belief",
+  "insight_context",
+  "insight_generic"
+ ],
+ "coverage": [
+  0.25,
+  0.5
+ ],
+ "anchoring": [
+  0.0,
+  0.2
+ ],
+ "workers": 50,
+ "thresholds": {
+  "goal_recog@0.25": 0.6017028105591311,
+  "goal_recog@0.5": 0.162632007359796,
+  "attention_belief@0.25": 0.014777582197669399,
+  "attention_belief@0.5": 0.0057428639432491,
+  "insight_context@0.25": 0.38854832761339153,
+  "insight_context@0.5": 0.1609882302953164,
+  "insight_generic@0.25": 0.0065320800224687,
+  "insight_generic@0.5": 0.0058367649679055
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "description": "Theorist strategy only (Klahr 2000: ~9.3 experiments, hypothesis-driven).",
+ "strategy": 0,
+ "model": "presets/literature.json",
+ "profile": "literature",
+ "rationality": 3.87,
+ "share": 0.5,
+ "max_steps": 60,
+ "infeasible": "feasible"
+}

@@ -1,0 +1,41 @@
+{
+ "profile": "react_ida",
+ "model": "profiles/process-model-v1/model.json",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "per_seed": 200,
+ "directed_share_by_strategy": [
+  0.371,
+  0.298,
+  0.71,
+  0.447
+ ],
+ "depth_distribution": null,
+ "strategy_mix": [
+  0.062,
+  0.872,
+  0.065,
+  0.001
+ ],
+ "real_directed": 0.32857142857142857,
+ "generated_directed": 0.35333333333333333,
+ "arrival_rate": 0.0,
+ "steps_median": 4.0,
+ "arrival_by_depth": {
+  "3.0": 0.0,
+  "4.0": 0.0
+ },
+ "endpoint_valid": {
+  "false": 0.013,
+  "true": 0.005
+ },
+ "directed_progress": {
+  "start_distance": 3.25,
+  "best_distance": 2.849,
+  "end_distance": 3.226,
+  "endpoint_jaccard": 0.015
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "profile": "literature",
+ "model": "presets/literature.json",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "per_seed": 100,
+ "arm": "shallow-2",
+ "depths_file": null,
+ "directed_share": 0.5,
+ "length_model": "semimarkov",
+ "infeasible": "feasible",
+ "max_steps": 60,
+ "rationality": Infinity,
+ "directed_share_by_strategy": [
+  0.5,
+  0.5
+ ],
+ "depth_distribution": null,
+ "strategy_mix": [
+  0.35,
+  0.65
+ ],
+ "real_directed": null,
+ "generated_directed": 0.492,
+ "arrival_rate": 0.5284552845528455,
+ "steps_median": 10.0,
+ "arrival_by_start": {
+  "0": 0.528
+ },
+ "arrival_by_depth": {
+  "2.0": 0.528
+ },
+ "endpoint_valid": {
+  "false": 0.047,
+  "true": 0.539
+ },
+ "directed_progress": {
+  "start_distance": 2.0,
+  "best_distance": 0.526,
+  "end_distance": 0.858,
+  "endpoint_jaccard": 0.593
+ }
+}
+action     add  backtrack  drop  group   jump  pivot  restart  start   stop  switch   tune   view
+dataset                                                                                          
+gp       0.154      0.191  0.01  0.263  0.006   0.11    0.002  0.069  0.069   0.016  0.002  0.107

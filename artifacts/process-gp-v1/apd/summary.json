@@ -1,0 +1,47 @@
+{
+ "profile": "apd",
+ "model": "profiles/process-model-v1/model.json",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "per_seed": 200,
+ "directed_share_by_strategy": [
+  0.371,
+  0.349,
+  0.533,
+  0.447
+ ],
+ "depth_distribution": [
+  1.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "strategy_mix": [
+  0.026,
+  0.026,
+  0.923,
+  0.026
+ ],
+ "real_directed": 0.5333333333333333,
+ "generated_directed": 0.5033333333333333,
+ "arrival_rate": 0.16225165562913907,
+ "steps_median": 28.0,
+ "arrival_by_depth": {
+  "1.0": 0.162
+ },
+ "endpoint_valid": {
+  "false": 0.003,
+  "true": 0.003
+ },
+ "directed_progress": {
+  "start_distance": 1.0,
+  "best_distance": 0.838,
+  "end_distance": 1.228,
+  "endpoint_jaccard": 0.166
+ }
+}

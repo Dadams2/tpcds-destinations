@@ -1,0 +1,10 @@
+{
+ "description": "Undirected sessions that adopt anomalies as goals (alpha 1, Dunbar 2000 response mix).",
+ "model": "presets/literature.json",
+ "profile": "literature",
+ "rationality": 3.87,
+ "share": 0.0,
+ "max_steps": 60,
+ "alpha": 1.0,
+ "infeasible": "feasible"
+}

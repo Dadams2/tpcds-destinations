@@ -1,0 +1,26 @@
+sharing,setting,slice,group,method,sessions,hitk,jk,p10
+unique,GP,1 before,search,attention_belief,8,1.0,1.0,0.825
+unique,GP,1 before,search,crowd,8,0.0,0.051556389196093205,0.2
+unique,GP,1 before,search,goal_recog,8,0.75,0.7449093138255396,0.6625
+unique,GP,1 before,search,goal_recog_nopeers,8,0.875,0.8121779584196822,0.725
+unique,GP,1 before,search,insight_global,8,0.0,0.002265125342655141,0.2
+unique,GP,2 before,search,attention_belief,5,1.0,1.0,0.72
+unique,GP,2 before,search,crowd,5,0.0,0.08161715807954215,0.22000000000000003
+unique,GP,2 before,search,goal_recog,5,0.6,0.5918549021208634,0.45999999999999996
+unique,GP,2 before,search,goal_recog_nopeers,5,0.8,0.6994847334714916,0.5599999999999999
+unique,GP,2 before,search,insight_global,5,0.0,0.0017844934024045672,0.2
+unique,GP,3+ before,search,attention_belief,4,0.95,0.95,0.675
+unique,GP,3+ before,search,crowd,4,0.0,0.10128114014334345,0.225
+unique,GP,3+ before,search,goal_recog,4,0.9,0.8196406515137008,0.585
+unique,GP,3+ before,search,goal_recog_nopeers,4,1.0,0.873455567189015,0.6499999999999999
+unique,GP,3+ before,search,insight_global,4,0.0,0.0013302671026560586,0.2
+unique,GP,never arrives,search,attention_belief,421,0.36943363708239907,0.37189881904946415,0.4294893182049518
+unique,GP,never arrives,search,crowd,421,0.007125890736342043,0.020628522931217325,0.20855106888361047
+unique,GP,never arrives,search,goal_recog,421,0.5233148386479028,0.5297280308284584,0.5459336633510559
+unique,GP,never arrives,search,goal_recog_nopeers,421,0.535128649710701,0.5386791377386784,0.5573546636239505
+unique,GP,never arrives,search,insight_global,421,0.08788598574821853,0.06605864983121479,0.28551068883610453
+unique,GP,no history,search,attention_belief,465,1.0,1.0,0.8015053763440859
+unique,GP,no history,search,crowd,465,0.0064516129032258064,0.019717134058907227,0.20516129032258065
+unique,GP,no history,search,goal_recog,465,1.0,1.0,0.8015053763440859
+unique,GP,no history,search,goal_recog_nopeers,465,1.0,1.0,0.8015053763440859
+unique,GP,no history,search,insight_global,465,0.08602150537634409,0.063970448217356,0.28

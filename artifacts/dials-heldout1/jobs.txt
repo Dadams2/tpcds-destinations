@@ -1,0 +1,40 @@
+shallow-2 off
+shallow-2 g0.1u --process-gamma 0.1 --process-switch-goal unrelated
+shallow-2 g0.25u --process-gamma 0.25 --process-switch-goal unrelated
+shallow-2 g0.65u --process-gamma 0.65 --process-switch-goal unrelated
+shallow-2 g1u --process-gamma 1 --process-switch-goal unrelated
+shallow-2 g0.25r --process-gamma 0.25 --process-switch-goal related
+shallow-2 g1r --process-gamma 1 --process-switch-goal related
+shallow-2 a0.5 --process-alpha 0.5
+shallow-2 a1 --process-alpha 1
+shallow-2 litaspiration --process-stop aspiration --process-stop-params a0=0.8,delta=0.018
+shallow-2 litfrustration --process-stop frustration --process-stop-params k=5
+shallow-2 litmvt --process-stop mvt --process-stop-params w=3
+shallow-2 litcutoff --process-stop cutoff --process-stop-params c=0.325
+shallow-2 aspiration --process-stop aspiration --process-stop-params a0=0.9,delta=0.018
+shallow-2 frustration --process-stop frustration --process-stop-params k=9
+shallow-2 mvt --process-stop mvt --process-stop-params w=10
+shallow-2 cutoff --process-stop cutoff --process-stop-params c=0.06
+shallow-2 budfixed --process-budget green --process-budget-params b0=15,g=0
+shallow-2 budgreen --process-budget green --process-budget-params b0=15,g=3
+shallow-2 budlit --process-budget green --process-budget-params b0=5,g=3
+shallow-1 off
+shallow-1 g0.1u --process-gamma 0.1 --process-switch-goal unrelated
+shallow-1 g0.25u --process-gamma 0.25 --process-switch-goal unrelated
+shallow-1 g0.65u --process-gamma 0.65 --process-switch-goal unrelated
+shallow-1 g1u --process-gamma 1 --process-switch-goal unrelated
+shallow-1 g0.25r --process-gamma 0.25 --process-switch-goal related
+shallow-1 g1r --process-gamma 1 --process-switch-goal related
+shallow-1 a0.5 --process-alpha 0.5
+shallow-1 a1 --process-alpha 1
+shallow-1 litaspiration --process-stop aspiration --process-stop-params a0=0.8,delta=0.018
+shallow-1 litfrustration --process-stop frustration --process-stop-params k=5
+shallow-1 litmvt --process-stop mvt --process-stop-params w=3
+shallow-1 litcutoff --process-stop cutoff --process-stop-params c=0.325
+shallow-1 aspiration --process-stop aspiration --process-stop-params a0=1.0,delta=0.018
+shallow-1 frustration --process-stop frustration --process-stop-params k=11
+shallow-1 mvt --process-stop mvt --process-stop-params w=11
+shallow-1 cutoff --process-stop cutoff --process-stop-params c=0.02
+shallow-1 budfixed --process-budget green --process-budget-params b0=15,g=0
+shallow-1 budgreen --process-budget green --process-budget-params b0=15,g=3
+shallow-1 budlit --process-budget green --process-budget-params b0=5,g=3

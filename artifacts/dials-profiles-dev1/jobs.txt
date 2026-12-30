@@ -1,0 +1,36 @@
+esw shallow-2 litcutoff --process-stop cutoff --process-stop-params c=0.325
+esw shallow-1 litcutoff --process-stop cutoff --process-stop-params c=0.325
+sqlshare shallow-2 litcutoff --process-stop cutoff --process-stop-params c=0.325
+sqlshare shallow-1 litcutoff --process-stop cutoff --process-stop-params c=0.325
+esw shallow-2 g1u --process-gamma 1 --process-switch-goal unrelated
+esw shallow-1 g1u --process-gamma 1 --process-switch-goal unrelated
+sqlshare shallow-2 g1u --process-gamma 1 --process-switch-goal unrelated
+sqlshare shallow-1 g1u --process-gamma 1 --process-switch-goal unrelated
+esw shallow-2 g0.65u --process-gamma 0.65 --process-switch-goal unrelated
+esw shallow-1 g0.65u --process-gamma 0.65 --process-switch-goal unrelated
+sqlshare shallow-2 g0.65u --process-gamma 0.65 --process-switch-goal unrelated
+sqlshare shallow-1 g0.65u --process-gamma 0.65 --process-switch-goal unrelated
+esw shallow-2 g0.25u --process-gamma 0.25 --process-switch-goal unrelated
+esw shallow-1 g0.25u --process-gamma 0.25 --process-switch-goal unrelated
+sqlshare shallow-2 g0.25u --process-gamma 0.25 --process-switch-goal unrelated
+sqlshare shallow-1 g0.25u --process-gamma 0.25 --process-switch-goal unrelated
+esw shallow-2 g0.25r --process-gamma 0.25 --process-switch-goal related
+esw shallow-1 g0.25r --process-gamma 0.25 --process-switch-goal related
+sqlshare shallow-2 g0.25r --process-gamma 0.25 --process-switch-goal related
+sqlshare shallow-1 g0.25r --process-gamma 0.25 --process-switch-goal related
+esw shallow-2 off
+esw shallow-1 off
+sqlshare shallow-2 off
+sqlshare shallow-1 off
+esw shallow-2 litaspiration --process-stop aspiration --process-stop-params a0=0.8,delta=0.018
+esw shallow-1 litaspiration --process-stop aspiration --process-stop-params a0=0.8,delta=0.018
+sqlshare shallow-2 litaspiration --process-stop aspiration --process-stop-params a0=0.8,delta=0.018
+sqlshare shallow-1 litaspiration --process-stop aspiration --process-stop-params a0=0.8,delta=0.018
+esw shallow-2 litfrustration --process-stop frustration --process-stop-params k=5
+esw shallow-1 litfrustration --process-stop frustration --process-stop-params k=5
+sqlshare shallow-2 litfrustration --process-stop frustration --process-stop-params k=5
+sqlshare shallow-1 litfrustration --process-stop frustration --process-stop-params k=5
+esw shallow-2 litmvt --process-stop mvt --process-stop-params w=3
+esw shallow-1 litmvt --process-stop mvt --process-stop-params w=3
+sqlshare shallow-2 litmvt --process-stop mvt --process-stop-params w=3
+sqlshare shallow-1 litmvt --process-stop mvt --process-stop-params w=3

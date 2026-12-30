@@ -1,0 +1,61 @@
+{
+ "profile": "sqlshare",
+ "model": "profiles/process-model-v2-length-lognormal/model-sqlshare.json",
+ "seeds": [
+  180,
+  181,
+  182,
+  183,
+  184,
+  185,
+  186,
+  187,
+  188,
+  189
+ ],
+ "per_seed": 100,
+ "arm": "shallow-1",
+ "depths_file": "profiles/directed-v1/directed.json",
+ "directed_share": 0.5,
+ "length_model": "semimarkov",
+ "infeasible": "skip",
+ "max_steps": 60,
+ "directed_share_by_strategy": [
+  0.5,
+  0.5,
+  0.5
+ ],
+ "depth_distribution": [
+  0.7802,
+  0.1415,
+  0.0499,
+  0.0099,
+  0.0023,
+  0.0162
+ ],
+ "strategy_mix": [
+  0.088,
+  0.187,
+  0.725
+ ],
+ "real_directed": null,
+ "generated_directed": 0.486,
+ "arrival_rate": 0.0823045267489712,
+ "steps_median": 2.0,
+ "arrival_by_start": {
+  "1": 0.082
+ },
+ "arrival_by_depth": {
+  "2.0": 0.082
+ },
+ "endpoint_valid": {
+  "false": 0.018,
+  "true": 0.084
+ },
+ "directed_progress": {
+  "start_distance": 1.0,
+  "best_distance": 0.92,
+  "end_distance": 1.43,
+  "endpoint_jaccard": 0.31
+ }
+}

@@ -1,0 +1,8 @@
+setting,method,0.1,0.3,0.5,0.7,0.9
+GP,attention_belief,0.6,0.6,0.5,0.6,0.8
+GP,current,0.0,0.0,0.0,0.0,0.1
+GP,goal_recog,0.5,0.5,0.4,0.5,0.6
+GP,insight_generic,0.1,0.1,0.1,0.1,0.1
+GP,insight_global,0.1,0.1,0.1,0.1,0.1
+GP,predicate_relax,0.0,0.0,0.0,0.0,0.1
+GP,random,0.0,0.0,0.0,0.0,0.0

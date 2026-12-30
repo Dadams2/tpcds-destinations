@@ -1,0 +1,12 @@
+{
+ "description": "Endpoint: one fixed goal, anomalies ignored, model stop, greedy moves (beta inf).",
+ "model": "presets/literature.json",
+ "profile": "literature",
+ "rationality": Infinity,
+ "share": 0.5,
+ "max_steps": 60,
+ "gamma": 0.0,
+ "alpha": 0.0,
+ "stop": "model",
+ "infeasible": "feasible"
+}

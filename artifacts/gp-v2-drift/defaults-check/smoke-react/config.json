@@ -1,0 +1,122 @@
+{
+ "output": "artifacts/gp-v2-drift/defaults-check/smoke-react",
+ "sf": 1.0,
+ "seeds": [
+  0,
+  1
+ ],
+ "betas": [
+  "0.0",
+  "1.0",
+  "2.0",
+  "3.0",
+  "3.87",
+  "4.0",
+  "6.0",
+  "inf"
+ ],
+ "families": [
+  "GP"
+ ],
+ "sharing": [
+  "unique"
+ ],
+ "per_kind": null,
+ "view": "narrow",
+ "n_null": 4,
+ "max_steps": 40,
+ "p_back": 0.1,
+ "p_typo": 0.05,
+ "tau": 10.0,
+ "structural_gain": 0.35,
+ "tail_fraction": 0.3,
+ "compositional_swap": 0.8,
+ "methods": [
+  "goal_recog",
+  "insight_generic",
+  "insight_global",
+  "current",
+  "predicate_relax",
+  "attention_belief",
+  "random"
+ ],
+ "models_dir": null,
+ "llm_cmd": null,
+ "llm_settings": [
+  "G1:3.87",
+  "G2"
+ ],
+ "llm_per_setting": 100,
+ "rankers": [],
+ "process_model": "profiles/process-model-v1/model.json",
+ "process_profile": "react_ida",
+ "process_sessions": "profiles/process-model-v1",
+ "process_depth": "profile",
+ "process_arm": null,
+ "process_depths": null,
+ "process_depths_key": "depths_all",
+ "process_share": null,
+ "process_n": null,
+ "process_max_steps": null,
+ "process_infeasible": null,
+ "process_fits": null,
+ "prereg": null,
+ "shallow_root": "data/tpcds_shallow",
+ "ranker_families": [
+  "G2"
+ ],
+ "max_sessions": null,
+ "workers": 24,
+ "shard": "0/1",
+ "data_root": "data/tpcds_dest",
+ "llm_only": false,
+ "resummarize": false,
+ "include": [],
+ "db_dirs": {
+  "0": "data/tpcds_dest/sf1_seed0_6becc194c9",
+  "1": "data/tpcds_dest/sf1_seed1_0cfeaeb62e"
+ },
+ "plant_config": {
+  "per_kind": 6,
+  "context_support": [
+   0.002,
+   0.02
+  ],
+  "min_context_rows": 40,
+  "max_overlap": 0.0,
+  "structural_gain": 0.35,
+  "compositional_swap": 0.8,
+  "tail_fraction": 0.3,
+  "max_attempts": 400,
+  "context_attempts": 5000,
+  "kinds": [
+   "structural",
+   "distributional",
+   "compositional",
+   "join_only"
+  ]
+ },
+ "gen": {
+  "p_back": 0.1,
+  "p_typo": 0.05,
+  "tau": 10.0,
+  "max_steps": 40,
+  "process_model": "profiles/process-model-v1/model.json",
+  "process_profile": "react_ida",
+  "process_shares": [
+   0.370806674544856,
+   0.298193436971513,
+   0.7098094205579165,
+   0.44729428979044755
+  ],
+  "process_depths": [
+   0.45652173913043476,
+   0.43478260869565216,
+   0.06521739130434782,
+   0.021739130434782608,
+   0.021739130434782608,
+   0.0
+  ]
+ },
+ "llm_sessions": []
+}

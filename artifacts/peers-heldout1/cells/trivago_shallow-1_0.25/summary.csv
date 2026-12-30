@@ -1,0 +1,26 @@
+sharing,setting,slice,group,method,sessions,hitk,jk,p10
+unique,GP,1 before,search,attention_belief,7,1.0,1.0,0.7999999999999999
+unique,GP,1 before,search,crowd,7,0.0,0.0022573400114058425,0.2571428571428571
+unique,GP,1 before,search,goal_recog,7,0.8571428571428571,0.8571428571428571,0.7
+unique,GP,1 before,search,goal_recog_nopeers,7,0.8571428571428571,0.8571428571428571,0.7
+unique,GP,1 before,search,insight_global,7,0.14285714285714285,0.08749603264271534,0.32857142857142857
+unique,GP,2 before,search,attention_belief,2,1.0,1.0,0.9
+unique,GP,2 before,search,crowd,2,0.0,0.0023853433261893436,0.2
+unique,GP,2 before,search,goal_recog,2,0.5,0.5,0.55
+unique,GP,2 before,search,goal_recog_nopeers,2,0.5,0.5,0.55
+unique,GP,2 before,search,insight_global,2,0.0,0.00118635632356856,0.2
+unique,GP,3+ before,search,attention_belief,2,0.0625,0.0641133135206908,0.23125
+unique,GP,3+ before,search,crowd,2,0.0,0.0023853433261893436,0.2
+unique,GP,3+ before,search,goal_recog,2,0.0625,0.0646586887388409,0.23125
+unique,GP,3+ before,search,goal_recog_nopeers,2,0.0625,0.0646586887388409,0.23125
+unique,GP,3+ before,search,insight_global,2,0.0,0.00118635632356856,0.2
+unique,GP,never arrives,search,attention_belief,138,0.43499590819384876,0.43574293261385805,0.42633335782363246
+unique,GP,never arrives,search,crowd,138,0.014492753623188406,0.05070475560531151,0.22681159420289854
+unique,GP,never arrives,search,goal_recog,138,0.5378578610558016,0.5542589583671744,0.5181695593242952
+unique,GP,never arrives,search,goal_recog_nopeers,138,0.5664551695444144,0.5754621579675665,0.5361740011702701
+unique,GP,never arrives,search,insight_global,138,0.07246376811594203,0.05733737524360774,0.2898550724637681
+unique,GP,no history,search,attention_belief,153,1.0,1.0,0.7549019607843137
+unique,GP,no history,search,crowd,153,0.013071895424836602,0.04884909219511927,0.22941176470588232
+unique,GP,no history,search,goal_recog,153,1.0,1.0,0.7549019607843137
+unique,GP,no history,search,goal_recog_nopeers,153,1.0,1.0,0.7549019607843137
+unique,GP,no history,search,insight_global,153,0.08496732026143791,0.06552337947317151,0.2993464052287582

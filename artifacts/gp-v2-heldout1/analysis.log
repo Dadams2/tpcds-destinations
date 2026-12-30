@@ -1,0 +1,1117 @@
+  profile       arm length_model infeasible  max_steps  sessions  directed  arrived  len_ks  len_median_real  len_median_gp  len_p90_real  len_p90_gp  mix_tv  infeasible_per_step  skipped_per_step  ended_infeasible  capped
+      esw shallow-1   semimarkov       skip        157      1000       486    0.169   0.064             38.5           35.0          78.7        78.0   0.111                0.009             0.009               0.0   0.010
+      esw shallow-2   semimarkov       skip        157      1000       486    0.066   0.064             38.5           35.0          78.7        78.0   0.115                0.013             0.013               0.0   0.010
+      esw     whole   semimarkov       skip        157      1000       486    0.016   0.064             38.5           35.0          78.7        78.0   0.112                0.013             0.013               0.0   0.010
+      rda shallow-1    geometric       skip         60      1000       486    0.138   0.105              5.0            4.0          12.0        10.0   0.112                0.009             0.009               0.0   0.000
+      rda shallow-2    geometric       skip         60      1000       486    0.021   0.111              5.0            4.0          12.0        10.0   0.072                0.017             0.017               0.0   0.000
+      rda     whole    geometric       skip         60      1000       486    0.000   0.111              5.0            4.0          12.0        10.0   0.072                0.017             0.017               0.0   0.000
+react_ida shallow-1    geometric       skip         60      1000       486    0.167   0.095              6.0            5.0          17.0        14.0   0.049                0.016             0.016               0.0   0.000
+react_ida shallow-2    geometric       skip         60      1000       486    0.019   0.073              6.0            5.0          17.0        14.0   0.036                0.020             0.020               0.0   0.000
+react_ida     whole    geometric       skip         60      1000       486    0.004   0.073              6.0            5.0          17.0        14.0   0.036                0.020             0.020               0.0   0.000
+ sqlshare shallow-1   semimarkov       skip         60      1000       486    0.082   0.066              3.0            3.0          13.0        15.0   0.103                0.045             0.045               0.0   0.006
+ sqlshare shallow-2   semimarkov       skip         60      1000       486    0.006   0.066              3.0            3.0          13.0        15.0   0.211                0.136             0.136               0.0   0.006
+ sqlshare     whole   semimarkov       skip         60      1000       486    0.006   0.066              3.0            3.0          13.0        15.0   0.210                0.135             0.135               0.0   0.006
+  trivago shallow-1    geometric       skip         60      1000       486    0.056   0.090              5.0            5.0          16.0        12.0   0.076                0.005             0.005               0.0   0.000
+  trivago shallow-2    geometric       skip         60      1000       486    0.006   0.079              5.0            5.0          16.0        12.0   0.055                0.014             0.014               0.0   0.000
+  trivago     whole    geometric       skip         60      1000       486    0.000   0.079              5.0            5.0          16.0        12.0   0.055                0.014             0.014               0.0   0.000
+  profile       arm  share  sessions  directed  arrived         measure                        method  value    n     lo     hi
+      esw shallow-1   0.25       600       140    0.157             hit              attention_belief  0.142  135    NaN    NaN
+      esw shallow-1   0.25       600       140    0.157             hit                       current  0.025  135    NaN    NaN
+      esw shallow-1   0.25       600       140    0.157             hit                    goal_recog  0.337  135    NaN    NaN
+      esw shallow-1   0.25       600       140    0.157             hit               insight_generic  0.044  135    NaN    NaN
+      esw shallow-1   0.25       600       140    0.157             hit                insight_global  0.074  135    NaN    NaN
+      esw shallow-1   0.25       600       140    0.157             hit               predicate_relax  0.042  135    NaN    NaN
+      esw shallow-1   0.25       600       140    0.157             hit                        random  0.011  135    NaN    NaN
+      esw shallow-1   0.25       600       140    0.157      false_dest              attention_belief  0.104  460    NaN    NaN
+      esw shallow-1   0.25       600       140    0.157        answered              attention_belief  0.486  460    NaN    NaN
+      esw shallow-1   0.25       600       140    0.157      false_dest                       current  0.017  460    NaN    NaN
+      esw shallow-1   0.25       600       140    0.157        answered                       current  0.510  460    NaN    NaN
+      esw shallow-1   0.25       600       140    0.157      false_dest                    goal_recog  0.198  460    NaN    NaN
+      esw shallow-1   0.25       600       140    0.157        answered                    goal_recog  1.000  460    NaN    NaN
+      esw shallow-1   0.25       600       140    0.157      false_dest               insight_generic  0.720  460    NaN    NaN
+      esw shallow-1   0.25       600       140    0.157        answered               insight_generic  1.000  460    NaN    NaN
+      esw shallow-1   0.25       600       140    0.157      false_dest                insight_global  0.913  460    NaN    NaN
+      esw shallow-1   0.25       600       140    0.157        answered                insight_global  1.000  460    NaN    NaN
+      esw shallow-1   0.25       600       140    0.157      false_dest               predicate_relax  0.019  460    NaN    NaN
+      esw shallow-1   0.25       600       140    0.157        answered               predicate_relax  0.510  460    NaN    NaN
+      esw shallow-1   0.25       600       140    0.157      false_dest                        random  0.037  460    NaN    NaN
+      esw shallow-1   0.25       600       140    0.157        answered                        random  1.000  460    NaN    NaN
+      esw shallow-1   0.25       600       140    0.157        hit_diff goal_recog - attention_belief  0.195  135  0.142  0.244
+      esw shallow-1   0.25       600       140    0.157        hit_diff  goal_recog - predicate_relax  0.295  135  0.240  0.350
+      esw shallow-1   0.25       600       140    0.157        hit_diff          goal_recog - current  0.312  135  0.256  0.368
+      esw shallow-1   0.25       600       140    0.157        hit_diff   goal_recog - insight_global  0.263  135  0.188  0.329
+      esw shallow-1   0.25       600       140    0.157        hit_diff  goal_recog - insight_generic  0.292  135  0.219  0.357
+      esw shallow-1   0.25       600       140    0.157  separation_auc                    goal_recog  0.542  595    NaN    NaN
+      esw shallow-1   0.25       600       140    0.157 false_dest_diff   goal_recog - insight_global -0.715  460 -0.749 -0.681
+      esw shallow-1   0.25       600       140    0.157 false_dest_diff  goal_recog - insight_generic -0.522  460 -0.569 -0.472
+      esw shallow-1   0.50       600       300    0.150             hit              attention_belief  0.155  291    NaN    NaN
+      esw shallow-1   0.50       600       300    0.150             hit                       current  0.031  291    NaN    NaN
+      esw shallow-1   0.50       600       300    0.150             hit                    goal_recog  0.341  291    NaN    NaN
+      esw shallow-1   0.50       600       300    0.150             hit               insight_generic  0.045  291    NaN    NaN
+      esw shallow-1   0.50       600       300    0.150             hit                insight_global  0.082  291    NaN    NaN
+      esw shallow-1   0.50       600       300    0.150             hit               predicate_relax  0.046  291    NaN    NaN
+      esw shallow-1   0.50       600       300    0.150             hit                        random  0.011  291    NaN    NaN
+      esw shallow-1   0.50       600       300    0.150      false_dest              attention_belief  0.119  300    NaN    NaN
+      esw shallow-1   0.50       600       300    0.150        answered              attention_belief  0.505  300    NaN    NaN
+      esw shallow-1   0.50       600       300    0.150      false_dest                       current  0.025  300    NaN    NaN
+      esw shallow-1   0.50       600       300    0.150        answered                       current  0.530  300    NaN    NaN
+      esw shallow-1   0.50       600       300    0.150      false_dest                    goal_recog  0.235  300    NaN    NaN
+      esw shallow-1   0.50       600       300    0.150        answered                    goal_recog  1.000  300    NaN    NaN
+      esw shallow-1   0.50       600       300    0.150      false_dest               insight_generic  0.703  300    NaN    NaN
+      esw shallow-1   0.50       600       300    0.150        answered               insight_generic  1.000  300    NaN    NaN
+      esw shallow-1   0.50       600       300    0.150      false_dest                insight_global  0.900  300    NaN    NaN
+      esw shallow-1   0.50       600       300    0.150        answered                insight_global  1.000  300    NaN    NaN
+      esw shallow-1   0.50       600       300    0.150      false_dest               predicate_relax  0.028  300    NaN    NaN
+      esw shallow-1   0.50       600       300    0.150        answered               predicate_relax  0.530  300    NaN    NaN
+      esw shallow-1   0.50       600       300    0.150      false_dest                        random  0.034  300    NaN    NaN
+      esw shallow-1   0.50       600       300    0.150        answered                        random  1.000  300    NaN    NaN
+      esw shallow-1   0.50       600       300    0.150        hit_diff goal_recog - attention_belief  0.186  291  0.150  0.219
+      esw shallow-1   0.50       600       300    0.150        hit_diff  goal_recog - predicate_relax  0.295  291  0.257  0.332
+      esw shallow-1   0.50       600       300    0.150        hit_diff          goal_recog - current  0.310  291  0.273  0.347
+      esw shallow-1   0.50       600       300    0.150        hit_diff   goal_recog - insight_global  0.259  291  0.210  0.306
+      esw shallow-1   0.50       600       300    0.150        hit_diff  goal_recog - insight_generic  0.297  291  0.252  0.341
+      esw shallow-1   0.50       600       300    0.150  separation_auc                    goal_recog  0.526  591    NaN    NaN
+      esw shallow-1   0.50       600       300    0.150 false_dest_diff   goal_recog - insight_global -0.665  300 -0.705 -0.622
+      esw shallow-1   0.50       600       300    0.150 false_dest_diff  goal_recog - insight_generic -0.468  300 -0.523 -0.410
+      esw shallow-1   0.75       600       450    0.140             hit              attention_belief  0.151  436    NaN    NaN
+      esw shallow-1   0.75       600       450    0.140             hit                       current  0.031  436    NaN    NaN
+      esw shallow-1   0.75       600       450    0.140             hit                    goal_recog  0.352  436    NaN    NaN
+      esw shallow-1   0.75       600       450    0.140             hit               insight_generic  0.041  436    NaN    NaN
+      esw shallow-1   0.75       600       450    0.140             hit                insight_global  0.089  436    NaN    NaN
+      esw shallow-1   0.75       600       450    0.140             hit               predicate_relax  0.038  436    NaN    NaN
+      esw shallow-1   0.75       600       450    0.140             hit                        random  0.011  436    NaN    NaN
+      esw shallow-1   0.75       600       450    0.140      false_dest              attention_belief  0.101  150    NaN    NaN
+      esw shallow-1   0.75       600       450    0.140        answered              attention_belief  0.487  150    NaN    NaN
+      esw shallow-1   0.75       600       450    0.140      false_dest                       current  0.023  150    NaN    NaN
+      esw shallow-1   0.75       600       450    0.140        answered                       current  0.511  150    NaN    NaN
+      esw shallow-1   0.75       600       450    0.140      false_dest                    goal_recog  0.246  150    NaN    NaN
+      esw shallow-1   0.75       600       450    0.140        answered                    goal_recog  1.000  150    NaN    NaN
+      esw shallow-1   0.75       600       450    0.140      false_dest               insight_generic  0.740  150    NaN    NaN
+      esw shallow-1   0.75       600       450    0.140        answered               insight_generic  1.000  150    NaN    NaN
+      esw shallow-1   0.75       600       450    0.140      false_dest                insight_global  0.933  150    NaN    NaN
+      esw shallow-1   0.75       600       450    0.140        answered                insight_global  1.000  150    NaN    NaN
+      esw shallow-1   0.75       600       450    0.140      false_dest               predicate_relax  0.019  150    NaN    NaN
+      esw shallow-1   0.75       600       450    0.140        answered               predicate_relax  0.511  150    NaN    NaN
+      esw shallow-1   0.75       600       450    0.140      false_dest                        random  0.038  150    NaN    NaN
+      esw shallow-1   0.75       600       450    0.140        answered                        random  1.000  150    NaN    NaN
+      esw shallow-1   0.75       600       450    0.140        hit_diff goal_recog - attention_belief  0.201  436  0.172  0.230
+      esw shallow-1   0.75       600       450    0.140        hit_diff  goal_recog - predicate_relax  0.313  436  0.284  0.344
+      esw shallow-1   0.75       600       450    0.140        hit_diff          goal_recog - current  0.321  436  0.291  0.352
+      esw shallow-1   0.75       600       450    0.140        hit_diff   goal_recog - insight_global  0.262  436  0.222  0.301
+      esw shallow-1   0.75       600       450    0.140        hit_diff  goal_recog - insight_generic  0.310  436  0.277  0.346
+      esw shallow-1   0.75       600       450    0.140  separation_auc                    goal_recog  0.525  586    NaN    NaN
+      esw shallow-1   0.75       600       450    0.140 false_dest_diff   goal_recog - insight_global -0.687  150 -0.743 -0.623
+      esw shallow-1   0.75       600       450    0.140 false_dest_diff  goal_recog - insight_generic -0.494  150 -0.583 -0.404
+      esw shallow-2   0.25       600       140    0.057             hit              attention_belief  0.069  140    NaN    NaN
+      esw shallow-2   0.25       600       140    0.057             hit                       current  0.010  140    NaN    NaN
+      esw shallow-2   0.25       600       140    0.057             hit                    goal_recog  0.234  140    NaN    NaN
+      esw shallow-2   0.25       600       140    0.057             hit               insight_generic  0.043  140    NaN    NaN
+      esw shallow-2   0.25       600       140    0.057             hit                insight_global  0.071  140    NaN    NaN
+      esw shallow-2   0.25       600       140    0.057             hit               predicate_relax  0.020  140    NaN    NaN
+      esw shallow-2   0.25       600       140    0.057             hit                        random  0.007  140    NaN    NaN
+      esw shallow-2   0.25       600       140    0.057      false_dest              attention_belief  0.021  460    NaN    NaN
+      esw shallow-2   0.25       600       140    0.057        answered              attention_belief  0.414  460    NaN    NaN
+      esw shallow-2   0.25       600       140    0.057      false_dest                       current  0.004  460    NaN    NaN
+      esw shallow-2   0.25       600       140    0.057        answered                       current  0.438  460    NaN    NaN
+      esw shallow-2   0.25       600       140    0.057      false_dest                    goal_recog  0.095  460    NaN    NaN
+      esw shallow-2   0.25       600       140    0.057        answered                    goal_recog  1.000  460    NaN    NaN
+      esw shallow-2   0.25       600       140    0.057      false_dest               insight_generic  0.720  460    NaN    NaN
+      esw shallow-2   0.25       600       140    0.057        answered               insight_generic  1.000  460    NaN    NaN
+      esw shallow-2   0.25       600       140    0.057      false_dest                insight_global  0.913  460    NaN    NaN
+      esw shallow-2   0.25       600       140    0.057        answered                insight_global  1.000  460    NaN    NaN
+      esw shallow-2   0.25       600       140    0.057      false_dest               predicate_relax  0.005  460    NaN    NaN
+      esw shallow-2   0.25       600       140    0.057        answered               predicate_relax  0.438  460    NaN    NaN
+      esw shallow-2   0.25       600       140    0.057      false_dest                        random  0.038  460    NaN    NaN
+      esw shallow-2   0.25       600       140    0.057        answered                        random  1.000  460    NaN    NaN
+      esw shallow-2   0.25       600       140    0.057        hit_diff   goal_recog - insight_global  0.162  140  0.095  0.225
+      esw shallow-2   0.25       600       140    0.057        hit_diff  goal_recog - insight_generic  0.191  140  0.131  0.248
+      esw shallow-2   0.25       600       140    0.057  separation_auc                    goal_recog  0.574  600    NaN    NaN
+      esw shallow-2   0.25       600       140    0.057 false_dest_diff   goal_recog - insight_global -0.818  460 -0.847 -0.789
+      esw shallow-2   0.25       600       140    0.057 false_dest_diff  goal_recog - insight_generic -0.624  460 -0.667 -0.581
+      esw shallow-2   0.50       600       300    0.070             hit              attention_belief  0.061  299    NaN    NaN
+      esw shallow-2   0.50       600       300    0.070             hit                       current  0.011  299    NaN    NaN
+      esw shallow-2   0.50       600       300    0.070             hit                    goal_recog  0.183  299    NaN    NaN
+      esw shallow-2   0.50       600       300    0.070             hit               insight_generic  0.043  299    NaN    NaN
+      esw shallow-2   0.50       600       300    0.070             hit                insight_global  0.084  299    NaN    NaN
+      esw shallow-2   0.50       600       300    0.070             hit               predicate_relax  0.023  299    NaN    NaN
+      esw shallow-2   0.50       600       300    0.070             hit                        random  0.004  299    NaN    NaN
+      esw shallow-2   0.50       600       300    0.070      false_dest              attention_belief  0.023  300    NaN    NaN
+      esw shallow-2   0.50       600       300    0.070        answered              attention_belief  0.424  300    NaN    NaN
+      esw shallow-2   0.50       600       300    0.070      false_dest                       current  0.005  300    NaN    NaN
+      esw shallow-2   0.50       600       300    0.070        answered                       current  0.448  300    NaN    NaN
+      esw shallow-2   0.50       600       300    0.070      false_dest                    goal_recog  0.127  300    NaN    NaN
+      esw shallow-2   0.50       600       300    0.070        answered                    goal_recog  1.000  300    NaN    NaN
+      esw shallow-2   0.50       600       300    0.070      false_dest               insight_generic  0.703  300    NaN    NaN
+      esw shallow-2   0.50       600       300    0.070        answered               insight_generic  1.000  300    NaN    NaN
+      esw shallow-2   0.50       600       300    0.070      false_dest                insight_global  0.900  300    NaN    NaN
+      esw shallow-2   0.50       600       300    0.070        answered                insight_global  1.000  300    NaN    NaN
+      esw shallow-2   0.50       600       300    0.070      false_dest               predicate_relax  0.006  300    NaN    NaN
+      esw shallow-2   0.50       600       300    0.070        answered               predicate_relax  0.448  300    NaN    NaN
+      esw shallow-2   0.50       600       300    0.070      false_dest                        random  0.036  300    NaN    NaN
+      esw shallow-2   0.50       600       300    0.070        answered                        random  1.000  300    NaN    NaN
+      esw shallow-2   0.50       600       300    0.070        hit_diff   goal_recog - insight_global  0.100  299  0.056  0.141
+      esw shallow-2   0.50       600       300    0.070        hit_diff  goal_recog - insight_generic  0.140  299  0.102  0.178
+      esw shallow-2   0.50       600       300    0.070  separation_auc                    goal_recog  0.548  599    NaN    NaN
+      esw shallow-2   0.50       600       300    0.070 false_dest_diff   goal_recog - insight_global -0.773  300 -0.811 -0.732
+      esw shallow-2   0.50       600       300    0.070 false_dest_diff  goal_recog - insight_generic -0.576  300 -0.630 -0.518
+      esw shallow-2   0.75       600       450    0.056             hit              attention_belief  0.062  450    NaN    NaN
+      esw shallow-2   0.75       600       450    0.056             hit                       current  0.011  450    NaN    NaN
+      esw shallow-2   0.75       600       450    0.056             hit                    goal_recog  0.220  450    NaN    NaN
+      esw shallow-2   0.75       600       450    0.056             hit               insight_generic  0.042  450    NaN    NaN
+      esw shallow-2   0.75       600       450    0.056             hit                insight_global  0.089  450    NaN    NaN
+      esw shallow-2   0.75       600       450    0.056             hit               predicate_relax  0.020  450    NaN    NaN
+      esw shallow-2   0.75       600       450    0.056             hit                        random  0.006  450    NaN    NaN
+      esw shallow-2   0.75       600       450    0.056      false_dest              attention_belief  0.014  150    NaN    NaN
+      esw shallow-2   0.75       600       450    0.056        answered              attention_belief  0.415  150    NaN    NaN
+      esw shallow-2   0.75       600       450    0.056      false_dest                       current  0.004  150    NaN    NaN
+      esw shallow-2   0.75       600       450    0.056        answered                       current  0.439  150    NaN    NaN
+      esw shallow-2   0.75       600       450    0.056      false_dest                    goal_recog  0.156  150    NaN    NaN
+      esw shallow-2   0.75       600       450    0.056        answered                    goal_recog  1.000  150    NaN    NaN
+      esw shallow-2   0.75       600       450    0.056      false_dest               insight_generic  0.740  150    NaN    NaN
+      esw shallow-2   0.75       600       450    0.056        answered               insight_generic  1.000  150    NaN    NaN
+      esw shallow-2   0.75       600       450    0.056      false_dest                insight_global  0.933  150    NaN    NaN
+      esw shallow-2   0.75       600       450    0.056        answered                insight_global  1.000  150    NaN    NaN
+      esw shallow-2   0.75       600       450    0.056      false_dest               predicate_relax  0.005  150    NaN    NaN
+      esw shallow-2   0.75       600       450    0.056        answered               predicate_relax  0.439  150    NaN    NaN
+      esw shallow-2   0.75       600       450    0.056      false_dest                        random  0.035  150    NaN    NaN
+      esw shallow-2   0.75       600       450    0.056        answered                        random  1.000  150    NaN    NaN
+      esw shallow-2   0.75       600       450    0.056        hit_diff   goal_recog - insight_global  0.131  450  0.093  0.165
+      esw shallow-2   0.75       600       450    0.056        hit_diff  goal_recog - insight_generic  0.178  450  0.147  0.209
+      esw shallow-2   0.75       600       450    0.056  separation_auc                    goal_recog  0.526  600    NaN    NaN
+      esw shallow-2   0.75       600       450    0.056 false_dest_diff   goal_recog - insight_global -0.777  150 -0.830 -0.721
+      esw shallow-2   0.75       600       450    0.056 false_dest_diff  goal_recog - insight_generic -0.584  150 -0.656 -0.508
+      rda shallow-1   0.25       600       140    0.114             hit              attention_belief  0.327   74    NaN    NaN
+      rda shallow-1   0.25       600       140    0.114             hit                       current  0.077   74    NaN    NaN
+      rda shallow-1   0.25       600       140    0.114             hit                    goal_recog  0.469   74    NaN    NaN
+      rda shallow-1   0.25       600       140    0.114             hit               insight_generic  0.054   74    NaN    NaN
+      rda shallow-1   0.25       600       140    0.114             hit                insight_global  0.081   74    NaN    NaN
+      rda shallow-1   0.25       600       140    0.114             hit               predicate_relax  0.114   74    NaN    NaN
+      rda shallow-1   0.25       600       140    0.114             hit                        random  0.010   74    NaN    NaN
+      rda shallow-1   0.25       600       140    0.114      false_dest              attention_belief  0.072  460    NaN    NaN
+      rda shallow-1   0.25       600       140    0.114        answered              attention_belief  0.594  460    NaN    NaN
+      rda shallow-1   0.25       600       140    0.114      false_dest                       current  0.011  460    NaN    NaN
+      rda shallow-1   0.25       600       140    0.114        answered                       current  0.935  460    NaN    NaN
+      rda shallow-1   0.25       600       140    0.114      false_dest                    goal_recog  0.190  460    NaN    NaN
+      rda shallow-1   0.25       600       140    0.114        answered                    goal_recog  1.000  460    NaN    NaN
+      rda shallow-1   0.25       600       140    0.114      false_dest               insight_generic  0.720  460    NaN    NaN
+      rda shallow-1   0.25       600       140    0.114        answered               insight_generic  1.000  460    NaN    NaN
+      rda shallow-1   0.25       600       140    0.114      false_dest                insight_global  0.913  460    NaN    NaN
+      rda shallow-1   0.25       600       140    0.114        answered                insight_global  1.000  460    NaN    NaN
+      rda shallow-1   0.25       600       140    0.114      false_dest               predicate_relax  0.051  460    NaN    NaN
+      rda shallow-1   0.25       600       140    0.114        answered               predicate_relax  0.935  460    NaN    NaN
+      rda shallow-1   0.25       600       140    0.114      false_dest                        random  0.011  460    NaN    NaN
+      rda shallow-1   0.25       600       140    0.114        answered                        random  1.000  460    NaN    NaN
+      rda shallow-1   0.25       600       140    0.114        hit_diff goal_recog - attention_belief  0.142   74  0.066  0.219
+      rda shallow-1   0.25       600       140    0.114        hit_diff  goal_recog - predicate_relax  0.355   74  0.250  0.460
+      rda shallow-1   0.25       600       140    0.114        hit_diff          goal_recog - current  0.392   74  0.298  0.484
+      rda shallow-1   0.25       600       140    0.114        hit_diff   goal_recog - insight_global  0.388   74  0.263  0.507
+      rda shallow-1   0.25       600       140    0.114        hit_diff  goal_recog - insight_generic  0.415   74  0.300  0.526
+      rda shallow-1   0.25       600       140    0.114  separation_auc                    goal_recog  0.333  354    NaN    NaN
+      rda shallow-1   0.25       600       140    0.114 false_dest_diff   goal_recog - insight_global -0.723  460 -0.763 -0.681
+      rda shallow-1   0.25       600       140    0.114 false_dest_diff  goal_recog - insight_generic -0.530  460 -0.579 -0.474
+      rda shallow-1   0.50       600       300    0.120             hit              attention_belief  0.299  170    NaN    NaN
+      rda shallow-1   0.50       600       300    0.120             hit                       current  0.049  170    NaN    NaN
+      rda shallow-1   0.50       600       300    0.120             hit                    goal_recog  0.429  170    NaN    NaN
+      rda shallow-1   0.50       600       300    0.120             hit               insight_generic  0.029  170    NaN    NaN
+      rda shallow-1   0.50       600       300    0.120             hit                insight_global  0.082  170    NaN    NaN
+      rda shallow-1   0.50       600       300    0.120             hit               predicate_relax  0.110  170    NaN    NaN
+      rda shallow-1   0.50       600       300    0.120             hit                        random  0.014  170    NaN    NaN
+      rda shallow-1   0.50       600       300    0.120      false_dest              attention_belief  0.083  299    NaN    NaN
+      rda shallow-1   0.50       600       300    0.120        answered              attention_belief  0.619  299    NaN    NaN
+      rda shallow-1   0.50       600       300    0.120      false_dest                       current  0.019  299    NaN    NaN
+      rda shallow-1   0.50       600       300    0.120        answered                       current  0.954  299    NaN    NaN
+      rda shallow-1   0.50       600       300    0.120      false_dest                    goal_recog  0.175  299    NaN    NaN
+      rda shallow-1   0.50       600       300    0.120        answered                    goal_recog  1.000  299    NaN    NaN
+      rda shallow-1   0.50       600       300    0.120      false_dest               insight_generic  0.702  299    NaN    NaN
+      rda shallow-1   0.50       600       300    0.120        answered               insight_generic  1.000  299    NaN    NaN
+      rda shallow-1   0.50       600       300    0.120      false_dest                insight_global  0.900  299    NaN    NaN
+      rda shallow-1   0.50       600       300    0.120        answered                insight_global  1.000  299    NaN    NaN
+      rda shallow-1   0.50       600       300    0.120      false_dest               predicate_relax  0.053  299    NaN    NaN
+      rda shallow-1   0.50       600       300    0.120        answered               predicate_relax  0.954  299    NaN    NaN
+      rda shallow-1   0.50       600       300    0.120      false_dest                        random  0.014  299    NaN    NaN
+      rda shallow-1   0.50       600       300    0.120        answered                        random  1.000  299    NaN    NaN
+      rda shallow-1   0.50       600       300    0.120        hit_diff goal_recog - attention_belief  0.130  170  0.085  0.178
+      rda shallow-1   0.50       600       300    0.120        hit_diff  goal_recog - predicate_relax  0.319  170  0.250  0.389
+      rda shallow-1   0.50       600       300    0.120        hit_diff          goal_recog - current  0.380  170  0.316  0.447
+      rda shallow-1   0.50       600       300    0.120        hit_diff   goal_recog - insight_global  0.346  170  0.269  0.423
+      rda shallow-1   0.50       600       300    0.120        hit_diff  goal_recog - insight_generic  0.399  170  0.332  0.469
+      rda shallow-1   0.50       600       300    0.120  separation_auc                    goal_recog  0.401  353    NaN    NaN
+      rda shallow-1   0.50       600       300    0.120 false_dest_diff   goal_recog - insight_global -0.725  299 -0.773 -0.675
+      rda shallow-1   0.50       600       300    0.120 false_dest_diff  goal_recog - insight_generic -0.528  299 -0.590 -0.465
+      rda shallow-1   0.75       600       450    0.087             hit              attention_belief  0.284  254    NaN    NaN
+      rda shallow-1   0.75       600       450    0.087             hit                       current  0.058  254    NaN    NaN
+      rda shallow-1   0.75       600       450    0.087             hit                    goal_recog  0.398  254    NaN    NaN
+      rda shallow-1   0.75       600       450    0.087             hit               insight_generic  0.051  254    NaN    NaN
+      rda shallow-1   0.75       600       450    0.087             hit                insight_global  0.087  254    NaN    NaN
+      rda shallow-1   0.75       600       450    0.087             hit               predicate_relax  0.121  254    NaN    NaN
+      rda shallow-1   0.75       600       450    0.087             hit                        random  0.018  254    NaN    NaN
+      rda shallow-1   0.75       600       450    0.087      false_dest              attention_belief  0.103  150    NaN    NaN
+      rda shallow-1   0.75       600       450    0.087        answered              attention_belief  0.647  150    NaN    NaN
+      rda shallow-1   0.75       600       450    0.087      false_dest                       current  0.022  150    NaN    NaN
+      rda shallow-1   0.75       600       450    0.087        answered                       current  0.946  150    NaN    NaN
+      rda shallow-1   0.75       600       450    0.087      false_dest                    goal_recog  0.192  150    NaN    NaN
+      rda shallow-1   0.75       600       450    0.087        answered                    goal_recog  1.000  150    NaN    NaN
+      rda shallow-1   0.75       600       450    0.087      false_dest               insight_generic  0.740  150    NaN    NaN
+      rda shallow-1   0.75       600       450    0.087        answered               insight_generic  1.000  150    NaN    NaN
+      rda shallow-1   0.75       600       450    0.087      false_dest                insight_global  0.933  150    NaN    NaN
+      rda shallow-1   0.75       600       450    0.087        answered                insight_global  1.000  150    NaN    NaN
+      rda shallow-1   0.75       600       450    0.087      false_dest               predicate_relax  0.054  150    NaN    NaN
+      rda shallow-1   0.75       600       450    0.087        answered               predicate_relax  0.946  150    NaN    NaN
+      rda shallow-1   0.75       600       450    0.087      false_dest                        random  0.016  150    NaN    NaN
+      rda shallow-1   0.75       600       450    0.087        answered                        random  1.000  150    NaN    NaN
+      rda shallow-1   0.75       600       450    0.087        hit_diff goal_recog - attention_belief  0.114  254  0.077  0.152
+      rda shallow-1   0.75       600       450    0.087        hit_diff  goal_recog - predicate_relax  0.276  254  0.211  0.337
+      rda shallow-1   0.75       600       450    0.087        hit_diff          goal_recog - current  0.340  254  0.291  0.393
+      rda shallow-1   0.75       600       450    0.087        hit_diff   goal_recog - insight_global  0.311  254  0.250  0.371
+      rda shallow-1   0.75       600       450    0.087        hit_diff  goal_recog - insight_generic  0.347  254  0.287  0.404
+      rda shallow-1   0.75       600       450    0.087  separation_auc                    goal_recog  0.430  341    NaN    NaN
+      rda shallow-1   0.75       600       450    0.087 false_dest_diff   goal_recog - insight_global -0.741  150 -0.808 -0.671
+      rda shallow-1   0.75       600       450    0.087 false_dest_diff  goal_recog - insight_generic -0.548  150 -0.637 -0.453
+      rda shallow-2   0.25       600       140    0.014             hit              attention_belief  0.042   93    NaN    NaN
+      rda shallow-2   0.25       600       140    0.014             hit                       current  0.005   93    NaN    NaN
+      rda shallow-2   0.25       600       140    0.014             hit                    goal_recog  0.058   93    NaN    NaN
+      rda shallow-2   0.25       600       140    0.014             hit               insight_generic  0.054   93    NaN    NaN
+      rda shallow-2   0.25       600       140    0.014             hit                insight_global  0.075   93    NaN    NaN
+      rda shallow-2   0.25       600       140    0.014             hit               predicate_relax  0.012   93    NaN    NaN
+      rda shallow-2   0.25       600       140    0.014             hit                        random  0.005   93    NaN    NaN
+      rda shallow-2   0.25       600       140    0.014      false_dest              attention_belief  0.015  460    NaN    NaN
+      rda shallow-2   0.25       600       140    0.014        answered              attention_belief  0.719  460    NaN    NaN
+      rda shallow-2   0.25       600       140    0.014      false_dest                       current  0.002  460    NaN    NaN
+      rda shallow-2   0.25       600       140    0.014        answered                       current  0.889  460    NaN    NaN
+      rda shallow-2   0.25       600       140    0.014      false_dest                    goal_recog  0.031  460    NaN    NaN
+      rda shallow-2   0.25       600       140    0.014        answered                    goal_recog  1.000  460    NaN    NaN
+      rda shallow-2   0.25       600       140    0.014      false_dest               insight_generic  0.720  460    NaN    NaN
+      rda shallow-2   0.25       600       140    0.014        answered               insight_generic  1.000  460    NaN    NaN
+      rda shallow-2   0.25       600       140    0.014      false_dest                insight_global  0.913  460    NaN    NaN
+      rda shallow-2   0.25       600       140    0.014        answered                insight_global  1.000  460    NaN    NaN
+      rda shallow-2   0.25       600       140    0.014      false_dest               predicate_relax  0.010  460    NaN    NaN
+      rda shallow-2   0.25       600       140    0.014        answered               predicate_relax  0.889  460    NaN    NaN
+      rda shallow-2   0.25       600       140    0.014      false_dest                        random  0.011  460    NaN    NaN
+      rda shallow-2   0.25       600       140    0.014        answered                        random  1.000  460    NaN    NaN
+      rda shallow-2   0.25       600       140    0.014        hit_diff   goal_recog - insight_global -0.018   93 -0.087  0.050
+      rda shallow-2   0.25       600       140    0.014        hit_diff  goal_recog - insight_generic  0.004   93 -0.059  0.064
+      rda shallow-2   0.25       600       140    0.014  separation_auc                    goal_recog  0.214  373    NaN    NaN
+      rda shallow-2   0.25       600       140    0.014 false_dest_diff   goal_recog - insight_global -0.882  460 -0.910 -0.853
+      rda shallow-2   0.25       600       140    0.014 false_dest_diff  goal_recog - insight_generic -0.689  460 -0.731 -0.646
+      rda shallow-2   0.50       600       300    0.007             hit              attention_belief  0.056  179    NaN    NaN
+      rda shallow-2   0.50       600       300    0.007             hit                       current  0.005  179    NaN    NaN
+      rda shallow-2   0.50       600       300    0.007             hit                    goal_recog  0.067  179    NaN    NaN
+      rda shallow-2   0.50       600       300    0.007             hit               insight_generic  0.039  179    NaN    NaN
+      rda shallow-2   0.50       600       300    0.007             hit                insight_global  0.084  179    NaN    NaN
+      rda shallow-2   0.50       600       300    0.007             hit               predicate_relax  0.008  179    NaN    NaN
+      rda shallow-2   0.50       600       300    0.007             hit                        random  0.003  179    NaN    NaN
+      rda shallow-2   0.50       600       300    0.007      false_dest              attention_belief  0.014  299    NaN    NaN
+      rda shallow-2   0.50       600       300    0.007        answered              attention_belief  0.722  299    NaN    NaN
+      rda shallow-2   0.50       600       300    0.007      false_dest                       current  0.002  299    NaN    NaN
+      rda shallow-2   0.50       600       300    0.007        answered                       current  0.903  299    NaN    NaN
+      rda shallow-2   0.50       600       300    0.007      false_dest                    goal_recog  0.032  299    NaN    NaN
+      rda shallow-2   0.50       600       300    0.007        answered                    goal_recog  1.000  299    NaN    NaN
+      rda shallow-2   0.50       600       300    0.007      false_dest               insight_generic  0.702  299    NaN    NaN
+      rda shallow-2   0.50       600       300    0.007        answered               insight_generic  1.000  299    NaN    NaN
+      rda shallow-2   0.50       600       300    0.007      false_dest                insight_global  0.900  299    NaN    NaN
+      rda shallow-2   0.50       600       300    0.007        answered                insight_global  1.000  299    NaN    NaN
+      rda shallow-2   0.50       600       300    0.007      false_dest               predicate_relax  0.005  299    NaN    NaN
+      rda shallow-2   0.50       600       300    0.007        answered               predicate_relax  0.903  299    NaN    NaN
+      rda shallow-2   0.50       600       300    0.007      false_dest                        random  0.005  299    NaN    NaN
+      rda shallow-2   0.50       600       300    0.007        answered                        random  1.000  299    NaN    NaN
+      rda shallow-2   0.50       600       300    0.007        hit_diff   goal_recog - insight_global -0.017  179 -0.069  0.037
+      rda shallow-2   0.50       600       300    0.007        hit_diff  goal_recog - insight_generic  0.027  179 -0.014  0.074
+      rda shallow-2   0.50       600       300    0.007  separation_auc                    goal_recog  0.285  368    NaN    NaN
+      rda shallow-2   0.50       600       300    0.007 false_dest_diff   goal_recog - insight_global -0.868  299 -0.903 -0.832
+      rda shallow-2   0.50       600       300    0.007 false_dest_diff  goal_recog - insight_generic -0.671  299 -0.721 -0.617
+      rda shallow-2   0.75       600       450    0.009             hit              attention_belief  0.055  285    NaN    NaN
+      rda shallow-2   0.75       600       450    0.009             hit                       current  0.016  285    NaN    NaN
+      rda shallow-2   0.75       600       450    0.009             hit                    goal_recog  0.077  285    NaN    NaN
+      rda shallow-2   0.75       600       450    0.009             hit               insight_generic  0.060  285    NaN    NaN
+      rda shallow-2   0.75       600       450    0.009             hit                insight_global  0.119  285    NaN    NaN
+      rda shallow-2   0.75       600       450    0.009             hit               predicate_relax  0.019  285    NaN    NaN
+      rda shallow-2   0.75       600       450    0.009             hit                        random  0.005  285    NaN    NaN
+      rda shallow-2   0.75       600       450    0.009      false_dest              attention_belief  0.018  150    NaN    NaN
+      rda shallow-2   0.75       600       450    0.009        answered              attention_belief  0.729  150    NaN    NaN
+      rda shallow-2   0.75       600       450    0.009      false_dest                       current  0.009  150    NaN    NaN
+      rda shallow-2   0.75       600       450    0.009        answered                       current  0.912  150    NaN    NaN
+      rda shallow-2   0.75       600       450    0.009      false_dest                    goal_recog  0.028  150    NaN    NaN
+      rda shallow-2   0.75       600       450    0.009        answered                    goal_recog  1.000  150    NaN    NaN
+      rda shallow-2   0.75       600       450    0.009      false_dest               insight_generic  0.740  150    NaN    NaN
+      rda shallow-2   0.75       600       450    0.009        answered               insight_generic  1.000  150    NaN    NaN
+      rda shallow-2   0.75       600       450    0.009      false_dest                insight_global  0.933  150    NaN    NaN
+      rda shallow-2   0.75       600       450    0.009        answered                insight_global  1.000  150    NaN    NaN
+      rda shallow-2   0.75       600       450    0.009      false_dest               predicate_relax  0.012  150    NaN    NaN
+      rda shallow-2   0.75       600       450    0.009        answered               predicate_relax  0.912  150    NaN    NaN
+      rda shallow-2   0.75       600       450    0.009      false_dest                        random  0.005  150    NaN    NaN
+      rda shallow-2   0.75       600       450    0.009        answered                        random  1.000  150    NaN    NaN
+      rda shallow-2   0.75       600       450    0.009        hit_diff   goal_recog - insight_global -0.043  285 -0.089  0.006
+      rda shallow-2   0.75       600       450    0.009        hit_diff  goal_recog - insight_generic  0.017  285 -0.021  0.058
+      rda shallow-2   0.75       600       450    0.009  separation_auc                    goal_recog  0.304  384    NaN    NaN
+      rda shallow-2   0.75       600       450    0.009 false_dest_diff   goal_recog - insight_global -0.905  150 -0.945 -0.857
+      rda shallow-2   0.75       600       450    0.009 false_dest_diff  goal_recog - insight_generic -0.712  150 -0.786 -0.634
+react_ida shallow-1   0.25       600       140    0.164             hit              attention_belief  0.909   83    NaN    NaN
+react_ida shallow-1   0.25       600       140    0.164             hit                       current  0.228   83    NaN    NaN
+react_ida shallow-1   0.25       600       140    0.164             hit                    goal_recog  0.446   83    NaN    NaN
+react_ida shallow-1   0.25       600       140    0.164             hit               insight_generic  0.060   83    NaN    NaN
+react_ida shallow-1   0.25       600       140    0.164             hit                insight_global  0.096   83    NaN    NaN
+react_ida shallow-1   0.25       600       140    0.164             hit               predicate_relax  0.169   83    NaN    NaN
+react_ida shallow-1   0.25       600       140    0.164             hit                        random  0.091   83    NaN    NaN
+react_ida shallow-1   0.25       600       140    0.164      false_dest              attention_belief  0.794  454    NaN    NaN
+react_ida shallow-1   0.25       600       140    0.164        answered              attention_belief  0.988  454    NaN    NaN
+react_ida shallow-1   0.25       600       140    0.164      false_dest                       current  0.141  454    NaN    NaN
+react_ida shallow-1   0.25       600       140    0.164        answered                       current  0.998  454    NaN    NaN
+react_ida shallow-1   0.25       600       140    0.164      false_dest                    goal_recog  0.564  454    NaN    NaN
+react_ida shallow-1   0.25       600       140    0.164        answered                    goal_recog  1.000  454    NaN    NaN
+react_ida shallow-1   0.25       600       140    0.164      false_dest               insight_generic  0.722  454    NaN    NaN
+react_ida shallow-1   0.25       600       140    0.164        answered               insight_generic  1.000  454    NaN    NaN
+react_ida shallow-1   0.25       600       140    0.164      false_dest                insight_global  0.916  454    NaN    NaN
+react_ida shallow-1   0.25       600       140    0.164        answered                insight_global  1.000  454    NaN    NaN
+react_ida shallow-1   0.25       600       140    0.164      false_dest               predicate_relax  0.133  454    NaN    NaN
+react_ida shallow-1   0.25       600       140    0.164        answered               predicate_relax  0.998  454    NaN    NaN
+react_ida shallow-1   0.25       600       140    0.164      false_dest                        random  0.046  454    NaN    NaN
+react_ida shallow-1   0.25       600       140    0.164        answered                        random  1.000  454    NaN    NaN
+react_ida shallow-1   0.25       600       140    0.164        hit_diff goal_recog - attention_belief -0.463   83 -0.565 -0.366
+react_ida shallow-1   0.25       600       140    0.164        hit_diff  goal_recog - predicate_relax  0.277   83  0.161  0.387
+react_ida shallow-1   0.25       600       140    0.164        hit_diff          goal_recog - current  0.217   83  0.090  0.348
+react_ida shallow-1   0.25       600       140    0.164        hit_diff   goal_recog - insight_global  0.349   83  0.233  0.463
+react_ida shallow-1   0.25       600       140    0.164        hit_diff  goal_recog - insight_generic  0.385   83  0.277  0.493
+react_ida shallow-1   0.25       600       140    0.164  separation_auc                    goal_recog  0.382  372    NaN    NaN
+react_ida shallow-1   0.25       600       140    0.164 false_dest_diff   goal_recog - insight_global -0.352  454 -0.399 -0.304
+react_ida shallow-1   0.25       600       140    0.164 false_dest_diff  goal_recog - insight_generic -0.158  454 -0.213 -0.105
+react_ida shallow-1   0.50       600       300    0.160             hit              attention_belief  0.862  169    NaN    NaN
+react_ida shallow-1   0.50       600       300    0.160             hit                       current  0.189  169    NaN    NaN
+react_ida shallow-1   0.50       600       300    0.160             hit                    goal_recog  0.487  169    NaN    NaN
+react_ida shallow-1   0.50       600       300    0.160             hit               insight_generic  0.059  169    NaN    NaN
+react_ida shallow-1   0.50       600       300    0.160             hit                insight_global  0.118  169    NaN    NaN
+react_ida shallow-1   0.50       600       300    0.160             hit               predicate_relax  0.158  169    NaN    NaN
+react_ida shallow-1   0.50       600       300    0.160             hit                        random  0.049  169    NaN    NaN
+react_ida shallow-1   0.50       600       300    0.160      false_dest              attention_belief  0.778  297    NaN    NaN
+react_ida shallow-1   0.50       600       300    0.160        answered              attention_belief  0.985  297    NaN    NaN
+react_ida shallow-1   0.50       600       300    0.160      false_dest                       current  0.166  297    NaN    NaN
+react_ida shallow-1   0.50       600       300    0.160        answered                       current  0.999  297    NaN    NaN
+react_ida shallow-1   0.50       600       300    0.160      false_dest                    goal_recog  0.602  297    NaN    NaN
+react_ida shallow-1   0.50       600       300    0.160        answered                    goal_recog  1.000  297    NaN    NaN
+react_ida shallow-1   0.50       600       300    0.160      false_dest               insight_generic  0.707  297    NaN    NaN
+react_ida shallow-1   0.50       600       300    0.160        answered               insight_generic  1.000  297    NaN    NaN
+react_ida shallow-1   0.50       600       300    0.160      false_dest                insight_global  0.902  297    NaN    NaN
+react_ida shallow-1   0.50       600       300    0.160        answered                insight_global  1.000  297    NaN    NaN
+react_ida shallow-1   0.50       600       300    0.160      false_dest               predicate_relax  0.153  297    NaN    NaN
+react_ida shallow-1   0.50       600       300    0.160        answered               predicate_relax  0.999  297    NaN    NaN
+react_ida shallow-1   0.50       600       300    0.160      false_dest                        random  0.055  297    NaN    NaN
+react_ida shallow-1   0.50       600       300    0.160        answered                        random  1.000  297    NaN    NaN
+react_ida shallow-1   0.50       600       300    0.160        hit_diff goal_recog - attention_belief -0.375  169 -0.443 -0.311
+react_ida shallow-1   0.50       600       300    0.160        hit_diff  goal_recog - predicate_relax  0.328  169  0.250  0.404
+react_ida shallow-1   0.50       600       300    0.160        hit_diff          goal_recog - current  0.298  169  0.218  0.377
+react_ida shallow-1   0.50       600       300    0.160        hit_diff   goal_recog - insight_global  0.368  169  0.291  0.450
+react_ida shallow-1   0.50       600       300    0.160        hit_diff  goal_recog - insight_generic  0.427  169  0.355  0.503
+react_ida shallow-1   0.50       600       300    0.160  separation_auc                    goal_recog  0.383  359    NaN    NaN
+react_ida shallow-1   0.50       600       300    0.160 false_dest_diff   goal_recog - insight_global -0.301  297 -0.359 -0.241
+react_ida shallow-1   0.50       600       300    0.160 false_dest_diff  goal_recog - insight_generic -0.105  297 -0.176 -0.037
+react_ida shallow-1   0.75       600       450    0.182             hit              attention_belief  0.895  253    NaN    NaN
+react_ida shallow-1   0.75       600       450    0.182             hit                       current  0.176  253    NaN    NaN
+react_ida shallow-1   0.75       600       450    0.182             hit                    goal_recog  0.483  253    NaN    NaN
+react_ida shallow-1   0.75       600       450    0.182             hit               insight_generic  0.043  253    NaN    NaN
+react_ida shallow-1   0.75       600       450    0.182             hit                insight_global  0.103  253    NaN    NaN
+react_ida shallow-1   0.75       600       450    0.182             hit               predicate_relax  0.147  253    NaN    NaN
+react_ida shallow-1   0.75       600       450    0.182             hit                        random  0.051  253    NaN    NaN
+react_ida shallow-1   0.75       600       450    0.182      false_dest              attention_belief  0.817  150    NaN    NaN
+react_ida shallow-1   0.75       600       450    0.182        answered              attention_belief  0.986  150    NaN    NaN
+react_ida shallow-1   0.75       600       450    0.182      false_dest                       current  0.130  150    NaN    NaN
+react_ida shallow-1   0.75       600       450    0.182        answered                       current  0.996  150    NaN    NaN
+react_ida shallow-1   0.75       600       450    0.182      false_dest                    goal_recog  0.631  150    NaN    NaN
+react_ida shallow-1   0.75       600       450    0.182        answered                    goal_recog  1.000  150    NaN    NaN
+react_ida shallow-1   0.75       600       450    0.182      false_dest               insight_generic  0.740  150    NaN    NaN
+react_ida shallow-1   0.75       600       450    0.182        answered               insight_generic  1.000  150    NaN    NaN
+react_ida shallow-1   0.75       600       450    0.182      false_dest                insight_global  0.933  150    NaN    NaN
+react_ida shallow-1   0.75       600       450    0.182        answered                insight_global  1.000  150    NaN    NaN
+react_ida shallow-1   0.75       600       450    0.182      false_dest               predicate_relax  0.113  150    NaN    NaN
+react_ida shallow-1   0.75       600       450    0.182        answered               predicate_relax  0.996  150    NaN    NaN
+react_ida shallow-1   0.75       600       450    0.182      false_dest                        random  0.041  150    NaN    NaN
+react_ida shallow-1   0.75       600       450    0.182        answered                        random  1.000  150    NaN    NaN
+react_ida shallow-1   0.75       600       450    0.182        hit_diff goal_recog - attention_belief -0.412  253 -0.469 -0.354
+react_ida shallow-1   0.75       600       450    0.182        hit_diff  goal_recog - predicate_relax  0.336  253  0.274  0.398
+react_ida shallow-1   0.75       600       450    0.182        hit_diff          goal_recog - current  0.307  253  0.243  0.372
+react_ida shallow-1   0.75       600       450    0.182        hit_diff   goal_recog - insight_global  0.381  253  0.311  0.445
+react_ida shallow-1   0.75       600       450    0.182        hit_diff  goal_recog - insight_generic  0.440  253  0.380  0.499
+react_ida shallow-1   0.75       600       450    0.182  separation_auc                    goal_recog  0.450  348    NaN    NaN
+react_ida shallow-1   0.75       600       450    0.182 false_dest_diff   goal_recog - insight_global -0.303  150 -0.385 -0.224
+react_ida shallow-1   0.75       600       450    0.182 false_dest_diff  goal_recog - insight_generic -0.109  150 -0.202 -0.015
+react_ida shallow-2   0.25       600       140    0.036             hit              attention_belief  0.044   95    NaN    NaN
+react_ida shallow-2   0.25       600       140    0.036             hit                       current  0.000   95    NaN    NaN
+react_ida shallow-2   0.25       600       140    0.036             hit                    goal_recog  0.044   95    NaN    NaN
+react_ida shallow-2   0.25       600       140    0.036             hit               insight_generic  0.053   95    NaN    NaN
+react_ida shallow-2   0.25       600       140    0.036             hit                insight_global  0.084   95    NaN    NaN
+react_ida shallow-2   0.25       600       140    0.036             hit               predicate_relax  0.000   95    NaN    NaN
+react_ida shallow-2   0.25       600       140    0.036             hit                        random  0.009   95    NaN    NaN
+react_ida shallow-2   0.25       600       140    0.036      false_dest              attention_belief  0.011  454    NaN    NaN
+react_ida shallow-2   0.25       600       140    0.036        answered              attention_belief  0.229  454    NaN    NaN
+react_ida shallow-2   0.25       600       140    0.036      false_dest                       current  0.001  454    NaN    NaN
+react_ida shallow-2   0.25       600       140    0.036        answered                       current  0.231  454    NaN    NaN
+react_ida shallow-2   0.25       600       140    0.036      false_dest                    goal_recog  0.238  454    NaN    NaN
+react_ida shallow-2   0.25       600       140    0.036        answered                    goal_recog  1.000  454    NaN    NaN
+react_ida shallow-2   0.25       600       140    0.036      false_dest               insight_generic  0.722  454    NaN    NaN
+react_ida shallow-2   0.25       600       140    0.036        answered               insight_generic  1.000  454    NaN    NaN
+react_ida shallow-2   0.25       600       140    0.036      false_dest                insight_global  0.916  454    NaN    NaN
+react_ida shallow-2   0.25       600       140    0.036        answered                insight_global  1.000  454    NaN    NaN
+react_ida shallow-2   0.25       600       140    0.036      false_dest               predicate_relax  0.002  454    NaN    NaN
+react_ida shallow-2   0.25       600       140    0.036        answered               predicate_relax  0.231  454    NaN    NaN
+react_ida shallow-2   0.25       600       140    0.036      false_dest                        random  0.050  454    NaN    NaN
+react_ida shallow-2   0.25       600       140    0.036        answered                        random  1.000  454    NaN    NaN
+react_ida shallow-2   0.25       600       140    0.036        hit_diff   goal_recog - insight_global -0.040   95 -0.107  0.025
+react_ida shallow-2   0.25       600       140    0.036        hit_diff  goal_recog - insight_generic -0.009   95 -0.065  0.046
+react_ida shallow-2   0.25       600       140    0.036  separation_auc                    goal_recog  0.451  402    NaN    NaN
+react_ida shallow-2   0.25       600       140    0.036 false_dest_diff   goal_recog - insight_global -0.678  454 -0.721 -0.632
+react_ida shallow-2   0.25       600       140    0.036 false_dest_diff  goal_recog - insight_generic -0.484  454 -0.542 -0.425
+react_ida shallow-2   0.50       600       300    0.023             hit              attention_belief  0.048  196    NaN    NaN
+react_ida shallow-2   0.50       600       300    0.023             hit                       current  0.008  196    NaN    NaN
+react_ida shallow-2   0.50       600       300    0.023             hit                    goal_recog  0.060  196    NaN    NaN
+react_ida shallow-2   0.50       600       300    0.023             hit               insight_generic  0.046  196    NaN    NaN
+react_ida shallow-2   0.50       600       300    0.023             hit                insight_global  0.097  196    NaN    NaN
+react_ida shallow-2   0.50       600       300    0.023             hit               predicate_relax  0.003  196    NaN    NaN
+react_ida shallow-2   0.50       600       300    0.023             hit                        random  0.005  196    NaN    NaN
+react_ida shallow-2   0.50       600       300    0.023      false_dest              attention_belief  0.012  297    NaN    NaN
+react_ida shallow-2   0.50       600       300    0.023        answered              attention_belief  0.256  297    NaN    NaN
+react_ida shallow-2   0.50       600       300    0.023      false_dest                       current  0.006  297    NaN    NaN
+react_ida shallow-2   0.50       600       300    0.023        answered                       current  0.258  297    NaN    NaN
+react_ida shallow-2   0.50       600       300    0.023      false_dest                    goal_recog  0.277  297    NaN    NaN
+react_ida shallow-2   0.50       600       300    0.023        answered                    goal_recog  1.000  297    NaN    NaN
+react_ida shallow-2   0.50       600       300    0.023      false_dest               insight_generic  0.707  297    NaN    NaN
+react_ida shallow-2   0.50       600       300    0.023        answered               insight_generic  1.000  297    NaN    NaN
+react_ida shallow-2   0.50       600       300    0.023      false_dest                insight_global  0.902  297    NaN    NaN
+react_ida shallow-2   0.50       600       300    0.023        answered                insight_global  1.000  297    NaN    NaN
+react_ida shallow-2   0.50       600       300    0.023      false_dest               predicate_relax  0.008  297    NaN    NaN
+react_ida shallow-2   0.50       600       300    0.023        answered               predicate_relax  0.258  297    NaN    NaN
+react_ida shallow-2   0.50       600       300    0.023      false_dest                        random  0.036  297    NaN    NaN
+react_ida shallow-2   0.50       600       300    0.023        answered                        random  1.000  297    NaN    NaN
+react_ida shallow-2   0.50       600       300    0.023        hit_diff   goal_recog - insight_global -0.037  196 -0.086  0.012
+react_ida shallow-2   0.50       600       300    0.023        hit_diff  goal_recog - insight_generic  0.014  196 -0.030  0.057
+react_ida shallow-2   0.50       600       300    0.023  separation_auc                    goal_recog  0.485  397    NaN    NaN
+react_ida shallow-2   0.50       600       300    0.023 false_dest_diff   goal_recog - insight_global -0.625  297 -0.675 -0.571
+react_ida shallow-2   0.50       600       300    0.023 false_dest_diff  goal_recog - insight_generic -0.430  297 -0.497 -0.364
+react_ida shallow-2   0.75       600       450    0.022             hit              attention_belief  0.045  295    NaN    NaN
+react_ida shallow-2   0.75       600       450    0.022             hit                       current  0.007  295    NaN    NaN
+react_ida shallow-2   0.75       600       450    0.022             hit                    goal_recog  0.073  295    NaN    NaN
+react_ida shallow-2   0.75       600       450    0.022             hit               insight_generic  0.044  295    NaN    NaN
+react_ida shallow-2   0.75       600       450    0.022             hit                insight_global  0.095  295    NaN    NaN
+react_ida shallow-2   0.75       600       450    0.022             hit               predicate_relax  0.007  295    NaN    NaN
+react_ida shallow-2   0.75       600       450    0.022             hit                        random  0.002  295    NaN    NaN
+react_ida shallow-2   0.75       600       450    0.022      false_dest              attention_belief  0.009  150    NaN    NaN
+react_ida shallow-2   0.75       600       450    0.022        answered              attention_belief  0.216  150    NaN    NaN
+react_ida shallow-2   0.75       600       450    0.022      false_dest                       current  0.000  150    NaN    NaN
+react_ida shallow-2   0.75       600       450    0.022        answered                       current  0.217  150    NaN    NaN
+react_ida shallow-2   0.75       600       450    0.022      false_dest                    goal_recog  0.268  150    NaN    NaN
+react_ida shallow-2   0.75       600       450    0.022        answered                    goal_recog  1.000  150    NaN    NaN
+react_ida shallow-2   0.75       600       450    0.022      false_dest               insight_generic  0.740  150    NaN    NaN
+react_ida shallow-2   0.75       600       450    0.022        answered               insight_generic  1.000  150    NaN    NaN
+react_ida shallow-2   0.75       600       450    0.022      false_dest                insight_global  0.933  150    NaN    NaN
+react_ida shallow-2   0.75       600       450    0.022        answered                insight_global  1.000  150    NaN    NaN
+react_ida shallow-2   0.75       600       450    0.022      false_dest               predicate_relax  0.000  150    NaN    NaN
+react_ida shallow-2   0.75       600       450    0.022        answered               predicate_relax  0.217  150    NaN    NaN
+react_ida shallow-2   0.75       600       450    0.022      false_dest                        random  0.047  150    NaN    NaN
+react_ida shallow-2   0.75       600       450    0.022        answered                        random  1.000  150    NaN    NaN
+react_ida shallow-2   0.75       600       450    0.022        hit_diff   goal_recog - insight_global -0.022  295 -0.063  0.017
+react_ida shallow-2   0.75       600       450    0.022        hit_diff  goal_recog - insight_generic  0.029  295 -0.006  0.062
+react_ida shallow-2   0.75       600       450    0.022  separation_auc                    goal_recog  0.494  399    NaN    NaN
+react_ida shallow-2   0.75       600       450    0.022 false_dest_diff   goal_recog - insight_global -0.666  150 -0.738 -0.589
+react_ida shallow-2   0.75       600       450    0.022 false_dest_diff  goal_recog - insight_generic -0.472  150 -0.561 -0.375
+ sqlshare shallow-1   0.25       600       140    0.057             hit              attention_belief  0.372   48    NaN    NaN
+ sqlshare shallow-1   0.25       600       140    0.057             hit                       current  0.083   48    NaN    NaN
+ sqlshare shallow-1   0.25       600       140    0.057             hit                    goal_recog  0.318   48    NaN    NaN
+ sqlshare shallow-1   0.25       600       140    0.057             hit               insight_generic  0.000   48    NaN    NaN
+ sqlshare shallow-1   0.25       600       140    0.057             hit                insight_global  0.021   48    NaN    NaN
+ sqlshare shallow-1   0.25       600       140    0.057             hit               predicate_relax  0.088   48    NaN    NaN
+ sqlshare shallow-1   0.25       600       140    0.057             hit                        random  0.040   48    NaN    NaN
+ sqlshare shallow-1   0.25       600       140    0.057      false_dest              attention_belief  0.495  299    NaN    NaN
+ sqlshare shallow-1   0.25       600       140    0.057        answered              attention_belief  0.765  299    NaN    NaN
+ sqlshare shallow-1   0.25       600       140    0.057      false_dest                       current  0.075  299    NaN    NaN
+ sqlshare shallow-1   0.25       600       140    0.057        answered                       current  0.783  299    NaN    NaN
+ sqlshare shallow-1   0.25       600       140    0.057      false_dest                    goal_recog  0.576  299    NaN    NaN
+ sqlshare shallow-1   0.25       600       140    0.057        answered                    goal_recog  1.000  299    NaN    NaN
+ sqlshare shallow-1   0.25       600       140    0.057      false_dest               insight_generic  0.716  299    NaN    NaN
+ sqlshare shallow-1   0.25       600       140    0.057        answered               insight_generic  1.000  299    NaN    NaN
+ sqlshare shallow-1   0.25       600       140    0.057      false_dest                insight_global  0.910  299    NaN    NaN
+ sqlshare shallow-1   0.25       600       140    0.057        answered                insight_global  1.000  299    NaN    NaN
+ sqlshare shallow-1   0.25       600       140    0.057      false_dest               predicate_relax  0.075  299    NaN    NaN
+ sqlshare shallow-1   0.25       600       140    0.057        answered               predicate_relax  0.783  299    NaN    NaN
+ sqlshare shallow-1   0.25       600       140    0.057      false_dest                        random  0.048  299    NaN    NaN
+ sqlshare shallow-1   0.25       600       140    0.057        answered                        random  1.000  299    NaN    NaN
+ sqlshare shallow-1   0.25       600       140    0.057        hit_diff goal_recog - attention_belief -0.055   48 -0.120  0.005
+ sqlshare shallow-1   0.25       600       140    0.057        hit_diff  goal_recog - predicate_relax  0.229   48  0.129  0.340
+ sqlshare shallow-1   0.25       600       140    0.057        hit_diff          goal_recog - current  0.235   48  0.132  0.348
+ sqlshare shallow-1   0.25       600       140    0.057        hit_diff   goal_recog - insight_global  0.297   48  0.178  0.414
+ sqlshare shallow-1   0.25       600       140    0.057        hit_diff  goal_recog - insight_generic  0.318   48  0.205  0.435
+ sqlshare shallow-1   0.25       600       140    0.057  separation_auc                    goal_recog  0.518  225    NaN    NaN
+ sqlshare shallow-1   0.25       600       140    0.057 false_dest_diff   goal_recog - insight_global -0.333  299 -0.389 -0.276
+ sqlshare shallow-1   0.25       600       140    0.057 false_dest_diff  goal_recog - insight_generic -0.139  299 -0.209 -0.067
+ sqlshare shallow-1   0.50       600       300    0.040             hit              attention_belief  0.440  111    NaN    NaN
+ sqlshare shallow-1   0.50       600       300    0.040             hit                       current  0.046  111    NaN    NaN
+ sqlshare shallow-1   0.50       600       300    0.040             hit                    goal_recog  0.481  111    NaN    NaN
+ sqlshare shallow-1   0.50       600       300    0.040             hit               insight_generic  0.036  111    NaN    NaN
+ sqlshare shallow-1   0.50       600       300    0.040             hit                insight_global  0.072  111    NaN    NaN
+ sqlshare shallow-1   0.50       600       300    0.040             hit               predicate_relax  0.083  111    NaN    NaN
+ sqlshare shallow-1   0.50       600       300    0.040             hit                        random  0.026  111    NaN    NaN
+ sqlshare shallow-1   0.50       600       300    0.040      false_dest              attention_belief  0.526  207    NaN    NaN
+ sqlshare shallow-1   0.50       600       300    0.040        answered              attention_belief  0.776  207    NaN    NaN
+ sqlshare shallow-1   0.50       600       300    0.040      false_dest                       current  0.095  207    NaN    NaN
+ sqlshare shallow-1   0.50       600       300    0.040        answered                       current  0.784  207    NaN    NaN
+ sqlshare shallow-1   0.50       600       300    0.040      false_dest                    goal_recog  0.626  207    NaN    NaN
+ sqlshare shallow-1   0.50       600       300    0.040        answered                    goal_recog  1.000  207    NaN    NaN
+ sqlshare shallow-1   0.50       600       300    0.040      false_dest               insight_generic  0.686  207    NaN    NaN
+ sqlshare shallow-1   0.50       600       300    0.040        answered               insight_generic  1.000  207    NaN    NaN
+ sqlshare shallow-1   0.50       600       300    0.040      false_dest                insight_global  0.899  207    NaN    NaN
+ sqlshare shallow-1   0.50       600       300    0.040        answered                insight_global  1.000  207    NaN    NaN
+ sqlshare shallow-1   0.50       600       300    0.040      false_dest               predicate_relax  0.111  207    NaN    NaN
+ sqlshare shallow-1   0.50       600       300    0.040        answered               predicate_relax  0.784  207    NaN    NaN
+ sqlshare shallow-1   0.50       600       300    0.040      false_dest                        random  0.038  207    NaN    NaN
+ sqlshare shallow-1   0.50       600       300    0.040        answered                        random  1.000  207    NaN    NaN
+ sqlshare shallow-1   0.50       600       300    0.040        hit_diff goal_recog - attention_belief  0.041  111 -0.013  0.098
+ sqlshare shallow-1   0.50       600       300    0.040        hit_diff  goal_recog - predicate_relax  0.398  111  0.310  0.479
+ sqlshare shallow-1   0.50       600       300    0.040        hit_diff          goal_recog - current  0.435  111  0.350  0.513
+ sqlshare shallow-1   0.50       600       300    0.040        hit_diff   goal_recog - insight_global  0.409  111  0.309  0.503
+ sqlshare shallow-1   0.50       600       300    0.040        hit_diff  goal_recog - insight_generic  0.445  111  0.352  0.532
+ sqlshare shallow-1   0.50       600       300    0.040  separation_auc                    goal_recog  0.489  232    NaN    NaN
+ sqlshare shallow-1   0.50       600       300    0.040 false_dest_diff   goal_recog - insight_global -0.272  207 -0.336 -0.207
+ sqlshare shallow-1   0.50       600       300    0.040 false_dest_diff  goal_recog - insight_generic -0.060  207 -0.147  0.027
+ sqlshare shallow-1   0.75       600       450    0.044             hit              attention_belief  0.495  173    NaN    NaN
+ sqlshare shallow-1   0.75       600       450    0.044             hit                       current  0.099  173    NaN    NaN
+ sqlshare shallow-1   0.75       600       450    0.044             hit                    goal_recog  0.542  173    NaN    NaN
+ sqlshare shallow-1   0.75       600       450    0.044             hit               insight_generic  0.023  173    NaN    NaN
+ sqlshare shallow-1   0.75       600       450    0.044             hit                insight_global  0.064  173    NaN    NaN
+ sqlshare shallow-1   0.75       600       450    0.044             hit               predicate_relax  0.119  173    NaN    NaN
+ sqlshare shallow-1   0.75       600       450    0.044             hit                        random  0.030  173    NaN    NaN
+ sqlshare shallow-1   0.75       600       450    0.044      false_dest              attention_belief  0.542   96    NaN    NaN
+ sqlshare shallow-1   0.75       600       450    0.044        answered              attention_belief  0.776   96    NaN    NaN
+ sqlshare shallow-1   0.75       600       450    0.044      false_dest                       current  0.099   96    NaN    NaN
+ sqlshare shallow-1   0.75       600       450    0.044        answered                       current  0.784   96    NaN    NaN
+ sqlshare shallow-1   0.75       600       450    0.044      false_dest                    goal_recog  0.637   96    NaN    NaN
+ sqlshare shallow-1   0.75       600       450    0.044        answered                    goal_recog  1.000   96    NaN    NaN
+ sqlshare shallow-1   0.75       600       450    0.044      false_dest               insight_generic  0.698   96    NaN    NaN
+ sqlshare shallow-1   0.75       600       450    0.044        answered               insight_generic  1.000   96    NaN    NaN
+ sqlshare shallow-1   0.75       600       450    0.044      false_dest                insight_global  0.917   96    NaN    NaN
+ sqlshare shallow-1   0.75       600       450    0.044        answered                insight_global  1.000   96    NaN    NaN
+ sqlshare shallow-1   0.75       600       450    0.044      false_dest               predicate_relax  0.109   96    NaN    NaN
+ sqlshare shallow-1   0.75       600       450    0.044        answered               predicate_relax  0.784   96    NaN    NaN
+ sqlshare shallow-1   0.75       600       450    0.044      false_dest                        random  0.042   96    NaN    NaN
+ sqlshare shallow-1   0.75       600       450    0.044        answered                        random  1.000   96    NaN    NaN
+ sqlshare shallow-1   0.75       600       450    0.044        hit_diff goal_recog - attention_belief  0.047  173  0.001  0.097
+ sqlshare shallow-1   0.75       600       450    0.044        hit_diff  goal_recog - predicate_relax  0.423  173  0.354  0.494
+ sqlshare shallow-1   0.75       600       450    0.044        hit_diff          goal_recog - current  0.443  173  0.376  0.510
+ sqlshare shallow-1   0.75       600       450    0.044        hit_diff   goal_recog - insight_global  0.478  173  0.403  0.555
+ sqlshare shallow-1   0.75       600       450    0.044        hit_diff  goal_recog - insight_generic  0.518  173  0.445  0.589
+ sqlshare shallow-1   0.75       600       450    0.044  separation_auc                    goal_recog  0.484  222    NaN    NaN
+ sqlshare shallow-1   0.75       600       450    0.044 false_dest_diff   goal_recog - insight_global -0.280   96 -0.382 -0.170
+ sqlshare shallow-1   0.75       600       450    0.044 false_dest_diff  goal_recog - insight_generic -0.061   96 -0.187  0.070
+ sqlshare shallow-2   0.25       600       140    0.007             hit              attention_belief  0.035   53    NaN    NaN
+ sqlshare shallow-2   0.25       600       140    0.007             hit                       current  0.008   53    NaN    NaN
+ sqlshare shallow-2   0.25       600       140    0.007             hit                    goal_recog  0.098   53    NaN    NaN
+ sqlshare shallow-2   0.25       600       140    0.007             hit               insight_generic  0.000   53    NaN    NaN
+ sqlshare shallow-2   0.25       600       140    0.007             hit                insight_global  0.019   53    NaN    NaN
+ sqlshare shallow-2   0.25       600       140    0.007             hit               predicate_relax  0.019   53    NaN    NaN
+ sqlshare shallow-2   0.25       600       140    0.007             hit                        random  0.004   53    NaN    NaN
+ sqlshare shallow-2   0.25       600       140    0.007      false_dest              attention_belief  0.011  299    NaN    NaN
+ sqlshare shallow-2   0.25       600       140    0.007        answered              attention_belief  0.247  299    NaN    NaN
+ sqlshare shallow-2   0.25       600       140    0.007      false_dest                       current  0.000  299    NaN    NaN
+ sqlshare shallow-2   0.25       600       140    0.007        answered                       current  0.255  299    NaN    NaN
+ sqlshare shallow-2   0.25       600       140    0.007      false_dest                    goal_recog  0.069  299    NaN    NaN
+ sqlshare shallow-2   0.25       600       140    0.007        answered                    goal_recog  1.000  299    NaN    NaN
+ sqlshare shallow-2   0.25       600       140    0.007      false_dest               insight_generic  0.716  299    NaN    NaN
+ sqlshare shallow-2   0.25       600       140    0.007        answered               insight_generic  1.000  299    NaN    NaN
+ sqlshare shallow-2   0.25       600       140    0.007      false_dest                insight_global  0.910  299    NaN    NaN
+ sqlshare shallow-2   0.25       600       140    0.007        answered                insight_global  1.000  299    NaN    NaN
+ sqlshare shallow-2   0.25       600       140    0.007      false_dest               predicate_relax  0.000  299    NaN    NaN
+ sqlshare shallow-2   0.25       600       140    0.007        answered               predicate_relax  0.255  299    NaN    NaN
+ sqlshare shallow-2   0.25       600       140    0.007      false_dest                        random  0.046  299    NaN    NaN
+ sqlshare shallow-2   0.25       600       140    0.007        answered                        random  1.000  299    NaN    NaN
+ sqlshare shallow-2   0.25       600       140    0.007        hit_diff   goal_recog - insight_global  0.079   53 -0.003  0.162
+ sqlshare shallow-2   0.25       600       140    0.007        hit_diff  goal_recog - insight_generic  0.098   53  0.035  0.174
+ sqlshare shallow-2   0.25       600       140    0.007  separation_auc                    goal_recog  0.567  230    NaN    NaN
+ sqlshare shallow-2   0.25       600       140    0.007 false_dest_diff   goal_recog - insight_global -0.841  299 -0.878 -0.802
+ sqlshare shallow-2   0.25       600       140    0.007 false_dest_diff  goal_recog - insight_generic -0.647  299 -0.699 -0.593
+ sqlshare shallow-2   0.50       600       300    0.007             hit              attention_belief  0.041  115    NaN    NaN
+ sqlshare shallow-2   0.50       600       300    0.007             hit                       current  0.005  115    NaN    NaN
+ sqlshare shallow-2   0.50       600       300    0.007             hit                    goal_recog  0.050  115    NaN    NaN
+ sqlshare shallow-2   0.50       600       300    0.007             hit               insight_generic  0.043  115    NaN    NaN
+ sqlshare shallow-2   0.50       600       300    0.007             hit                insight_global  0.078  115    NaN    NaN
+ sqlshare shallow-2   0.50       600       300    0.007             hit               predicate_relax  0.008  115    NaN    NaN
+ sqlshare shallow-2   0.50       600       300    0.007             hit                        random  0.014  115    NaN    NaN
+ sqlshare shallow-2   0.50       600       300    0.007      false_dest              attention_belief  0.009  207    NaN    NaN
+ sqlshare shallow-2   0.50       600       300    0.007        answered              attention_belief  0.212  207    NaN    NaN
+ sqlshare shallow-2   0.50       600       300    0.007      false_dest                       current  0.001  207    NaN    NaN
+ sqlshare shallow-2   0.50       600       300    0.007        answered                       current  0.219  207    NaN    NaN
+ sqlshare shallow-2   0.50       600       300    0.007      false_dest                    goal_recog  0.110  207    NaN    NaN
+ sqlshare shallow-2   0.50       600       300    0.007        answered                    goal_recog  1.000  207    NaN    NaN
+ sqlshare shallow-2   0.50       600       300    0.007      false_dest               insight_generic  0.686  207    NaN    NaN
+ sqlshare shallow-2   0.50       600       300    0.007        answered               insight_generic  1.000  207    NaN    NaN
+ sqlshare shallow-2   0.50       600       300    0.007      false_dest                insight_global  0.899  207    NaN    NaN
+ sqlshare shallow-2   0.50       600       300    0.007        answered                insight_global  1.000  207    NaN    NaN
+ sqlshare shallow-2   0.50       600       300    0.007      false_dest               predicate_relax  0.001  207    NaN    NaN
+ sqlshare shallow-2   0.50       600       300    0.007        answered               predicate_relax  0.219  207    NaN    NaN
+ sqlshare shallow-2   0.50       600       300    0.007      false_dest                        random  0.030  207    NaN    NaN
+ sqlshare shallow-2   0.50       600       300    0.007        answered                        random  1.000  207    NaN    NaN
+ sqlshare shallow-2   0.50       600       300    0.007        hit_diff   goal_recog - insight_global -0.028  115 -0.083  0.023
+ sqlshare shallow-2   0.50       600       300    0.007        hit_diff  goal_recog - insight_generic  0.007  115 -0.038  0.048
+ sqlshare shallow-2   0.50       600       300    0.007  separation_auc                    goal_recog  0.525  236    NaN    NaN
+ sqlshare shallow-2   0.50       600       300    0.007 false_dest_diff   goal_recog - insight_global -0.788  207 -0.839 -0.736
+ sqlshare shallow-2   0.50       600       300    0.007 false_dest_diff  goal_recog - insight_generic -0.576  207 -0.641 -0.510
+ sqlshare shallow-2   0.75       600       450    0.009             hit              attention_belief  0.045  181    NaN    NaN
+ sqlshare shallow-2   0.75       600       450    0.009             hit                       current  0.012  181    NaN    NaN
+ sqlshare shallow-2   0.75       600       450    0.009             hit                    goal_recog  0.069  181    NaN    NaN
+ sqlshare shallow-2   0.75       600       450    0.009             hit               insight_generic  0.022  181    NaN    NaN
+ sqlshare shallow-2   0.75       600       450    0.009             hit                insight_global  0.072  181    NaN    NaN
+ sqlshare shallow-2   0.75       600       450    0.009             hit               predicate_relax  0.016  181    NaN    NaN
+ sqlshare shallow-2   0.75       600       450    0.009             hit                        random  0.014  181    NaN    NaN
+ sqlshare shallow-2   0.75       600       450    0.009      false_dest              attention_belief  0.015   96    NaN    NaN
+ sqlshare shallow-2   0.75       600       450    0.009        answered              attention_belief  0.199   96    NaN    NaN
+ sqlshare shallow-2   0.75       600       450    0.009      false_dest                       current  0.000   96    NaN    NaN
+ sqlshare shallow-2   0.75       600       450    0.009        answered                       current  0.200   96    NaN    NaN
+ sqlshare shallow-2   0.75       600       450    0.009      false_dest                    goal_recog  0.405   96    NaN    NaN
+ sqlshare shallow-2   0.75       600       450    0.009        answered                    goal_recog  1.000   96    NaN    NaN
+ sqlshare shallow-2   0.75       600       450    0.009      false_dest               insight_generic  0.698   96    NaN    NaN
+ sqlshare shallow-2   0.75       600       450    0.009        answered               insight_generic  1.000   96    NaN    NaN
+ sqlshare shallow-2   0.75       600       450    0.009      false_dest                insight_global  0.917   96    NaN    NaN
+ sqlshare shallow-2   0.75       600       450    0.009        answered                insight_global  1.000   96    NaN    NaN
+ sqlshare shallow-2   0.75       600       450    0.009      false_dest               predicate_relax  0.000   96    NaN    NaN
+ sqlshare shallow-2   0.75       600       450    0.009        answered               predicate_relax  0.200   96    NaN    NaN
+ sqlshare shallow-2   0.75       600       450    0.009      false_dest                        random  0.043   96    NaN    NaN
+ sqlshare shallow-2   0.75       600       450    0.009        answered                        random  1.000   96    NaN    NaN
+ sqlshare shallow-2   0.75       600       450    0.009        hit_diff   goal_recog - insight_global -0.003  181 -0.048  0.041
+ sqlshare shallow-2   0.75       600       450    0.009        hit_diff  goal_recog - insight_generic  0.047  181  0.014  0.081
+ sqlshare shallow-2   0.75       600       450    0.009  separation_auc                    goal_recog  0.513  230    NaN    NaN
+ sqlshare shallow-2   0.75       600       450    0.009 false_dest_diff   goal_recog - insight_global -0.512   96 -0.621 -0.394
+ sqlshare shallow-2   0.75       600       450    0.009 false_dest_diff  goal_recog - insight_generic -0.293   96 -0.431 -0.150
+  trivago shallow-1   0.25       600       140    0.043             hit              attention_belief  0.375   78    NaN    NaN
+  trivago shallow-1   0.25       600       140    0.043             hit                       current  0.045   78    NaN    NaN
+  trivago shallow-1   0.25       600       140    0.043             hit                    goal_recog  0.527   78    NaN    NaN
+  trivago shallow-1   0.25       600       140    0.043             hit               insight_generic  0.038   78    NaN    NaN
+  trivago shallow-1   0.25       600       140    0.043             hit                insight_global  0.038   78    NaN    NaN
+  trivago shallow-1   0.25       600       140    0.043             hit               predicate_relax  0.107   78    NaN    NaN
+  trivago shallow-1   0.25       600       140    0.043             hit                        random  0.021   78    NaN    NaN
+  trivago shallow-1   0.25       600       140    0.043      false_dest              attention_belief  0.363  450    NaN    NaN
+  trivago shallow-1   0.25       600       140    0.043        answered              attention_belief  0.627  450    NaN    NaN
+  trivago shallow-1   0.25       600       140    0.043      false_dest                       current  0.052  450    NaN    NaN
+  trivago shallow-1   0.25       600       140    0.043        answered                       current  0.953  450    NaN    NaN
+  trivago shallow-1   0.25       600       140    0.043      false_dest                    goal_recog  0.509  450    NaN    NaN
+  trivago shallow-1   0.25       600       140    0.043        answered                    goal_recog  1.000  450    NaN    NaN
+  trivago shallow-1   0.25       600       140    0.043      false_dest               insight_generic  0.720  450    NaN    NaN
+  trivago shallow-1   0.25       600       140    0.043        answered               insight_generic  1.000  450    NaN    NaN
+  trivago shallow-1   0.25       600       140    0.043      false_dest                insight_global  0.913  450    NaN    NaN
+  trivago shallow-1   0.25       600       140    0.043        answered                insight_global  1.000  450    NaN    NaN
+  trivago shallow-1   0.25       600       140    0.043      false_dest               predicate_relax  0.102  450    NaN    NaN
+  trivago shallow-1   0.25       600       140    0.043        answered               predicate_relax  0.953  450    NaN    NaN
+  trivago shallow-1   0.25       600       140    0.043      false_dest                        random  0.025  450    NaN    NaN
+  trivago shallow-1   0.25       600       140    0.043        answered                        random  0.999  450    NaN    NaN
+  trivago shallow-1   0.25       600       140    0.043        hit_diff goal_recog - attention_belief  0.153   78  0.074  0.232
+  trivago shallow-1   0.25       600       140    0.043        hit_diff  goal_recog - predicate_relax  0.420   78  0.312  0.525
+  trivago shallow-1   0.25       600       140    0.043        hit_diff          goal_recog - current  0.482   78  0.387  0.575
+  trivago shallow-1   0.25       600       140    0.043        hit_diff   goal_recog - insight_global  0.489   78  0.386  0.589
+  trivago shallow-1   0.25       600       140    0.043        hit_diff  goal_recog - insight_generic  0.489   78  0.386  0.589
+  trivago shallow-1   0.25       600       140    0.043  separation_auc                    goal_recog  0.461  352    NaN    NaN
+  trivago shallow-1   0.25       600       140    0.043 false_dest_diff   goal_recog - insight_global -0.404  450 -0.456 -0.356
+  trivago shallow-1   0.25       600       140    0.043 false_dest_diff  goal_recog - insight_generic -0.211  450 -0.272 -0.151
+  trivago shallow-1   0.50       600       300    0.067             hit              attention_belief  0.295  154    NaN    NaN
+  trivago shallow-1   0.50       600       300    0.067             hit                       current  0.040  154    NaN    NaN
+  trivago shallow-1   0.50       600       300    0.067             hit                    goal_recog  0.430  154    NaN    NaN
+  trivago shallow-1   0.50       600       300    0.067             hit               insight_generic  0.045  154    NaN    NaN
+  trivago shallow-1   0.50       600       300    0.067             hit                insight_global  0.078  154    NaN    NaN
+  trivago shallow-1   0.50       600       300    0.067             hit               predicate_relax  0.102  154    NaN    NaN
+  trivago shallow-1   0.50       600       300    0.067             hit                        random  0.025  154    NaN    NaN
+  trivago shallow-1   0.50       600       300    0.067      false_dest              attention_belief  0.373  292    NaN    NaN
+  trivago shallow-1   0.50       600       300    0.067        answered              attention_belief  0.680  292    NaN    NaN
+  trivago shallow-1   0.50       600       300    0.067      false_dest                       current  0.074  292    NaN    NaN
+  trivago shallow-1   0.50       600       300    0.067        answered                       current  0.958  292    NaN    NaN
+  trivago shallow-1   0.50       600       300    0.067      false_dest                    goal_recog  0.514  292    NaN    NaN
+  trivago shallow-1   0.50       600       300    0.067        answered                    goal_recog  1.000  292    NaN    NaN
+  trivago shallow-1   0.50       600       300    0.067      false_dest               insight_generic  0.702  292    NaN    NaN
+  trivago shallow-1   0.50       600       300    0.067        answered               insight_generic  1.000  292    NaN    NaN
+  trivago shallow-1   0.50       600       300    0.067      false_dest                insight_global  0.901  292    NaN    NaN
+  trivago shallow-1   0.50       600       300    0.067        answered                insight_global  1.000  292    NaN    NaN
+  trivago shallow-1   0.50       600       300    0.067      false_dest               predicate_relax  0.126  292    NaN    NaN
+  trivago shallow-1   0.50       600       300    0.067        answered               predicate_relax  0.958  292    NaN    NaN
+  trivago shallow-1   0.50       600       300    0.067      false_dest                        random  0.019  292    NaN    NaN
+  trivago shallow-1   0.50       600       300    0.067        answered                        random  0.999  292    NaN    NaN
+  trivago shallow-1   0.50       600       300    0.067        hit_diff goal_recog - attention_belief  0.135  154  0.081  0.191
+  trivago shallow-1   0.50       600       300    0.067        hit_diff  goal_recog - predicate_relax  0.328  154  0.255  0.403
+  trivago shallow-1   0.50       600       300    0.067        hit_diff          goal_recog - current  0.389  154  0.327  0.455
+  trivago shallow-1   0.50       600       300    0.067        hit_diff   goal_recog - insight_global  0.352  154  0.274  0.430
+  trivago shallow-1   0.50       600       300    0.067        hit_diff  goal_recog - insight_generic  0.384  154  0.311  0.458
+  trivago shallow-1   0.50       600       300    0.067  separation_auc                    goal_recog  0.523  344    NaN    NaN
+  trivago shallow-1   0.50       600       300    0.067 false_dest_diff   goal_recog - insight_global -0.386  292 -0.448 -0.326
+  trivago shallow-1   0.50       600       300    0.067 false_dest_diff  goal_recog - insight_generic -0.188  292 -0.258 -0.117
+  trivago shallow-1   0.75       600       450    0.049             hit              attention_belief  0.311  258    NaN    NaN
+  trivago shallow-1   0.75       600       450    0.049             hit                       current  0.057  258    NaN    NaN
+  trivago shallow-1   0.75       600       450    0.049             hit                    goal_recog  0.408  258    NaN    NaN
+  trivago shallow-1   0.75       600       450    0.049             hit               insight_generic  0.031  258    NaN    NaN
+  trivago shallow-1   0.75       600       450    0.049             hit                insight_global  0.081  258    NaN    NaN
+  trivago shallow-1   0.75       600       450    0.049             hit               predicate_relax  0.100  258    NaN    NaN
+  trivago shallow-1   0.75       600       450    0.049             hit                        random  0.012  258    NaN    NaN
+  trivago shallow-1   0.75       600       450    0.049      false_dest              attention_belief  0.386  147    NaN    NaN
+  trivago shallow-1   0.75       600       450    0.049        answered              attention_belief  0.679  147    NaN    NaN
+  trivago shallow-1   0.75       600       450    0.049      false_dest                       current  0.050  147    NaN    NaN
+  trivago shallow-1   0.75       600       450    0.049        answered                       current  0.977  147    NaN    NaN
+  trivago shallow-1   0.75       600       450    0.049      false_dest                    goal_recog  0.524  147    NaN    NaN
+  trivago shallow-1   0.75       600       450    0.049        answered                    goal_recog  1.000  147    NaN    NaN
+  trivago shallow-1   0.75       600       450    0.049      false_dest               insight_generic  0.741  147    NaN    NaN
+  trivago shallow-1   0.75       600       450    0.049        answered               insight_generic  1.000  147    NaN    NaN
+  trivago shallow-1   0.75       600       450    0.049      false_dest                insight_global  0.939  147    NaN    NaN
+  trivago shallow-1   0.75       600       450    0.049        answered                insight_global  1.000  147    NaN    NaN
+  trivago shallow-1   0.75       600       450    0.049      false_dest               predicate_relax  0.110  147    NaN    NaN
+  trivago shallow-1   0.75       600       450    0.049        answered               predicate_relax  0.977  147    NaN    NaN
+  trivago shallow-1   0.75       600       450    0.049      false_dest                        random  0.011  147    NaN    NaN
+  trivago shallow-1   0.75       600       450    0.049        answered                        random  1.000  147    NaN    NaN
+  trivago shallow-1   0.75       600       450    0.049        hit_diff goal_recog - attention_belief  0.097  258  0.061  0.134
+  trivago shallow-1   0.75       600       450    0.049        hit_diff  goal_recog - predicate_relax  0.308  258  0.250  0.367
+  trivago shallow-1   0.75       600       450    0.049        hit_diff          goal_recog - current  0.351  258  0.300  0.405
+  trivago shallow-1   0.75       600       450    0.049        hit_diff   goal_recog - insight_global  0.326  258  0.262  0.392
+  trivago shallow-1   0.75       600       450    0.049        hit_diff  goal_recog - insight_generic  0.377  258  0.319  0.435
+  trivago shallow-1   0.75       600       450    0.049  separation_auc                    goal_recog  0.497  348    NaN    NaN
+  trivago shallow-1   0.75       600       450    0.049 false_dest_diff   goal_recog - insight_global -0.415  147 -0.492 -0.335
+  trivago shallow-1   0.75       600       450    0.049 false_dest_diff  goal_recog - insight_generic -0.217  147 -0.314 -0.114
+  trivago shallow-2   0.25       600       140    0.000             hit              attention_belief  0.049   80    NaN    NaN
+  trivago shallow-2   0.25       600       140    0.000             hit                       current  0.000   80    NaN    NaN
+  trivago shallow-2   0.25       600       140    0.000             hit                    goal_recog  0.057   80    NaN    NaN
+  trivago shallow-2   0.25       600       140    0.000             hit               insight_generic  0.038   80    NaN    NaN
+  trivago shallow-2   0.25       600       140    0.000             hit                insight_global  0.050   80    NaN    NaN
+  trivago shallow-2   0.25       600       140    0.000             hit               predicate_relax  0.006   80    NaN    NaN
+  trivago shallow-2   0.25       600       140    0.000             hit                        random  0.000   80    NaN    NaN
+  trivago shallow-2   0.25       600       140    0.000      false_dest              attention_belief  0.015  450    NaN    NaN
+  trivago shallow-2   0.25       600       140    0.000        answered              attention_belief  0.435  450    NaN    NaN
+  trivago shallow-2   0.25       600       140    0.000      false_dest                       current  0.001  450    NaN    NaN
+  trivago shallow-2   0.25       600       140    0.000        answered                       current  0.599  450    NaN    NaN
+  trivago shallow-2   0.25       600       140    0.000      false_dest                    goal_recog  0.063  450    NaN    NaN
+  trivago shallow-2   0.25       600       140    0.000        answered                    goal_recog  1.000  450    NaN    NaN
+  trivago shallow-2   0.25       600       140    0.000      false_dest               insight_generic  0.720  450    NaN    NaN
+  trivago shallow-2   0.25       600       140    0.000        answered               insight_generic  1.000  450    NaN    NaN
+  trivago shallow-2   0.25       600       140    0.000      false_dest                insight_global  0.913  450    NaN    NaN
+  trivago shallow-2   0.25       600       140    0.000        answered                insight_global  1.000  450    NaN    NaN
+  trivago shallow-2   0.25       600       140    0.000      false_dest               predicate_relax  0.007  450    NaN    NaN
+  trivago shallow-2   0.25       600       140    0.000        answered               predicate_relax  0.599  450    NaN    NaN
+  trivago shallow-2   0.25       600       140    0.000      false_dest                        random  0.022  450    NaN    NaN
+  trivago shallow-2   0.25       600       140    0.000        answered                        random  1.000  450    NaN    NaN
+  trivago shallow-2   0.25       600       140    0.000        hit_diff   goal_recog - insight_global  0.007   80 -0.052  0.068
+  trivago shallow-2   0.25       600       140    0.000        hit_diff  goal_recog - insight_generic  0.019   80 -0.033  0.075
+  trivago shallow-2   0.25       600       140    0.000  separation_auc                    goal_recog  0.502  360    NaN    NaN
+  trivago shallow-2   0.25       600       140    0.000 false_dest_diff   goal_recog - insight_global -0.851  450 -0.881 -0.818
+  trivago shallow-2   0.25       600       140    0.000 false_dest_diff  goal_recog - insight_generic -0.657  450 -0.700 -0.614
+  trivago shallow-2   0.50       600       300    0.003             hit              attention_belief  0.037  186    NaN    NaN
+  trivago shallow-2   0.50       600       300    0.003             hit                       current  0.007  186    NaN    NaN
+  trivago shallow-2   0.50       600       300    0.003             hit                    goal_recog  0.044  186    NaN    NaN
+  trivago shallow-2   0.50       600       300    0.003             hit               insight_generic  0.048  186    NaN    NaN
+  trivago shallow-2   0.50       600       300    0.003             hit                insight_global  0.081  186    NaN    NaN
+  trivago shallow-2   0.50       600       300    0.003             hit               predicate_relax  0.010  186    NaN    NaN
+  trivago shallow-2   0.50       600       300    0.003             hit                        random  0.007  186    NaN    NaN
+  trivago shallow-2   0.50       600       300    0.003      false_dest              attention_belief  0.026  292    NaN    NaN
+  trivago shallow-2   0.50       600       300    0.003        answered              attention_belief  0.448  292    NaN    NaN
+  trivago shallow-2   0.50       600       300    0.003      false_dest                       current  0.002  292    NaN    NaN
+  trivago shallow-2   0.50       600       300    0.003        answered                       current  0.589  292    NaN    NaN
+  trivago shallow-2   0.50       600       300    0.003      false_dest                    goal_recog  0.038  292    NaN    NaN
+  trivago shallow-2   0.50       600       300    0.003        answered                    goal_recog  1.000  292    NaN    NaN
+  trivago shallow-2   0.50       600       300    0.003      false_dest               insight_generic  0.702  292    NaN    NaN
+  trivago shallow-2   0.50       600       300    0.003        answered               insight_generic  1.000  292    NaN    NaN
+  trivago shallow-2   0.50       600       300    0.003      false_dest                insight_global  0.901  292    NaN    NaN
+  trivago shallow-2   0.50       600       300    0.003        answered                insight_global  1.000  292    NaN    NaN
+  trivago shallow-2   0.50       600       300    0.003      false_dest               predicate_relax  0.005  292    NaN    NaN
+  trivago shallow-2   0.50       600       300    0.003        answered               predicate_relax  0.589  292    NaN    NaN
+  trivago shallow-2   0.50       600       300    0.003      false_dest                        random  0.023  292    NaN    NaN
+  trivago shallow-2   0.50       600       300    0.003        answered                        random  0.999  292    NaN    NaN
+  trivago shallow-2   0.50       600       300    0.003        hit_diff   goal_recog - insight_global -0.037  186 -0.086  0.007
+  trivago shallow-2   0.50       600       300    0.003        hit_diff  goal_recog - insight_generic -0.004  186 -0.043  0.034
+  trivago shallow-2   0.50       600       300    0.003  separation_auc                    goal_recog  0.569  375    NaN    NaN
+  trivago shallow-2   0.50       600       300    0.003 false_dest_diff   goal_recog - insight_global -0.862  292 -0.901 -0.821
+  trivago shallow-2   0.50       600       300    0.003 false_dest_diff  goal_recog - insight_generic -0.664  292 -0.722 -0.608
+  trivago shallow-2   0.75       600       450    0.007             hit              attention_belief  0.045  281    NaN    NaN
+  trivago shallow-2   0.75       600       450    0.007             hit                       current  0.004  281    NaN    NaN
+  trivago shallow-2   0.75       600       450    0.007             hit                    goal_recog  0.053  281    NaN    NaN
+  trivago shallow-2   0.75       600       450    0.007             hit               insight_generic  0.036  281    NaN    NaN
+  trivago shallow-2   0.75       600       450    0.007             hit                insight_global  0.082  281    NaN    NaN
+  trivago shallow-2   0.75       600       450    0.007             hit               predicate_relax  0.008  281    NaN    NaN
+  trivago shallow-2   0.75       600       450    0.007             hit                        random  0.001  281    NaN    NaN
+  trivago shallow-2   0.75       600       450    0.007      false_dest              attention_belief  0.022  147    NaN    NaN
+  trivago shallow-2   0.75       600       450    0.007        answered              attention_belief  0.454  147    NaN    NaN
+  trivago shallow-2   0.75       600       450    0.007      false_dest                       current  0.003  147    NaN    NaN
+  trivago shallow-2   0.75       600       450    0.007        answered                       current  0.598  147    NaN    NaN
+  trivago shallow-2   0.75       600       450    0.007      false_dest                    goal_recog  0.116  147    NaN    NaN
+  trivago shallow-2   0.75       600       450    0.007        answered                    goal_recog  1.000  147    NaN    NaN
+  trivago shallow-2   0.75       600       450    0.007      false_dest               insight_generic  0.741  147    NaN    NaN
+  trivago shallow-2   0.75       600       450    0.007        answered               insight_generic  1.000  147    NaN    NaN
+  trivago shallow-2   0.75       600       450    0.007      false_dest                insight_global  0.939  147    NaN    NaN
+  trivago shallow-2   0.75       600       450    0.007        answered                insight_global  1.000  147    NaN    NaN
+  trivago shallow-2   0.75       600       450    0.007      false_dest               predicate_relax  0.008  147    NaN    NaN
+  trivago shallow-2   0.75       600       450    0.007        answered               predicate_relax  0.598  147    NaN    NaN
+  trivago shallow-2   0.75       600       450    0.007      false_dest                        random  0.016  147    NaN    NaN
+  trivago shallow-2   0.75       600       450    0.007        answered                        random  1.000  147    NaN    NaN
+  trivago shallow-2   0.75       600       450    0.007        hit_diff   goal_recog - insight_global -0.029  281 -0.071  0.010
+  trivago shallow-2   0.75       600       450    0.007        hit_diff  goal_recog - insight_generic  0.017  281 -0.013  0.049
+  trivago shallow-2   0.75       600       450    0.007  separation_auc                    goal_recog  0.534  369    NaN    NaN
+  trivago shallow-2   0.75       600       450    0.007 false_dest_diff   goal_recog - insight_global -0.822  147 -0.877 -0.760
+  trivago shallow-2   0.75       600       450    0.007 false_dest_diff  goal_recog - insight_generic -0.625  147 -0.712 -0.524
+      esw shallow-1    NaN      1800       890    0.146             hit              attention_belief  0.151  862    NaN    NaN
+      esw shallow-1    NaN      1800       890    0.146             hit                       current  0.030  862    NaN    NaN
+      esw shallow-1    NaN      1800       890    0.146             hit                    goal_recog  0.346  862    NaN    NaN
+      esw shallow-1    NaN      1800       890    0.146             hit               insight_generic  0.043  862    NaN    NaN
+      esw shallow-1    NaN      1800       890    0.146             hit                insight_global  0.085  862    NaN    NaN
+      esw shallow-1    NaN      1800       890    0.146             hit               predicate_relax  0.042  862    NaN    NaN
+      esw shallow-1    NaN      1800       890    0.146             hit                        random  0.011  862    NaN    NaN
+      esw shallow-1    NaN      1800       890    0.146      false_dest              attention_belief  0.108  910    NaN    NaN
+      esw shallow-1    NaN      1800       890    0.146        answered              attention_belief  0.492  910    NaN    NaN
+      esw shallow-1    NaN      1800       890    0.146      false_dest                       current  0.021  910    NaN    NaN
+      esw shallow-1    NaN      1800       890    0.146        answered                       current  0.516  910    NaN    NaN
+      esw shallow-1    NaN      1800       890    0.146      false_dest                    goal_recog  0.218  910    NaN    NaN
+      esw shallow-1    NaN      1800       890    0.146        answered                    goal_recog  1.000  910    NaN    NaN
+      esw shallow-1    NaN      1800       890    0.146      false_dest               insight_generic  0.718  910    NaN    NaN
+      esw shallow-1    NaN      1800       890    0.146        answered               insight_generic  1.000  910    NaN    NaN
+      esw shallow-1    NaN      1800       890    0.146      false_dest                insight_global  0.912  910    NaN    NaN
+      esw shallow-1    NaN      1800       890    0.146        answered                insight_global  1.000  910    NaN    NaN
+      esw shallow-1    NaN      1800       890    0.146      false_dest               predicate_relax  0.022  910    NaN    NaN
+      esw shallow-1    NaN      1800       890    0.146        answered               predicate_relax  0.516  910    NaN    NaN
+      esw shallow-1    NaN      1800       890    0.146      false_dest                        random  0.036  910    NaN    NaN
+      esw shallow-1    NaN      1800       890    0.146        answered                        random  1.000  910    NaN    NaN
+      esw shallow-1    NaN      1800       890    0.146        hit_diff goal_recog - attention_belief  0.195  862  0.174  0.215
+      esw shallow-1    NaN      1800       890    0.146        hit_diff  goal_recog - predicate_relax  0.304  862  0.283  0.325
+      esw shallow-1    NaN      1800       890    0.146        hit_diff          goal_recog - current  0.316  862  0.294  0.337
+      esw shallow-1    NaN      1800       890    0.146        hit_diff   goal_recog - insight_global  0.261  862  0.233  0.289
+      esw shallow-1    NaN      1800       890    0.146        hit_diff  goal_recog - insight_generic  0.303  862  0.277  0.329
+      esw shallow-1    NaN      1800       890    0.146  separation_auc                    goal_recog  0.529 1772    NaN    NaN
+      esw shallow-1    NaN      1800       890    0.146 false_dest_diff   goal_recog - insight_global -0.694  910 -0.717 -0.669
+      esw shallow-1    NaN      1800       890    0.146 false_dest_diff  goal_recog - insight_generic -0.499  910 -0.536 -0.464
+      esw shallow-2    NaN      1800       890    0.061             hit              attention_belief  0.063  889    NaN    NaN
+      esw shallow-2    NaN      1800       890    0.061             hit                       current  0.011  889    NaN    NaN
+      esw shallow-2    NaN      1800       890    0.061             hit                    goal_recog  0.210  889    NaN    NaN
+      esw shallow-2    NaN      1800       890    0.061             hit               insight_generic  0.043  889    NaN    NaN
+      esw shallow-2    NaN      1800       890    0.061             hit                insight_global  0.084  889    NaN    NaN
+      esw shallow-2    NaN      1800       890    0.061             hit               predicate_relax  0.021  889    NaN    NaN
+      esw shallow-2    NaN      1800       890    0.061             hit                        random  0.006  889    NaN    NaN
+      esw shallow-2    NaN      1800       890    0.061      false_dest              attention_belief  0.021  910    NaN    NaN
+      esw shallow-2    NaN      1800       890    0.061        answered              attention_belief  0.417  910    NaN    NaN
+      esw shallow-2    NaN      1800       890    0.061      false_dest                       current  0.004  910    NaN    NaN
+      esw shallow-2    NaN      1800       890    0.061        answered                       current  0.442  910    NaN    NaN
+      esw shallow-2    NaN      1800       890    0.061      false_dest                    goal_recog  0.116  910    NaN    NaN
+      esw shallow-2    NaN      1800       890    0.061        answered                    goal_recog  1.000  910    NaN    NaN
+      esw shallow-2    NaN      1800       890    0.061      false_dest               insight_generic  0.718  910    NaN    NaN
+      esw shallow-2    NaN      1800       890    0.061        answered               insight_generic  1.000  910    NaN    NaN
+      esw shallow-2    NaN      1800       890    0.061      false_dest                insight_global  0.912  910    NaN    NaN
+      esw shallow-2    NaN      1800       890    0.061        answered                insight_global  1.000  910    NaN    NaN
+      esw shallow-2    NaN      1800       890    0.061      false_dest               predicate_relax  0.005  910    NaN    NaN
+      esw shallow-2    NaN      1800       890    0.061        answered               predicate_relax  0.442  910    NaN    NaN
+      esw shallow-2    NaN      1800       890    0.061      false_dest                        random  0.037  910    NaN    NaN
+      esw shallow-2    NaN      1800       890    0.061        answered                        random  1.000  910    NaN    NaN
+      esw shallow-2    NaN      1800       890    0.061        hit_diff   goal_recog - insight_global  0.125  889  0.099  0.151
+      esw shallow-2    NaN      1800       890    0.061        hit_diff  goal_recog - insight_generic  0.167  889  0.145  0.190
+      esw shallow-2    NaN      1800       890    0.061  separation_auc                    goal_recog  0.548 1799    NaN    NaN
+      esw shallow-2    NaN      1800       890    0.061 false_dest_diff   goal_recog - insight_global -0.796  910 -0.819 -0.773
+      esw shallow-2    NaN      1800       890    0.061 false_dest_diff  goal_recog - insight_generic -0.602  910 -0.633 -0.569
+      rda shallow-1    NaN      1800       890    0.102             hit              attention_belief  0.295  498    NaN    NaN
+      rda shallow-1    NaN      1800       890    0.102             hit                       current  0.057  498    NaN    NaN
+      rda shallow-1    NaN      1800       890    0.102             hit                    goal_recog  0.419  498    NaN    NaN
+      rda shallow-1    NaN      1800       890    0.102             hit               insight_generic  0.044  498    NaN    NaN
+      rda shallow-1    NaN      1800       890    0.102             hit                insight_global  0.084  498    NaN    NaN
+      rda shallow-1    NaN      1800       890    0.102             hit               predicate_relax  0.116  498    NaN    NaN
+      rda shallow-1    NaN      1800       890    0.102             hit                        random  0.016  498    NaN    NaN
+      rda shallow-1    NaN      1800       890    0.102      false_dest              attention_belief  0.081  909    NaN    NaN
+      rda shallow-1    NaN      1800       890    0.102        answered              attention_belief  0.611  909    NaN    NaN
+      rda shallow-1    NaN      1800       890    0.102      false_dest                       current  0.016  909    NaN    NaN
+      rda shallow-1    NaN      1800       890    0.102        answered                       current  0.943  909    NaN    NaN
+      rda shallow-1    NaN      1800       890    0.102      false_dest                    goal_recog  0.185  909    NaN    NaN
+      rda shallow-1    NaN      1800       890    0.102        answered                    goal_recog  1.000  909    NaN    NaN
+      rda shallow-1    NaN      1800       890    0.102      false_dest               insight_generic  0.717  909    NaN    NaN
+      rda shallow-1    NaN      1800       890    0.102        answered               insight_generic  1.000  909    NaN    NaN
+      rda shallow-1    NaN      1800       890    0.102      false_dest                insight_global  0.912  909    NaN    NaN
+      rda shallow-1    NaN      1800       890    0.102        answered                insight_global  1.000  909    NaN    NaN
+      rda shallow-1    NaN      1800       890    0.102      false_dest               predicate_relax  0.052  909    NaN    NaN
+      rda shallow-1    NaN      1800       890    0.102        answered               predicate_relax  0.943  909    NaN    NaN
+      rda shallow-1    NaN      1800       890    0.102      false_dest                        random  0.013  909    NaN    NaN
+      rda shallow-1    NaN      1800       890    0.102        answered                        random  1.000  909    NaN    NaN
+      rda shallow-1    NaN      1800       890    0.102        hit_diff goal_recog - attention_belief  0.124  498  0.096  0.151
+      rda shallow-1    NaN      1800       890    0.102        hit_diff  goal_recog - predicate_relax  0.303  498  0.260  0.348
+      rda shallow-1    NaN      1800       890    0.102        hit_diff          goal_recog - current  0.362  498  0.323  0.400
+      rda shallow-1    NaN      1800       890    0.102        hit_diff   goal_recog - insight_global  0.335  498  0.288  0.379
+      rda shallow-1    NaN      1800       890    0.102        hit_diff  goal_recog - insight_generic  0.375  498  0.332  0.415
+      rda shallow-1    NaN      1800       890    0.102  separation_auc                    goal_recog  0.414 1048    NaN    NaN
+      rda shallow-1    NaN      1800       890    0.102 false_dest_diff   goal_recog - insight_global -0.727  909 -0.755 -0.696
+      rda shallow-1    NaN      1800       890    0.102 false_dest_diff  goal_recog - insight_generic -0.532  909 -0.569 -0.494
+      rda shallow-2    NaN      1800       890    0.009             hit              attention_belief  0.053  557    NaN    NaN
+      rda shallow-2    NaN      1800       890    0.009             hit                       current  0.011  557    NaN    NaN
+      rda shallow-2    NaN      1800       890    0.009             hit                    goal_recog  0.070  557    NaN    NaN
+      rda shallow-2    NaN      1800       890    0.009             hit               insight_generic  0.052  557    NaN    NaN
+      rda shallow-2    NaN      1800       890    0.009             hit                insight_global  0.101  557    NaN    NaN
+      rda shallow-2    NaN      1800       890    0.009             hit               predicate_relax  0.014  557    NaN    NaN
+      rda shallow-2    NaN      1800       890    0.009             hit                        random  0.004  557    NaN    NaN
+      rda shallow-2    NaN      1800       890    0.009      false_dest              attention_belief  0.015  909    NaN    NaN
+      rda shallow-2    NaN      1800       890    0.009        answered              attention_belief  0.722  909    NaN    NaN
+      rda shallow-2    NaN      1800       890    0.009      false_dest                       current  0.003  909    NaN    NaN
+      rda shallow-2    NaN      1800       890    0.009        answered                       current  0.898  909    NaN    NaN
+      rda shallow-2    NaN      1800       890    0.009      false_dest                    goal_recog  0.031  909    NaN    NaN
+      rda shallow-2    NaN      1800       890    0.009        answered                    goal_recog  1.000  909    NaN    NaN
+      rda shallow-2    NaN      1800       890    0.009      false_dest               insight_generic  0.717  909    NaN    NaN
+      rda shallow-2    NaN      1800       890    0.009        answered               insight_generic  1.000  909    NaN    NaN
+      rda shallow-2    NaN      1800       890    0.009      false_dest                insight_global  0.912  909    NaN    NaN
+      rda shallow-2    NaN      1800       890    0.009        answered                insight_global  1.000  909    NaN    NaN
+      rda shallow-2    NaN      1800       890    0.009      false_dest               predicate_relax  0.009  909    NaN    NaN
+      rda shallow-2    NaN      1800       890    0.009        answered               predicate_relax  0.898  909    NaN    NaN
+      rda shallow-2    NaN      1800       890    0.009      false_dest                        random  0.008  909    NaN    NaN
+      rda shallow-2    NaN      1800       890    0.009        answered                        random  1.000  909    NaN    NaN
+      rda shallow-2    NaN      1800       890    0.009        hit_diff   goal_recog - insight_global -0.030  557 -0.063  0.001
+      rda shallow-2    NaN      1800       890    0.009        hit_diff  goal_recog - insight_generic  0.018  557 -0.009  0.045
+      rda shallow-2    NaN      1800       890    0.009  separation_auc                    goal_recog  0.285 1125    NaN    NaN
+      rda shallow-2    NaN      1800       890    0.009 false_dest_diff   goal_recog - insight_global -0.881  909 -0.901 -0.860
+      rda shallow-2    NaN      1800       890    0.009 false_dest_diff  goal_recog - insight_generic -0.687  909 -0.718 -0.655
+react_ida shallow-1    NaN      1800       890    0.172             hit              attention_belief  0.886  505    NaN    NaN
+react_ida shallow-1    NaN      1800       890    0.172             hit                       current  0.189  505    NaN    NaN
+react_ida shallow-1    NaN      1800       890    0.172             hit                    goal_recog  0.478  505    NaN    NaN
+react_ida shallow-1    NaN      1800       890    0.172             hit               insight_generic  0.051  505    NaN    NaN
+react_ida shallow-1    NaN      1800       890    0.172             hit                insight_global  0.107  505    NaN    NaN
+react_ida shallow-1    NaN      1800       890    0.172             hit               predicate_relax  0.154  505    NaN    NaN
+react_ida shallow-1    NaN      1800       890    0.172             hit                        random  0.057  505    NaN    NaN
+react_ida shallow-1    NaN      1800       890    0.172      false_dest              attention_belief  0.793  901    NaN    NaN
+react_ida shallow-1    NaN      1800       890    0.172        answered              attention_belief  0.987  901    NaN    NaN
+react_ida shallow-1    NaN      1800       890    0.172      false_dest                       current  0.147  901    NaN    NaN
+react_ida shallow-1    NaN      1800       890    0.172        answered                       current  0.998  901    NaN    NaN
+react_ida shallow-1    NaN      1800       890    0.172      false_dest                    goal_recog  0.588  901    NaN    NaN
+react_ida shallow-1    NaN      1800       890    0.172        answered                    goal_recog  1.000  901    NaN    NaN
+react_ida shallow-1    NaN      1800       890    0.172      false_dest               insight_generic  0.720  901    NaN    NaN
+react_ida shallow-1    NaN      1800       890    0.172        answered               insight_generic  1.000  901    NaN    NaN
+react_ida shallow-1    NaN      1800       890    0.172      false_dest                insight_global  0.915  901    NaN    NaN
+react_ida shallow-1    NaN      1800       890    0.172        answered                insight_global  1.000  901    NaN    NaN
+react_ida shallow-1    NaN      1800       890    0.172      false_dest               predicate_relax  0.136  901    NaN    NaN
+react_ida shallow-1    NaN      1800       890    0.172        answered               predicate_relax  0.998  901    NaN    NaN
+react_ida shallow-1    NaN      1800       890    0.172      false_dest                        random  0.048  901    NaN    NaN
+react_ida shallow-1    NaN      1800       890    0.172        answered                        random  1.000  901    NaN    NaN
+react_ida shallow-1    NaN      1800       890    0.172        hit_diff goal_recog - attention_belief -0.408  505 -0.448 -0.372
+react_ida shallow-1    NaN      1800       890    0.172        hit_diff  goal_recog - predicate_relax  0.324  505  0.279  0.366
+react_ida shallow-1    NaN      1800       890    0.172        hit_diff          goal_recog - current  0.289  505  0.242  0.334
+react_ida shallow-1    NaN      1800       890    0.172        hit_diff   goal_recog - insight_global  0.371  505  0.326  0.417
+react_ida shallow-1    NaN      1800       890    0.172        hit_diff  goal_recog - insight_generic  0.427  505  0.383  0.468
+react_ida shallow-1    NaN      1800       890    0.172  separation_auc                    goal_recog  0.403 1079    NaN    NaN
+react_ida shallow-1    NaN      1800       890    0.172 false_dest_diff   goal_recog - insight_global -0.327  901 -0.360 -0.293
+react_ida shallow-1    NaN      1800       890    0.172 false_dest_diff  goal_recog - insight_generic -0.133  901 -0.170 -0.094
+react_ida shallow-2    NaN      1800       890    0.025             hit              attention_belief  0.046  586    NaN    NaN
+react_ida shallow-2    NaN      1800       890    0.025             hit                       current  0.006  586    NaN    NaN
+react_ida shallow-2    NaN      1800       890    0.025             hit                    goal_recog  0.064  586    NaN    NaN
+react_ida shallow-2    NaN      1800       890    0.025             hit               insight_generic  0.046  586    NaN    NaN
+react_ida shallow-2    NaN      1800       890    0.025             hit                insight_global  0.094  586    NaN    NaN
+react_ida shallow-2    NaN      1800       890    0.025             hit               predicate_relax  0.005  586    NaN    NaN
+react_ida shallow-2    NaN      1800       890    0.025             hit                        random  0.004  586    NaN    NaN
+react_ida shallow-2    NaN      1800       890    0.025      false_dest              attention_belief  0.011  901    NaN    NaN
+react_ida shallow-2    NaN      1800       890    0.025        answered              attention_belief  0.236  901    NaN    NaN
+react_ida shallow-2    NaN      1800       890    0.025      false_dest                       current  0.003  901    NaN    NaN
+react_ida shallow-2    NaN      1800       890    0.025        answered                       current  0.238  901    NaN    NaN
+react_ida shallow-2    NaN      1800       890    0.025      false_dest                    goal_recog  0.256  901    NaN    NaN
+react_ida shallow-2    NaN      1800       890    0.025        answered                    goal_recog  1.000  901    NaN    NaN
+react_ida shallow-2    NaN      1800       890    0.025      false_dest               insight_generic  0.720  901    NaN    NaN
+react_ida shallow-2    NaN      1800       890    0.025        answered               insight_generic  1.000  901    NaN    NaN
+react_ida shallow-2    NaN      1800       890    0.025      false_dest                insight_global  0.915  901    NaN    NaN
+react_ida shallow-2    NaN      1800       890    0.025        answered                insight_global  1.000  901    NaN    NaN
+react_ida shallow-2    NaN      1800       890    0.025      false_dest               predicate_relax  0.003  901    NaN    NaN
+react_ida shallow-2    NaN      1800       890    0.025        answered               predicate_relax  0.238  901    NaN    NaN
+react_ida shallow-2    NaN      1800       890    0.025      false_dest                        random  0.045  901    NaN    NaN
+react_ida shallow-2    NaN      1800       890    0.025        answered                        random  1.000  901    NaN    NaN
+react_ida shallow-2    NaN      1800       890    0.025        hit_diff   goal_recog - insight_global -0.030  586 -0.059 -0.002
+react_ida shallow-2    NaN      1800       890    0.025        hit_diff  goal_recog - insight_generic  0.018  586 -0.007  0.043
+react_ida shallow-2    NaN      1800       890    0.025  separation_auc                    goal_recog  0.483 1198    NaN    NaN
+react_ida shallow-2    NaN      1800       890    0.025 false_dest_diff   goal_recog - insight_global -0.658  901 -0.689 -0.627
+react_ida shallow-2    NaN      1800       890    0.025 false_dest_diff  goal_recog - insight_generic -0.464  901 -0.503 -0.424
+ sqlshare shallow-1    NaN      1800       890    0.045             hit              attention_belief  0.459  332    NaN    NaN
+ sqlshare shallow-1    NaN      1800       890    0.045             hit                       current  0.079  332    NaN    NaN
+ sqlshare shallow-1    NaN      1800       890    0.045             hit                    goal_recog  0.489  332    NaN    NaN
+ sqlshare shallow-1    NaN      1800       890    0.045             hit               insight_generic  0.024  332    NaN    NaN
+ sqlshare shallow-1    NaN      1800       890    0.045             hit                insight_global  0.060  332    NaN    NaN
+ sqlshare shallow-1    NaN      1800       890    0.045             hit               predicate_relax  0.102  332    NaN    NaN
+ sqlshare shallow-1    NaN      1800       890    0.045             hit                        random  0.030  332    NaN    NaN
+ sqlshare shallow-1    NaN      1800       890    0.045      false_dest              attention_belief  0.514  602    NaN    NaN
+ sqlshare shallow-1    NaN      1800       890    0.045        answered              attention_belief  0.771  602    NaN    NaN
+ sqlshare shallow-1    NaN      1800       890    0.045      false_dest                       current  0.085  602    NaN    NaN
+ sqlshare shallow-1    NaN      1800       890    0.045        answered                       current  0.783  602    NaN    NaN
+ sqlshare shallow-1    NaN      1800       890    0.045      false_dest                    goal_recog  0.603  602    NaN    NaN
+ sqlshare shallow-1    NaN      1800       890    0.045        answered                    goal_recog  1.000  602    NaN    NaN
+ sqlshare shallow-1    NaN      1800       890    0.045      false_dest               insight_generic  0.703  602    NaN    NaN
+ sqlshare shallow-1    NaN      1800       890    0.045        answered               insight_generic  1.000  602    NaN    NaN
+ sqlshare shallow-1    NaN      1800       890    0.045      false_dest                insight_global  0.907  602    NaN    NaN
+ sqlshare shallow-1    NaN      1800       890    0.045        answered                insight_global  1.000  602    NaN    NaN
+ sqlshare shallow-1    NaN      1800       890    0.045      false_dest               predicate_relax  0.093  602    NaN    NaN
+ sqlshare shallow-1    NaN      1800       890    0.045        answered               predicate_relax  0.783  602    NaN    NaN
+ sqlshare shallow-1    NaN      1800       890    0.045      false_dest                        random  0.044  602    NaN    NaN
+ sqlshare shallow-1    NaN      1800       890    0.045        answered                        random  1.000  602    NaN    NaN
+ sqlshare shallow-1    NaN      1800       890    0.045        hit_diff goal_recog - attention_belief  0.030  332 -0.001  0.062
+ sqlshare shallow-1    NaN      1800       890    0.045        hit_diff  goal_recog - predicate_relax  0.387  332  0.339  0.435
+ sqlshare shallow-1    NaN      1800       890    0.045        hit_diff          goal_recog - current  0.410  332  0.363  0.457
+ sqlshare shallow-1    NaN      1800       890    0.045        hit_diff   goal_recog - insight_global  0.429  332  0.375  0.483
+ sqlshare shallow-1    NaN      1800       890    0.045        hit_diff  goal_recog - insight_generic  0.465  332  0.415  0.516
+ sqlshare shallow-1    NaN      1800       890    0.045  separation_auc                    goal_recog  0.486  679    NaN    NaN
+ sqlshare shallow-1    NaN      1800       890    0.045 false_dest_diff   goal_recog - insight_global -0.304  602 -0.344 -0.264
+ sqlshare shallow-1    NaN      1800       890    0.045 false_dest_diff  goal_recog - insight_generic -0.099  602 -0.149 -0.048
+ sqlshare shallow-2    NaN      1800       890    0.008             hit              attention_belief  0.042  349    NaN    NaN
+ sqlshare shallow-2    NaN      1800       890    0.008             hit                       current  0.009  349    NaN    NaN
+ sqlshare shallow-2    NaN      1800       890    0.008             hit                    goal_recog  0.067  349    NaN    NaN
+ sqlshare shallow-2    NaN      1800       890    0.008             hit               insight_generic  0.026  349    NaN    NaN
+ sqlshare shallow-2    NaN      1800       890    0.008             hit                insight_global  0.066  349    NaN    NaN
+ sqlshare shallow-2    NaN      1800       890    0.008             hit               predicate_relax  0.014  349    NaN    NaN
+ sqlshare shallow-2    NaN      1800       890    0.008             hit                        random  0.013  349    NaN    NaN
+ sqlshare shallow-2    NaN      1800       890    0.008      false_dest              attention_belief  0.011  602    NaN    NaN
+ sqlshare shallow-2    NaN      1800       890    0.008        answered              attention_belief  0.227  602    NaN    NaN
+ sqlshare shallow-2    NaN      1800       890    0.008      false_dest                       current  0.000  602    NaN    NaN
+ sqlshare shallow-2    NaN      1800       890    0.008        answered                       current  0.234  602    NaN    NaN
+ sqlshare shallow-2    NaN      1800       890    0.008      false_dest                    goal_recog  0.137  602    NaN    NaN
+ sqlshare shallow-2    NaN      1800       890    0.008        answered                    goal_recog  1.000  602    NaN    NaN
+ sqlshare shallow-2    NaN      1800       890    0.008      false_dest               insight_generic  0.703  602    NaN    NaN
+ sqlshare shallow-2    NaN      1800       890    0.008        answered               insight_generic  1.000  602    NaN    NaN
+ sqlshare shallow-2    NaN      1800       890    0.008      false_dest                insight_global  0.907  602    NaN    NaN
+ sqlshare shallow-2    NaN      1800       890    0.008        answered                insight_global  1.000  602    NaN    NaN
+ sqlshare shallow-2    NaN      1800       890    0.008      false_dest               predicate_relax  0.000  602    NaN    NaN
+ sqlshare shallow-2    NaN      1800       890    0.008        answered               predicate_relax  0.234  602    NaN    NaN
+ sqlshare shallow-2    NaN      1800       890    0.008      false_dest                        random  0.040  602    NaN    NaN
+ sqlshare shallow-2    NaN      1800       890    0.008        answered                        random  1.000  602    NaN    NaN
+ sqlshare shallow-2    NaN      1800       890    0.008        hit_diff   goal_recog - insight_global  0.001  349 -0.030  0.035
+ sqlshare shallow-2    NaN      1800       890    0.008        hit_diff  goal_recog - insight_generic  0.041  349  0.015  0.067
+ sqlshare shallow-2    NaN      1800       890    0.008  separation_auc                    goal_recog  0.522  696    NaN    NaN
+ sqlshare shallow-2    NaN      1800       890    0.008 false_dest_diff   goal_recog - insight_global -0.770  602 -0.801 -0.737
+ sqlshare shallow-2    NaN      1800       890    0.008 false_dest_diff  goal_recog - insight_generic -0.566  602 -0.609 -0.525
+  trivago shallow-1    NaN      1800       890    0.054             hit              attention_belief  0.316  490    NaN    NaN
+  trivago shallow-1    NaN      1800       890    0.054             hit                       current  0.050  490    NaN    NaN
+  trivago shallow-1    NaN      1800       890    0.054             hit                    goal_recog  0.434  490    NaN    NaN
+  trivago shallow-1    NaN      1800       890    0.054             hit               insight_generic  0.037  490    NaN    NaN
+  trivago shallow-1    NaN      1800       890    0.054             hit                insight_global  0.073  490    NaN    NaN
+  trivago shallow-1    NaN      1800       890    0.054             hit               predicate_relax  0.102  490    NaN    NaN
+  trivago shallow-1    NaN      1800       890    0.054             hit                        random  0.017  490    NaN    NaN
+  trivago shallow-1    NaN      1800       890    0.054      false_dest              attention_belief  0.370  889    NaN    NaN
+  trivago shallow-1    NaN      1800       890    0.054        answered              attention_belief  0.653  889    NaN    NaN
+  trivago shallow-1    NaN      1800       890    0.054      false_dest                       current  0.059  889    NaN    NaN
+  trivago shallow-1    NaN      1800       890    0.054        answered                       current  0.959  889    NaN    NaN
+  trivago shallow-1    NaN      1800       890    0.054      false_dest                    goal_recog  0.513  889    NaN    NaN
+  trivago shallow-1    NaN      1800       890    0.054        answered                    goal_recog  1.000  889    NaN    NaN
+  trivago shallow-1    NaN      1800       890    0.054      false_dest               insight_generic  0.718  889    NaN    NaN
+  trivago shallow-1    NaN      1800       890    0.054        answered               insight_generic  1.000  889    NaN    NaN
+  trivago shallow-1    NaN      1800       890    0.054      false_dest                insight_global  0.913  889    NaN    NaN
+  trivago shallow-1    NaN      1800       890    0.054        answered                insight_global  1.000  889    NaN    NaN
+  trivago shallow-1    NaN      1800       890    0.054      false_dest               predicate_relax  0.111  889    NaN    NaN
+  trivago shallow-1    NaN      1800       890    0.054        answered               predicate_relax  0.959  889    NaN    NaN
+  trivago shallow-1    NaN      1800       890    0.054      false_dest                        random  0.021  889    NaN    NaN
+  trivago shallow-1    NaN      1800       890    0.054        answered                        random  0.999  889    NaN    NaN
+  trivago shallow-1    NaN      1800       890    0.054        hit_diff goal_recog - attention_belief  0.117  490  0.090  0.148
+  trivago shallow-1    NaN      1800       890    0.054        hit_diff  goal_recog - predicate_relax  0.332  490  0.289  0.374
+  trivago shallow-1    NaN      1800       890    0.054        hit_diff          goal_recog - current  0.384  490  0.347  0.422
+  trivago shallow-1    NaN      1800       890    0.054        hit_diff   goal_recog - insight_global  0.360  490  0.314  0.408
+  trivago shallow-1    NaN      1800       890    0.054        hit_diff  goal_recog - insight_generic  0.397  490  0.356  0.439
+  trivago shallow-1    NaN      1800       890    0.054  separation_auc                    goal_recog  0.504 1044    NaN    NaN
+  trivago shallow-1    NaN      1800       890    0.054 false_dest_diff   goal_recog - insight_global -0.400  889 -0.435 -0.366
+  trivago shallow-1    NaN      1800       890    0.054 false_dest_diff  goal_recog - insight_generic -0.204  889 -0.246 -0.162
+  trivago shallow-2    NaN      1800       890    0.004             hit              attention_belief  0.043  547    NaN    NaN
+  trivago shallow-2    NaN      1800       890    0.004             hit                       current  0.004  547    NaN    NaN
+  trivago shallow-2    NaN      1800       890    0.004             hit                    goal_recog  0.050  547    NaN    NaN
+  trivago shallow-2    NaN      1800       890    0.004             hit               insight_generic  0.040  547    NaN    NaN
+  trivago shallow-2    NaN      1800       890    0.004             hit                insight_global  0.077  547    NaN    NaN
+  trivago shallow-2    NaN      1800       890    0.004             hit               predicate_relax  0.008  547    NaN    NaN
+  trivago shallow-2    NaN      1800       890    0.004             hit                        random  0.003  547    NaN    NaN
+  trivago shallow-2    NaN      1800       890    0.004      false_dest              attention_belief  0.020  889    NaN    NaN
+  trivago shallow-2    NaN      1800       890    0.004        answered              attention_belief  0.442  889    NaN    NaN
+  trivago shallow-2    NaN      1800       890    0.004      false_dest                       current  0.002  889    NaN    NaN
+  trivago shallow-2    NaN      1800       890    0.004        answered                       current  0.596  889    NaN    NaN
+  trivago shallow-2    NaN      1800       890    0.004      false_dest                    goal_recog  0.064  889    NaN    NaN
+  trivago shallow-2    NaN      1800       890    0.004        answered                    goal_recog  1.000  889    NaN    NaN
+  trivago shallow-2    NaN      1800       890    0.004      false_dest               insight_generic  0.718  889    NaN    NaN
+  trivago shallow-2    NaN      1800       890    0.004        answered               insight_generic  1.000  889    NaN    NaN
+  trivago shallow-2    NaN      1800       890    0.004      false_dest                insight_global  0.913  889    NaN    NaN
+  trivago shallow-2    NaN      1800       890    0.004        answered                insight_global  1.000  889    NaN    NaN
+  trivago shallow-2    NaN      1800       890    0.004      false_dest               predicate_relax  0.006  889    NaN    NaN
+  trivago shallow-2    NaN      1800       890    0.004        answered               predicate_relax  0.596  889    NaN    NaN
+  trivago shallow-2    NaN      1800       890    0.004      false_dest                        random  0.021  889    NaN    NaN
+  trivago shallow-2    NaN      1800       890    0.004        answered                        random  1.000  889    NaN    NaN
+  trivago shallow-2    NaN      1800       890    0.004        hit_diff   goal_recog - insight_global -0.026  547 -0.054  0.001
+  trivago shallow-2    NaN      1800       890    0.004        hit_diff  goal_recog - insight_generic  0.010  547 -0.011  0.032
+  trivago shallow-2    NaN      1800       890    0.004  separation_auc                    goal_recog  0.539 1104    NaN    NaN
+  trivago shallow-2    NaN      1800       890    0.004 false_dest_diff   goal_recog - insight_global -0.850  889 -0.873 -0.825
+  trivago shallow-2    NaN      1800       890    0.004 false_dest_diff  goal_recog - insight_generic -0.654  889 -0.685 -0.617

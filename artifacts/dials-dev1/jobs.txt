@@ -1,0 +1,92 @@
+lit shallow-2 3.87 off
+lit shallow-2 3.87 g0.1u --process-gamma 0.1 --process-switch-goal unrelated
+lit shallow-2 3.87 g0.1r --process-gamma 0.1 --process-switch-goal related
+lit shallow-2 3.87 g0.25u --process-gamma 0.25 --process-switch-goal unrelated
+lit shallow-2 3.87 g0.25r --process-gamma 0.25 --process-switch-goal related
+lit shallow-2 3.87 g0.65u --process-gamma 0.65 --process-switch-goal unrelated
+lit shallow-2 3.87 g0.65r --process-gamma 0.65 --process-switch-goal related
+lit shallow-2 3.87 g1u --process-gamma 1 --process-switch-goal unrelated
+lit shallow-2 3.87 g1r --process-gamma 1 --process-switch-goal related
+lit shallow-2 3.87 a0.5 --process-alpha 0.5
+lit shallow-2 3.87 a1 --process-alpha 1
+lit shallow-2 3.87 aspiration --process-stop aspiration --process-stop-params a0=0.75,delta=0.018
+lit shallow-2 3.87 frustration --process-stop frustration --process-stop-params k=9
+lit shallow-2 3.87 mvt --process-stop mvt --process-stop-params w=10
+lit shallow-2 3.87 cutoff --process-stop cutoff --process-stop-params c=0.08
+lit shallow-2 3.87 budfixed --process-budget green --process-budget-params b0=14,g=0
+lit shallow-2 3.87 budgreen --process-budget green --process-budget-params b0=14,g=3
+lit shallow-2 inf off
+lit shallow-2 inf g0.1u --process-gamma 0.1 --process-switch-goal unrelated
+lit shallow-2 inf g0.1r --process-gamma 0.1 --process-switch-goal related
+lit shallow-2 inf g0.25u --process-gamma 0.25 --process-switch-goal unrelated
+lit shallow-2 inf g0.25r --process-gamma 0.25 --process-switch-goal related
+lit shallow-2 inf g0.65u --process-gamma 0.65 --process-switch-goal unrelated
+lit shallow-2 inf g0.65r --process-gamma 0.65 --process-switch-goal related
+lit shallow-2 inf g1u --process-gamma 1 --process-switch-goal unrelated
+lit shallow-2 inf g1r --process-gamma 1 --process-switch-goal related
+lit shallow-2 inf a0.5 --process-alpha 0.5
+lit shallow-2 inf a1 --process-alpha 1
+lit shallow-2 inf aspiration --process-stop aspiration --process-stop-params a0=0.8,delta=0.018
+lit shallow-2 inf frustration --process-stop frustration --process-stop-params k=9
+lit shallow-2 inf mvt --process-stop mvt --process-stop-params w=10
+lit shallow-2 inf cutoff --process-stop cutoff --process-stop-params c=0.08
+lit shallow-2 inf budfixed --process-budget green --process-budget-params b0=15,g=0
+lit shallow-2 inf budgreen --process-budget green --process-budget-params b0=15,g=3
+lit shallow-1 3.87 off
+lit shallow-1 3.87 g0.1u --process-gamma 0.1 --process-switch-goal unrelated
+lit shallow-1 3.87 g0.1r --process-gamma 0.1 --process-switch-goal related
+lit shallow-1 3.87 g0.25u --process-gamma 0.25 --process-switch-goal unrelated
+lit shallow-1 3.87 g0.25r --process-gamma 0.25 --process-switch-goal related
+lit shallow-1 3.87 g0.65u --process-gamma 0.65 --process-switch-goal unrelated
+lit shallow-1 3.87 g0.65r --process-gamma 0.65 --process-switch-goal related
+lit shallow-1 3.87 g1u --process-gamma 1 --process-switch-goal unrelated
+lit shallow-1 3.87 g1r --process-gamma 1 --process-switch-goal related
+lit shallow-1 3.87 a0.5 --process-alpha 0.5
+lit shallow-1 3.87 a1 --process-alpha 1
+lit shallow-1 3.87 aspiration --process-stop aspiration --process-stop-params a0=1.0,delta=0.018
+lit shallow-1 3.87 frustration --process-stop frustration --process-stop-params k=11
+lit shallow-1 3.87 mvt --process-stop mvt --process-stop-params w=11
+lit shallow-1 3.87 cutoff --process-stop cutoff --process-stop-params c=0.02
+lit shallow-1 3.87 budfixed --process-budget green --process-budget-params b0=15,g=0
+lit shallow-1 3.87 budgreen --process-budget green --process-budget-params b0=15,g=3
+lit shallow-1 inf off
+lit shallow-1 inf g0.1u --process-gamma 0.1 --process-switch-goal unrelated
+lit shallow-1 inf g0.1r --process-gamma 0.1 --process-switch-goal related
+lit shallow-1 inf g0.25u --process-gamma 0.25 --process-switch-goal unrelated
+lit shallow-1 inf g0.25r --process-gamma 0.25 --process-switch-goal related
+lit shallow-1 inf g0.65u --process-gamma 0.65 --process-switch-goal unrelated
+lit shallow-1 inf g0.65r --process-gamma 0.65 --process-switch-goal related
+lit shallow-1 inf g1u --process-gamma 1 --process-switch-goal unrelated
+lit shallow-1 inf g1r --process-gamma 1 --process-switch-goal related
+lit shallow-1 inf a0.5 --process-alpha 0.5
+lit shallow-1 inf a1 --process-alpha 1
+lit shallow-1 inf aspiration --process-stop aspiration --process-stop-params a0=1.0,delta=0.018
+lit shallow-1 inf frustration --process-stop frustration --process-stop-params k=11
+lit shallow-1 inf mvt --process-stop mvt --process-stop-params w=11
+lit shallow-1 inf cutoff --process-stop cutoff --process-stop-params c=0.02
+lit shallow-1 inf budfixed --process-budget green --process-budget-params b0=15,g=0
+lit shallow-1 inf budgreen --process-budget green --process-budget-params b0=15,g=3
+esw shallow-2 3.87 off
+esw shallow-2 3.87 g0.25u --process-gamma 0.25
+esw shallow-2 3.87 g1u --process-gamma 1
+esw shallow-2 3.87 a1 --process-alpha 1
+esw shallow-2 3.87 aspiration --process-stop aspiration --process-stop-params a0=0.8,delta=0.018
+esw shallow-2 3.87 budgreen --process-budget green --process-budget-params b0=5,g=3
+esw shallow-1 3.87 off
+esw shallow-1 3.87 g0.25u --process-gamma 0.25
+esw shallow-1 3.87 g1u --process-gamma 1
+esw shallow-1 3.87 a1 --process-alpha 1
+esw shallow-1 3.87 aspiration --process-stop aspiration --process-stop-params a0=0.8,delta=0.018
+esw shallow-1 3.87 budgreen --process-budget green --process-budget-params b0=5,g=3
+sqlshare shallow-2 3.87 off
+sqlshare shallow-2 3.87 g0.25u --process-gamma 0.25
+sqlshare shallow-2 3.87 g1u --process-gamma 1
+sqlshare shallow-2 3.87 a1 --process-alpha 1
+sqlshare shallow-2 3.87 aspiration --process-stop aspiration --process-stop-params a0=0.8,delta=0.018
+sqlshare shallow-2 3.87 budgreen --process-budget green --process-budget-params b0=5,g=3
+sqlshare shallow-1 3.87 off
+sqlshare shallow-1 3.87 g0.25u --process-gamma 0.25
+sqlshare shallow-1 3.87 g1u --process-gamma 1
+sqlshare shallow-1 3.87 a1 --process-alpha 1
+sqlshare shallow-1 3.87 aspiration --process-stop aspiration --process-stop-params a0=0.8,delta=0.018
+sqlshare shallow-1 3.87 budgreen --process-budget green --process-budget-params b0=5,g=3

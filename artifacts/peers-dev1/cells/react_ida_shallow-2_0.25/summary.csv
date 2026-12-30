@@ -1,0 +1,26 @@
+sharing,setting,slice,group,method,sessions,hitk,jk,p10
+unique,GP,1 before,search,attention_belief,3,1.0,1.0,0.8333333333333334
+unique,GP,1 before,search,crowd,3,0.0,0.034577522361898205,0.5
+unique,GP,1 before,search,goal_recog,3,1.0,1.0,0.9333333333333332
+unique,GP,1 before,search,goal_recog_nopeers,3,1.0,1.0,0.9333333333333332
+unique,GP,1 before,search,insight_global,3,0.3333333333333333,0.21118321162644685,0.5
+unique,GP,2 before,search,attention_belief,2,1.0,1.0,0.75
+unique,GP,2 before,search,crowd,2,0.0,0.018017533947321952,0.25
+unique,GP,2 before,search,goal_recog,2,1.0,1.0,0.9
+unique,GP,2 before,search,goal_recog_nopeers,2,1.0,1.0,0.9
+unique,GP,2 before,search,insight_global,2,0.5,0.30787662926713283,0.6
+unique,GP,3+ before,search,attention_belief,2,0.6,0.6,0.63
+unique,GP,3+ before,search,crowd,2,0.0,0.018017533947321952,0.25
+unique,GP,3+ before,search,goal_recog,2,0.6,0.6028753499533396,0.54
+unique,GP,3+ before,search,goal_recog_nopeers,2,0.6,0.6028942291973189,0.54
+unique,GP,3+ before,search,insight_global,2,0.5,0.30787662926713283,0.6
+unique,GP,never arrives,search,attention_belief,170,0.05353267973856209,0.05807090952902632,0.2577596959519594
+unique,GP,never arrives,search,crowd,170,0.0,0.01009889909009017,0.22823529411764704
+unique,GP,never arrives,search,goal_recog,170,0.07884284016636958,0.09435208388442888,0.2951280563639259
+unique,GP,never arrives,search,goal_recog_nopeers,170,0.08683303624480096,0.10192082344002366,0.3015424367831657
+unique,GP,never arrives,search,insight_global,170,0.07647058823529412,0.059134249721492206,0.2735294117647059
+unique,GP,no history,search,attention_belief,175,0.0,0.0,0.1931428571428572
+unique,GP,no history,search,crowd,175,0.0,0.010473812666921972,0.23200000000000004
+unique,GP,no history,search,goal_recog,175,0.0,0.008057506074125786,0.19714285714285715
+unique,GP,no history,search,goal_recog_nopeers,175,0.04,0.039378610902578354,0.2502857142857143
+unique,GP,no history,search,insight_global,175,0.08,0.06106498335733152,0.2771428571428572
