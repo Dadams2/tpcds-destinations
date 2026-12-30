@@ -117,8 +117,9 @@ The other folders are development runs on seeds 0–9, earlier studies, and post
 What the folders do and do not contain:
 
 - Session checkpoints and `points.csv.gz` are regenerable and are not committed. The summaries, tables and verdicts computed from them are.
-- The last four experiments carry a copy of their pre-registration as `prereg-copy.md`. Logs and docstrings name other pre-registration and notes files (`tpcds-*-prereg.md`, `search-paper`); these are the authors' working notes and are not part of this repository.
-- Absolute paths and the host name in logs, configurations and launch scripts were rewritten to paths relative to this repository. Nothing else in a recorded file was changed.
+- Every experiment's pre-registration is here. The last four experiments carry a copy as `prereg-copy.md`. `docs/preregistrations/` holds those of the first three: `tpcds-baselines-prereg.md` for Goal-directed, which builds on `tpcds-benchmark-prereg.md`; `tpcds-gp-prereg.md` for Profiles; `tpcds-beta-prereg.md` for Rationality.
+- Logs and docstrings also name notes files (`*-results.md`, `process-model-*.md`, `method-roster.md`, `search-paper`). These are the authors' working notes and are not part of this repository.
+- Absolute paths and the host name in logs, configurations, launch scripts and pre-registrations were rewritten to paths relative to this repository. Nothing else in a recorded file was changed.
 - `commits.txt` records the commits a run used. The ids for query-data-predictor are in that repository's history. The ids for this repository refer to its development history, which was published as a single commit.
 - Analyses that compare generated sessions with the real logs read `../query-data-predictor/artifacts/exploration-logs-v2/steps.parquet`. That file is built from the logs with the download scripts and `exploration_logs` module of query-data-predictor and is not redistributed here.
 
