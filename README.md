@@ -1,6 +1,6 @@
-# tpcds-destinations
+# GoalTrace
 
-A benchmark for destination prediction in interactive data exploration. It plants destinations in TPC-DS data, simulates analysts who explore towards them, and scores methods that try to name the destination before the analyst arrives.
+GoalTrace is a benchmark for destination prediction in interactive data exploration. It plants destinations in TPC-DS data, simulates analysts who explore towards them, and scores methods that try to name the destination before the analyst arrives.
 
 This repository holds the generator, the methods, the tests and the recorded results of the paper *A Benchmark for Anticipating Analytical Destinations in Interactive Data Exploration* (under submission). It depends on a second repository, [query-data-predictor](https://github.com/Dadams2/query-data-predictor), which holds the predicate types, the in-result rankers, the readers for the public exploration logs and the process model fitted to them.
 
@@ -16,12 +16,12 @@ The data is modified by planting, so results are not TPC-DS benchmark results.
 
 ## Setup
 
-Clone the two repositories side by side. The `VLDB_2027` branch of each is the version the paper refers to. This package installs `../query-data-predictor` as an editable path dependency.
+Clone the two repositories side by side. The `VLDB_2027` branch of each is the version the paper refers to. This package installs `../query-data-predictor` as an editable path dependency. The repository was called `tpcds-destinations` before the benchmark was named; the Python package is still `tpcds_destinations`, and the pre-registrations in `docs/preregistrations/` refer to the repository by the old name.
 
 ```sh
 git clone -b VLDB_2027 https://github.com/Dadams2/query-data-predictor.git
-git clone -b VLDB_2027 https://github.com/Dadams2/tpcds-destinations.git
-cd tpcds-destinations
+git clone -b VLDB_2027 https://github.com/Dadams2/goaltrace.git
+cd goaltrace
 uv sync --python 3.12 --no-install-package psycopg2
 uv pip install --python .venv/bin/python psycopg2-binary==2.9.10
 PYTHONHASHSEED=0 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m pytest tests -q
